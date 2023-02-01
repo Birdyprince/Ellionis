@@ -23,11 +23,12 @@ public class PlayerController : MonoBehaviour
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
         _movement = _movement.normalized;
+        
+        // MOUSE POSITION HANDLER FOR ANIMATION
         _mousePosition = Input.mousePosition;
         _mousePosition.x -= Screen.width / 2;
         _mousePosition.y -= Screen.height / 2;
         _mousePosition = _mousePosition.normalized;
-
         animator.SetFloat("Horizontal", _mousePosition.x);
         animator.SetFloat("Vertical", _mousePosition.y);
         animator.SetFloat("Speed", _movement.magnitude);
