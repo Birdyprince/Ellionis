@@ -6,12 +6,9 @@ namespace Character
 {
     public class CharacterCore : MonoBehaviour
     {
-        // PUBLIC ATTRIBUTES
         public int Health { get; private set; } = 5;
         public int Armor { get; private set; } = 0;
         public PlayerController pc;
-
-        // PRIVATE ATTRIBUTES
 
         void Start()
         {

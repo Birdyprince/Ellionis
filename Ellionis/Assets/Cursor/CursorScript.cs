@@ -12,7 +12,7 @@ public class CursorScript : MonoBehaviour
 
     void Update()
     {
-        Vector2 cursorPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        Vector2 cursorPosition = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
         transform.position = cursorPosition;
     }
 }

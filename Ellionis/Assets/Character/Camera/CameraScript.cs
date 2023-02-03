@@ -4,19 +4,16 @@ using UnityEngine;
 
 public class CameraScript : MonoBehaviour
 {
-    // PUBLIC ATTRIBUTES
     public Transform target;
     public Vector3 offset;
     public float damping;
     
-    // PRIVATE ATTRIBUTES
-    private Vector3 velocity = Vector3.zero;
+    private Vector3 _velocity = Vector3.zero;
     
     
     void FixedUpdate()
     {
         Vector3 movePosition = target.position + offset;
-        transform.position = Vector3.SmoothDamp(transform.position, movePosition, ref velocity, damping);
-        
+        transform.position = Vector3.SmoothDamp(transform.position, movePosition, ref _velocity, damping);
     }
 }
