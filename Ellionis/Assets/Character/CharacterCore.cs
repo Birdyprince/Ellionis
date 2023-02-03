@@ -2,34 +2,36 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CharacterCore : MonoBehaviour
+namespace Character
 {
-    // PUBLIC ATTRIBUTES
-    public int Health { get; private set; } = 5;
-    public int Armor { get; private set; } = 0;
-    
-    // PRIVATE ATTRIBUTES
-    private PlayerController _pc;
+    public class CharacterCore : MonoBehaviour
+    {
+        // PUBLIC ATTRIBUTES
+        public int Health { get; private set; } = 5;
+        public int Armor { get; private set; } = 0;
+        public PlayerController pc;
 
-    void Start()
-    {
-        _pc = GetComponent<PlayerController>();
-    }
-    
-    void Update()
-    {
-    }
+        // PRIVATE ATTRIBUTES
 
-    public void TakeDamage(int damage = 1)
-    {
-        if (Armor > 0)
+        void Start()
         {
-            if (Armor - damage < 0) Armor = 0;
-            else Armor -= damage;
         }
-        else
+
+        void Update()
         {
-            Health -= damage;
+        }
+
+        public void TakeDamage(int damage = 1)
+        {
+            if (Armor > 0)
+            {
+                if (Armor - damage < 0) Armor = 0;
+                else Armor -= damage;
+            }
+            else
+            {
+                Health -= damage;
+            }
         }
     }
 }

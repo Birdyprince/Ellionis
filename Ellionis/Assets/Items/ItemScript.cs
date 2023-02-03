@@ -2,7 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-abstract class ItemScript : MonoBehaviour
+namespace Items
 {
-    public string Name { get; private set; }
+    public abstract class ItemScript : MonoBehaviour
+    {
+        public abstract string Name { get; protected set; }
+    }
 }
