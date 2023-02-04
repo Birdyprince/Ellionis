@@ -15,30 +15,28 @@ namespace Character
         
         private Transform _weapon;
         private SpriteRenderer _weaponSprite;
-        
-        private bool _doFlipSprite = false; // Only for FlipSprite()
 
+        private bool _isPositiveScale;
 
         void Start()
         {
         }
 
-
         void Update()
         {
             UpdateAimRotation(); // Updates _angle
-
             
-            // Set _weapon _weaponSprite
-            if (weaponHolder.transform.childCount == 1)
+            if (weaponHolder.transform.childCount > 0)
             {
+                // Set _weapon
                 _weapon = weaponHolder.transform.GetChild(0);
                 _weaponSprite = _weapon.GetComponent<SpriteRenderer>();
                 
-                FlipSprite();
+                // Update Sprite
+                _isPositiveScale = _weapon.transform.localScale.x > 0;
+                UpdateSprite(ref _weapon);
             }
         }
-
         
         private void FixedUpdate()
         {
@@ -46,43 +44,40 @@ namespace Character
         }
 
         
-        void UpdateAimRotation()
+        
+        
+        private void UpdateAimRotation()
         {
             Vector3 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
+            
             _direction = (mousePos - transform.position).normalized;
             _angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;
         }
-
         
-        void FlipSprite()
+        
+        
+        
+        private void UpdateSprite(ref Transform weapon)
         {
-            if (_angle is > 90 or < -90)
+            if (_angle is > 90 or < -90 && _isPositiveScale)
+                FlipSprite(ref weapon, false);
+            else if (_angle is not (> 90 or < -90) && !_isPositiveScale)
+                FlipSprite(ref weapon, true);
+        }
+        
+        public void FlipSprite(ref Transform weapon, bool positiveScale)
+        {
+            if (positiveScale)
             {
-                if (!_doFlipSprite)
-                {
-                    var weaponTransform = _weapon.transform;
-                    Vector3 localScale = weaponTransform.localScale;
-                    
-                    localScale.x *= -1;
-                    weaponTransform.localScale = localScale;
-                    _weapon.transform.Rotate(0, 0, -90);
-
-                    _doFlipSprite = true;
-                }
+                var weaponTransform = weapon.transform;
+                weaponTransform.localScale = new Vector3(1,1,1);
+                weaponTransform.localRotation = Quaternion.Euler(0,0,-45);
             }
             else
             {
-                if (_doFlipSprite)
-                {
-                    var weaponTransform = _weapon.transform;
-                    Vector3 localScale = weaponTransform.localScale;
-                    
-                    localScale.x *= -1;
-                    weaponTransform.localScale = localScale;
-                    _weapon.transform.Rotate(0, 0, 90);
-
-                    _doFlipSprite = false;
-                }
+                var weaponTransform = weapon.transform;
+                weaponTransform.localScale = new Vector3(-1,1,1);
+                weaponTransform.localRotation = Quaternion.Euler(0,0,225);
             }
         }
     }

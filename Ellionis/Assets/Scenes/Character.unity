@@ -292,6 +292,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 960172312, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
+      propertyPath: weapons.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1954010102295653977, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
       propertyPath: m_RootOrder
       value: 2
