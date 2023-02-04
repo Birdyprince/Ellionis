@@ -29,7 +29,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 5699589673805162064}
-  m_RootOrder: 0
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1954010102295653981
 GameObject:
@@ -217,13 +217,42 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5792bb4db88409641ba37777f003dbed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  TestGun: {fileID: 8420945833382158826, guid: 04a1c3f7ae67c15479437010b1e73288, type: 3}
-  TestRiffle: {fileID: 190131377411193546, guid: 5228e27d729fe9f4ab6b239bf98c7f15, type: 3}
-  currentWeaponIndex: 0
-  weapons:
-  - {fileID: 8420945833382158826, guid: 04a1c3f7ae67c15479437010b1e73288, type: 3}
+  Gun: {fileID: 8420945833382158826, guid: 04a1c3f7ae67c15479437010b1e73288, type: 3}
+  weapons: []
   currentWeapon: {fileID: 0}
+  currentWeaponIndex: 0
   weaponHolder: {fileID: 1632321638}
+--- !u!1 &6282368190025024494
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6824670883654313516}
+  m_Layer: 0
+  m_Name: ShootPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6824670883654313516
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6282368190025024494}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5699589673805162064}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7116528795618954247
 GameObject:
   m_ObjectHideFlags: 0
@@ -252,6 +281,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 6824670883654313516}
   - {fileID: 1632321639}
   m_Father: {fileID: 1954010102295653977}
   m_RootOrder: 0

@@ -9,8 +9,7 @@ namespace Character
     {
         //// WEAPONS ////
 
-        public GameObject TestGun;
-        public GameObject TestRiffle;
+        public GameObject Gun;
 
         /////////////////
         
@@ -27,7 +26,7 @@ namespace Character
             
             if (weapons.Count == 0) // Base weapon
             {
-                GameObject newWeapon = Instantiate(TestGun, weaponHolder.transform);
+                GameObject newWeapon = Instantiate(Gun, weaponHolder.transform);
                 currentWeapon = newWeapon;
                 weapons.Add(newWeapon);
             }

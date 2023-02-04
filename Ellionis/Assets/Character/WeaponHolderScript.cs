@@ -50,7 +50,7 @@ namespace Character
         {
             Vector3 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
             
-            _direction = (mousePos - transform.position).normalized;
+            _direction = (mousePos - this.transform.position).normalized;
             _angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;
         }
         
@@ -71,7 +71,7 @@ namespace Character
             {
                 var weaponTransform = weapon.transform;
                 weaponTransform.localScale = new Vector3(1,1,1);
-                weaponTransform.localRotation = Quaternion.Euler(0,0,-45);
+                weaponTransform.localRotation = Quaternion.Euler(0,0,315);
             }
             else
             {

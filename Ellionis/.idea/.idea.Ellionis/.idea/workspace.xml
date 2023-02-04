@@ -6,21 +6,32 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Down.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Down.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Left.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Left.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Right.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Right.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Up.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Walk_Up.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Down.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Down.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Left.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Left.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Right.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Right.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Up.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/Player_Idle_Up.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGun.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGun.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGunScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGun.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGun.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGunScript.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGunScript.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/icon560.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestGun/icon560.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/TestRiffle.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/TestRiffle.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/TestRiffleScript.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/TestRiffleScript.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/icon564.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/TestRiffle/icon564.png.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Character.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Character.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker0-prev.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/AssetImportWorker0-prev.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/AssetImportWorker0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker1-prev.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/AssetImportWorker1-prev.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker1.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/AssetImportWorker1.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-AssetImportWorker0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-AssetImportWorker0.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker0-prev.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/AssetImportWorker1-prev.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,7 +42,6 @@
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Cursor/CursorScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Items/Gun/TestGun/TestGunScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -122,6 +132,7 @@
       <workItem from="1675430946851" duration="6261000" />
       <workItem from="1675445581147" duration="11253000" />
       <workItem from="1675501937416" duration="8297000" />
+      <workItem from="1675521803533" duration="5624000" />
     </task>
     <servers />
   </component>
