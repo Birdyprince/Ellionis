@@ -376,30 +376,6 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 960172312, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: LittleGun
-      value: 
-      objectReference: {fileID: 8420945833382158826, guid: 04a1c3f7ae67c15479437010b1e73288, type: 3}
-    - target: {fileID: 1632321639, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.92387956
-      objectReference: {fileID: 0}
-    - target: {fileID: 1632321639, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1632321639, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1632321639, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.38268343
-      objectReference: {fileID: 0}
-    - target: {fileID: 1632321639, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: -45
-      objectReference: {fileID: 0}
     - target: {fileID: 1954010102295653977, guid: 01bdcdfa693d95a45bf03ecfd0a7a81a, type: 3}
       propertyPath: m_RootOrder
       value: 2

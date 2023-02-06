@@ -33,23 +33,16 @@ namespace Character
         public GameObject currentWeapon;                            // Arme portée par le joueur
         public int currentWeaponIndex;                              // Index de l'arme portée par le joueur
         public GameObject weaponHolder;                             // Référence au weaponHolder
-
-        private WeaponHolderScript _holderScript;                   // Référence au script du weaponHolder
+        public WeaponHolderScript holderScript;                     // Référence au script du weaponHolder
         
         void Start()
         {
-            _holderScript = weaponHolder.GetComponent<WeaponHolderScript>(); // Récupère le script
-            
-            if (weapons.Count == 0) // Équipe l'arme de base au joueur
-            {
-                AddWeapon(LittleGun, true);
-            }
+            AddWeapon(LittleGun, true); // Équipe l'arme de base au joueur
         }
         
         void Update()
         {
         }
-
         
         
         
@@ -64,21 +57,28 @@ namespace Character
             
             currentWeapon = weaponToAdd;
             currentWeaponIndex = weapons.Count - 1;
+            
+            holderScript.SetWeaponPosition(currentWeapon);                          // Change la position de l'arme en fonction de son type
         }
+        
+        
+        
         
         private void ChangeWeapon(int index) // Change d'arme avec celle d'indice i
         {
-            if (weapons.Count == 1) return;             // Annule si qu'une seule arme
+            if (weapons.Count == 1) return;                 // Annule si qu'une seule arme
             
-            currentWeapon.SetActive(false);             // Ancienne arme désactvée (se retire)
+            currentWeapon.SetActive(false);                 // Ancienne arme désactvée (se retire)
 
-            GameObject newWeapon = weapons[index];      // Récupère la nouvelle arme
+            GameObject weaponToAdd = weapons[index];        // Récupère la nouvelle arme
 
-            newWeapon.transform.SetSiblingIndex(0);     // La nouvelle arme devient le fils i = 0 de weaponHolder
-            newWeapon.SetActive(true);                  // La nouvelle arme devient active (apparait)
+            weaponToAdd.transform.SetSiblingIndex(0);       // La nouvelle arme devient le fils i = 0 de weaponHolder
+            weaponToAdd.SetActive(true);                    // La nouvelle arme devient active (apparait)
 
-            currentWeapon = newWeapon;
+            currentWeapon = weaponToAdd;
             currentWeaponIndex = index;
+            
+            holderScript.SetWeaponPosition(currentWeapon);  // Change la position de l'arme en fonction de son type
         }
     }
 }
