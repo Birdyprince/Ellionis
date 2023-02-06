@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: -2966924675004925437}
   - component: {fileID: -254868057901759227}
   m_Layer: 0
-  m_Name: Cursor
+  m_Name: CrosshairObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

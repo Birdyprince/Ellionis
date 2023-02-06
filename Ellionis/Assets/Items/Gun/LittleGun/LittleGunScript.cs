@@ -10,19 +10,21 @@ namespace Items.Gun.LittleGun
         public override int Damage { get; protected set; } = 10;
         public override string Name { get; protected set; } = "Little Gun";
 
-        public Transform Gun;
-        public GameObject bullet;
+        public Transform Gun;           // Référence à l'arme
+        public GameObject bullet;       // Référence à son projectile
+
+        public Animator animator;
 
         private Vector2 _direction;
-        private Transform _shootPoint;
+        private Transform _shootPoint;  // Spawn point des projectiles
 
-        private float _fireRate = 3f;
+        private float _fireRate = 1.75f;
         private float _shotReady;
 
 
         void Start()
         {
-            _shootPoint = transform.parent.transform.parent.Find("ShootPoint");
+            _shootPoint = transform.parent.transform.parent.Find("ShootPoint"); // Récupère l'objet fils ShootPoint
         }
         
         void Update()
@@ -34,8 +36,10 @@ namespace Items.Gun.LittleGun
             {
                 if (Time.time > _shotReady)
                 {
-                    _shotReady = Time.time + 1 / _fireRate;
-                    Shoot(350f);
+                    _shotReady = Time.time + 1 / _fireRate;     // Set _shotReady pour calculer le firerate au prochain appel
+                    
+                    Shoot(500f);
+                    animator.SetTrigger("Shoot");               // Animation de recule
                 }
             }
         }
@@ -46,6 +50,7 @@ namespace Items.Gun.LittleGun
         {
             GameObject newBullet = Instantiate(bullet, _shootPoint.position, _shootPoint.rotation);
             newBullet.GetComponent<Rigidbody2D>().AddForce(newBullet.transform.right * bulletSpeed);
+            
             Destroy(newBullet, 3f);
         }
     }
