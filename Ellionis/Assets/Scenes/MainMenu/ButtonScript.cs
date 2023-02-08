@@ -9,34 +9,60 @@ namespace Scenes.MainMenu
 {
     public class ButtonScript : MonoBehaviour
     {
-
         public Canvas canvas;
         
         private GameObject button;
         private TextMeshProUGUI text;
+        private MenuScript menu;
 
         private void Start()
         {
             button = this.GetComponent<GameObject>();
             text = this.GetComponentInChildren<TextMeshProUGUI>();
-            
-            canvas.transform.Find("Multijoueur").gameObject.SetActive(false);
+            menu = canvas.GetComponent<MenuScript>();
         }
 
+        
+        
         public void DisplayMainMenu() // Affiche le menu
         {
             NormalText();
-            canvas.transform.Find("MainMenu").gameObject.SetActive(true);
-            canvas.transform.Find("Multijoueur").gameObject.SetActive(false);
+            menu.DisplayMenu(0);
         }
         
         public void DisplayMultijoueur() // Affiche le menu multijoueur
         {
             NormalText();
-            canvas.transform.Find("MainMenu").gameObject.SetActive(false);
-            canvas.transform.Find("Multijoueur").gameObject.SetActive(true);
+            menu.DisplayMenu(1);
         }
 
+        public void DisplayOptions() // Affiche le menu Options
+        {
+            NormalText();
+            menu.DisplayMenu(2);
+        }
+
+
+
+        public void FullScreen()
+        {
+            Screen.fullScreen = true;
+        }
+        
+        public void Windowed()
+        {
+            Screen.fullScreen = false;
+        }
+
+
+
+        public void QuitGame()
+        {
+            Application.Quit();
+        }
+        
+        
+        
         public void Underline() // Met le texte du bouton en italique
         {
             text.fontStyle = FontStyles.Underline;
