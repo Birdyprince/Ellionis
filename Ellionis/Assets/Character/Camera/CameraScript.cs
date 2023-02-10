@@ -10,18 +10,17 @@ public class CameraScript : MonoBehaviour
     
     private Vector3 _velocity = Vector3.zero;
     
-    
     void FixedUpdate()
     {
         var position = transform.position;
         
         Vector3 movePosition = target.position + offset;
         Vector3 mousePosition = Input.mousePosition;
-        mousePosition = Camera.main!.ScreenToWorldPoint(mousePosition);
+        mousePosition = GetComponent<Camera>().ScreenToWorldPoint(mousePosition);
         Vector3 direction = (mousePosition - position).normalized;
 
         position = Vector3.SmoothDamp(position, movePosition, ref _velocity, damping);
-        position += direction * 6f * Time.deltaTime;
+        position += direction * 5f * Time.deltaTime;
         transform.position = position;
     }
 }
