@@ -1,6 +1,8 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Photon.Pun;
 
 namespace Character
 {
@@ -24,26 +26,30 @@ namespace Character
         public Rigidbody2D rb2d;
         public Animator animator;
         
+        [SerializeField] public Camera cam;
+        
         private Vector2 _movement;
         private Vector3 _mousePosition;
         
-        
-        void Update()
-        {
-            // Input -> Movement
-            _movement.x = Input.GetAxisRaw("Horizontal");   // gère les inputs droite et gauche
-            _movement.y = Input.GetAxisRaw("Vertical");     // gère les inputs haut et bas
-            _movement = _movement.normalized;               // gère la vitesse en diagonale
+        private PhotonView _view;
 
-            // Mouse Position -> Animation
-            _mousePosition = Input.mousePosition;                   // récupère la position de la souris
-            CenterMouse(ref _mousePosition);                        // fonction aux qui centre les coordonnées
-            animator.SetFloat("Horizontal", _mousePosition.x);      // envoie les coordonnées à l'animator
-            animator.SetFloat("Vertical", _mousePosition.y);
-            animator.SetFloat("Speed", _movement.magnitude);
-            // L'animator tourne automatiquement le personnage selon les coordonées
+        private void Start()
+        {
+            _view = GetComponent<PhotonView>();
+
+            if (!_view.IsMine)
+            {
+                cam.enabled = false;
+            }
         }
 
+        void Update()
+        {
+            if (_view.IsMine)
+            {
+                MovementInput(); // Récupère les input pour update la position du personnage
+            }
+        }
         
         void FixedUpdate()
         {
@@ -51,18 +57,33 @@ namespace Character
         }
 
         
+        
+
+        void MovementInput()
+        {
+            // Input -> Movement
+            _movement.x = Input.GetAxisRaw("Horizontal"); // gère les inputs droite et gauche
+            _movement.y = Input.GetAxisRaw("Vertical"); // gère les inputs haut et bas
+            _movement = _movement.normalized; // gère la vitesse en diagonale
+
+            // Mouse Position -> Animation
+            _mousePosition = Input.mousePosition; // récupère la position de la souris
+            CenterMouse(ref _mousePosition); // fonction aux qui centre les coordonnées
+            animator.SetFloat("Horizontal", _mousePosition.x); // envoie les coordonnées à l'animator
+            animator.SetFloat("Vertical", _mousePosition.y);
+            animator.SetFloat("Speed", _movement.magnitude);
+            // L'animator tourne automatiquement le personnage selon les coordonées
+        }
+        
         void UpdateMovement()
         {
             // Applique un mouvement sur le rigidbody
             rb2d.MovePosition(rb2d.position + _movement * moveSpeed * Time.fixedDeltaTime);
         }
         
-        
-        
-        
-        // Centre le curseur de la souris, l'origine de l'écran n'est pas un coin mais le centre
         void CenterMouse(ref Vector3 mp)
         {
+            // Centre le curseur de la souris, l'origine de l'écran n'est pas un coin mais le centre
             mp.x -= Screen.width / 2;
             mp.y -= Screen.height / 2;
             mp = mp.normalized;

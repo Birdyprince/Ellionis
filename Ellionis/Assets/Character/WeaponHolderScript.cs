@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Items.Gun.LittleGun;
+using Photon.Pun;
 using UnityEngine;
 
 namespace Character
@@ -23,7 +24,7 @@ namespace Character
          */
         
         
-        public GameObject weaponHolder;         // Objet fils de aimRotation
+        public GameObject weaponHolder;          // Objet fils de aimRotation
         public GameObject aimRotation;           // Objet fils de CharacterObject
         
         private Vector2 _direction;
@@ -31,17 +32,22 @@ namespace Character
 
         private bool _isPositiveScale;          // Permet de ne pas appliquer FlipHolder() à chaque frame
 
+        private PhotonView _view;
+
         void Start()
         {
+            _view = transform.root.GetComponent<PhotonView>();
         }
 
         void Update()
         {
-            UpdateAimRotation(); // Updates _angle en fonction de la souris
-            
-            _isPositiveScale = weaponHolder.transform.localScale.x > 0; // Récupère la rotation de l'arme pour UpdateFlip()
-            var whTransform = weaponHolder.transform;
-            UpdateFlip(ref whTransform);                                // Retourne l'arme si elle est à gauche
+            if (_view.IsMine)
+            {
+                UpdateAimRotation(); // Updates _angle en fonction de la souris
+                _isPositiveScale = weaponHolder.transform.localScale.x > 0; // Récupère la rotation de l'arme pour UpdateFlip()
+                var whTransform = weaponHolder.transform;
+                UpdateFlip(ref whTransform); // Retourne l'arme si elle est à gauche
+            }
         }
         
         private void FixedUpdate()
@@ -58,8 +64,6 @@ namespace Character
         } // Est appelé dans WeaponManagerScript à chaque changement d'arme
         
         
-        
-        
         private void UpdateAimRotation() // Calcule la rotation de l'arme en fonction du curseur
         {
             Vector3 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition); // Récupère la position de la souris
@@ -67,8 +71,6 @@ namespace Character
             _direction = (mousePos - this.transform.position).normalized;            // Calcule la direction par rapport au joueur
             _angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;        // Formule pour calculer l'angle
         }
-        
-        
         
         
         private void UpdateFlip(ref Transform weapon)
