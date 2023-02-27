@@ -123,6 +123,38 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &202126354 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 202126354, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+  m_PrefabInstance: {fileID: 1255479558}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &202126357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202126354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 627855c7f81362d41938ffe0b1475957, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SynchronizePosition: 0
+  m_SynchronizeRotation: 1
+  m_SynchronizeScale: 0
+  m_UseLocal: 1
+--- !u!114 &370807808 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 370807808, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+  m_PrefabInstance: {fileID: 1255479558}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b8c4a61274f60b4ea5fb4299cfdbf14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &850825736
 GameObject:
   m_ObjectHideFlags: 0
@@ -262,9 +294,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: CharacterObject
       objectReference: {fileID: 0}
+    - target: {fileID: 2181912424474826698, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_SynchronizeScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2181912424474826698, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_SynchronizeRotation
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: sceneViewId
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: Synchronization
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: ObservedComponents.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: ObservedComponents.Array.data[2]
+      value: 
+      objectReference: {fileID: 202126357}
+    - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: ObservedComponents.Array.data[3]
+      value: 
+      objectReference: {fileID: 370807808}
+    m_RemovedComponents:
+    - {fileID: 2181912424474826698, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}

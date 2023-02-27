@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace Character
 {
-    public class WeaponHolderScript : MonoBehaviour
+    public class WeaponHolderScript : MonoBehaviour, IPunObservable
     {
         /*
          *  CharacterObject Scripts :
@@ -27,81 +27,110 @@ namespace Character
         public GameObject weaponHolder;          // Objet fils de aimRotation
         public GameObject aimRotation;           // Objet fils de CharacterObject
         
+        // POUR LA ROTATION DE L'ARME
         private Vector2 _direction;
         private float _angle;
+        private Quaternion _aimRotation;
 
-        private bool _isPositiveScale;          // Permet de ne pas appliquer FlipHolder() à chaque frame
-
+        // POUR LE SENS DE L'ARME
+        private bool _isPositiveScale;
+        private Vector3 _holderScale;
+        private Quaternion _holderRotation;
+        
         private PhotonView _view;
 
         void Start()
         {
-            _view = transform.root.GetComponent<PhotonView>();
+            _view = transform.GetComponent<PhotonView>();
         }
 
         void Update()
         {
-            if (_view.IsMine)
-            {
-                UpdateAimRotation(); // Updates _angle en fonction de la souris
-                _isPositiveScale = weaponHolder.transform.localScale.x > 0; // Récupère la rotation de l'arme pour UpdateFlip()
-                var whTransform = weaponHolder.transform;
-                UpdateFlip(ref whTransform); // Retourne l'arme si elle est à gauche
-            }
+            if (_view.IsMine) _isPositiveScale = weaponHolder.transform.localScale.x > 0;
         }
         
         private void FixedUpdate()
         {
-            aimRotation.transform.eulerAngles = new Vector3(0, 0, _angle);  // Applique la rotation à aimRotation
-        }
-        
-        
-        
-        
-        public void SetWeaponPosition(GameObject weapon) // Change la position de l'arme en fonction de son type
-        { 
-            aimRotation.transform.localPosition = weapon.CompareTag("Gun") ? new Vector3(0, 0, 0) : new Vector3(0, -0.2f, 0);
-        } // Est appelé dans WeaponManagerScript à chaque changement d'arme
-        
-        
-        private void UpdateAimRotation() // Calcule la rotation de l'arme en fonction du curseur
-        {
-            Vector3 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition); // Récupère la position de la souris
-            
-            _direction = (mousePos - this.transform.position).normalized;            // Calcule la direction par rapport au joueur
-            _angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;        // Formule pour calculer l'angle
-        }
-        
-        
-        private void UpdateFlip(ref Transform weapon)
-        {
-            /*
-             *  Méthode pour appliquer une symétrie à l'objet WeaponHolder, ce qui permet
-             *  à l'arme tenu par le joueur d'être toujours à l'endroit.
-             *  UpdateFlip() analyse si le joueur s'est retourné
-             *  FlipHolder() qui applique la transformation
-             */
-            
-            if (_angle is > 90 or < -90 && _isPositiveScale)
-                FlipHolder(ref weapon, false);
-            else if (_angle is not (> 90 or < -90) && !_isPositiveScale)
-                FlipHolder(ref weapon, true);
-        }
-        
-        public void FlipHolder(ref Transform wh, bool positiveScale)
-        {
-            if (positiveScale)
+            if (_view.IsMine)
             {
-                var holderTransform = wh.transform;
-                holderTransform.localScale = new Vector3(1,1,1);
-                holderTransform.localRotation = Quaternion.Euler(0,0,315);
+                UpdateAimRotation();
+                UpdateFlip();
+            }
+        }
+
+        // VOIR CHATGPT INFOS
+        public void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)
+        {
+            if (stream.IsWriting)
+            {
+                stream.SendNext(_aimRotation);
+                stream.SendNext(_holderRotation);
+                stream.SendNext(_holderScale);
             }
             else
             {
-                var holderTransform = wh.transform;
-                holderTransform.localScale = new Vector3(-1,1,1);
-                holderTransform.localRotation = Quaternion.Euler(0,0,225);
+                _aimRotation = (Quaternion)stream.ReceiveNext();
+                _holderRotation = (Quaternion)stream.ReceiveNext();
+                _holderScale = (Vector3)stream.ReceiveNext();
+                
+                aimRotation.transform.localRotation = Quaternion.Lerp(aimRotation.transform.localRotation, _aimRotation, Time.deltaTime * 10f);
+                weaponHolder.transform.localRotation = _holderRotation;
+                weaponHolder.transform.localScale = _holderScale;
             }
+        }
+        
+        
+        
+        
+        // - - - ROTATION - - -
+        private void UpdateAimRotation() // Procédure qui met à jour la rotation de aimRotation
+        {
+            Vector3 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition); // Récupère la position de la souris
+            _direction = (mousePos - transform.position).normalized;                 // Calcule la direction par rapport au joueur
+            _angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;        // Formule pour calculer l'angle
+            _aimRotation = Quaternion.Euler(0, 0, _angle);                           // Update l'attribut _rotation
+            aimRotation.transform.localRotation = _aimRotation;                      // Applique la rotation
+        }
+        // - - - - - - - - - - -
+        
+        
+        
+        
+        // - - - - FLIP - - - -
+        private void UpdateFlip()
+        {
+            if (_angle is > 90 or < -90 && _isPositiveScale)
+                FlipHolder(false);
+            else if (_angle is not (> 90 or < -90) && !_isPositiveScale)
+                FlipHolder(true);
+        }
+        
+        private void FlipHolder(bool positiveScale) // Procédure qui met à jour le sens de l'arme
+        {
+            if (positiveScale)
+            {
+                _holderRotation = Quaternion.Euler(0, 0, 315);
+                _holderScale = new Vector3(1, 1, 1);
+                weaponHolder.transform.localRotation = _holderRotation;
+                weaponHolder.transform.localScale = _holderScale;
+            }
+            else
+            {
+                _holderRotation = Quaternion.Euler(0, 0, 225);
+                _holderScale = new Vector3(-1, 1, 1);
+                weaponHolder.transform.localRotation = _holderRotation;
+                weaponHolder.transform.localScale = _holderScale;
+            }
+        }
+        // - - - - - - - - - - -
+        
+        
+                
+        
+        public void SetWeaponPosition(GameObject weapon) // Change la position de l'arme en fonction de son type
+        { 
+            aimRotation.transform.localPosition = weapon.CompareTag("Gun") 
+                ? new Vector3(0, 0, 0) : new Vector3(0, -0.2f, 0);
         }
     }
 }

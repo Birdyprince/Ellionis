@@ -53,7 +53,7 @@ namespace Character
         
         void FixedUpdate()
         {
-            UpdateMovement(); // Bouge le personnage
+            UpdateMovement();   // Bouge le personnage
         }
 
         

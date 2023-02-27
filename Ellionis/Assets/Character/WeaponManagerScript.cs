@@ -37,31 +37,21 @@ namespace Character
         
         void Start()
         {
-            AddWeapon(LittleGun, true); // Équipe l'arme de base au joueur
+            AddWeapon(LittleGun, false);    // Équipe l'arme de base au joueur
+            currentWeapon = LittleGun;
+            currentWeaponIndex = 0;
         }
+
         
-        void Update()
+        
+        
+        private void AddWeapon(GameObject weapon, bool equip = true) // Ajoute une arme au joueur
         {
+            weapons.Add(weapon);
+
+            if (equip)
+                ChangeWeapon(weapons.Count - 1);
         }
-        
-        
-        
-        
-        private void AddWeapon(GameObject weapon, bool equip = false) // Ajoute une arme au joueur
-        {
-            GameObject weaponToAdd = Instantiate(weapon, weaponHolder.transform);  // Instantie l'arme
-            weapons.Add(weaponToAdd);                                              // Ajoute l'arme à _weapons
-            
-            // Est-ce que l'arme doit être équipé directement ?
-            if (!equip) return; // Si la fonction s'arrête
-            
-            currentWeapon = weaponToAdd;
-            currentWeaponIndex = weapons.Count - 1;
-            
-            holderScript.SetWeaponPosition(currentWeapon);                          // Change la position de l'arme en fonction de son type
-        }
-        
-        
         
         
         private void ChangeWeapon(int index) // Change d'arme avec celle d'indice i
