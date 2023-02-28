@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Photon.Pun;
 
 
 namespace Items.Gun.LittleGun
@@ -21,32 +22,37 @@ namespace Items.Gun.LittleGun
         private float _fireRate = 1.75f;
         private float _shotReady;
 
+        private PhotonView _view;
+
 
         void Start()
         {
+            _view = transform.root.GetComponent<PhotonView>();
             _shootPoint = transform.parent.transform.parent.Find("ShootPoint"); // Récupère l'objet fils ShootPoint
         }
         
         void Update()
         {
-            Vector2 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
-            _direction = mousePos - (Vector2)_shootPoint.position;
-
-            if (Input.GetMouseButtonDown(0))
+            if (_view.IsMine)
             {
-                if (Time.time > _shotReady)
+                Vector2 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
+                _direction = mousePos - (Vector2)_shootPoint.position;
+
+                if (Input.GetMouseButtonDown(0)) // CLIC GAUCHE
                 {
-                    _shotReady = Time.time + 1 / _fireRate;     // Set _shotReady pour calculer le firerate au prochain appel
-                    
-                    Shoot(500f);
-                    animator.SetTrigger("Shoot");               // Animation de recule
+                    if (Time.time > _shotReady)
+                    {
+                        _shotReady = Time.time + 1 / _fireRate; // Set _shotReady pour calculer le firerate au prochain appel
+
+                        Shoot(100);
+                        animator.SetTrigger("Shoot");           // Animation de recule
+                    }
                 }
             }
         }
 
 
         
-
         private void Shoot(float bulletSpeed)
         {
             GameObject newBullet = Instantiate(bullet, _shootPoint.position, _shootPoint.rotation);
