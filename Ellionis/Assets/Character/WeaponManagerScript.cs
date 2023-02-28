@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -25,6 +26,7 @@ namespace Character
         //// WEAPONS //// (Toutes les armes doivent être référencées)
 
         public GameObject LittleGun;
+        public GameObject AssaultRifle;
 
         /////////////////////////////////////////////////////////////
         
@@ -37,12 +39,29 @@ namespace Character
         
         void Start()
         {
+            AssaultRifle.SetActive(false);
+            
             AddWeapon(LittleGun, false);    // Équipe l'arme de base au joueur
             currentWeapon = LittleGun;
             currentWeaponIndex = 0;
         }
 
-        
+        private void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.R))
+            {
+                AddWeapon(AssaultRifle, false);
+                Debug.Log("Add");
+            }
+
+            if (Input.GetKeyDown(KeyCode.F))
+            {
+                ChangeWeapon((currentWeaponIndex + 1) % weapons.Count);
+                Debug.Log("Change");
+            }
+        }
+
+
         
         
         private void AddWeapon(GameObject weapon, bool equip = true) // Ajoute une arme au joueur
@@ -52,6 +71,8 @@ namespace Character
             if (equip)
                 ChangeWeapon(weapons.Count - 1);
         }
+        
+        
         
         
         private void ChangeWeapon(int index) // Change d'arme avec celle d'indice i
