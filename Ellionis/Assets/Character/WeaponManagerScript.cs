@@ -110,7 +110,7 @@ namespace Character
         
         
         
-        private void InitWeapons() { _view.RPC("SetAllWeaponsInactive", RpcTarget.AllBuffered); }
+        private void InitWeapons() { _view.RPC("SetAllWeaponsFalse", RpcTarget.AllBuffered); }
         
         [PunRPC]
         private void SetAllWeaponsFalse()
