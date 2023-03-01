@@ -8,19 +8,19 @@ using UnityEngine.Serialization;
 
 public class Skeleton : MonoBehaviour
 {
-    // Start is called before the first frame update
-    public float speed = 4;
+    private float speed = 1;
     private Transform target;
-    public float checkRadius = 5;
-    public float AttackRadius = 2; 
+    private float checkRadius = 4;
+    private float attackRadius = 1; 
     private Rigidbody2D rb;
-    public bool shouldRotate;
+    private bool shouldRotate;
 
+    private float angle = 0;
     private Animator anim;
     private Vector2 movement;
-    [FormerlySerializedAs("direction")] public Vector3 dir;
+    public Vector3 dir;
 
-    public LayerMask whatIsPlayer;
+    [FormerlySerializedAs("whatIsPlayer")] public LayerMask isPlayer;
 
     private bool IsInAttackRange;
     private bool IsInChaseRange;
@@ -35,22 +35,24 @@ public class Skeleton : MonoBehaviour
 
     private void Update()
     {
-        anim.SetBool("IsRunning", IsInChaseRange);
-
-        IsInChaseRange = Physics2D.OverlapCircle(transform.position, checkRadius, whatIsPlayer);
-        IsInAttackRange = Physics2D.OverlapCircle(transform.position, AttackRadius, whatIsPlayer);
+        var position = transform.position;
         
-        
-        dir = target.position - transform.position;
-        float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
-        dir.Normalize();
-        movement = dir;
-        if (shouldRotate)
-        {
+        // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
+        // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
 
-            anim.SetFloat("X", dir.x);
-            anim.SetFloat("Y", dir.y);
-        }
+        float distance = Vector3.Distance(position, target.position);
+        
+        IsInChaseRange = distance <= checkRadius;
+        IsInAttackRange = distance <= attackRadius;
+
+        // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+        
+        dir = target.position - position;
+        dir = dir.normalized;
+        movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
+
+        anim.SetFloat("X", dir.x);
+        anim.SetFloat("Speed", movement.magnitude);
     }
 
 
@@ -58,7 +60,7 @@ public class Skeleton : MonoBehaviour
     {
         if (IsInChaseRange && !IsInAttackRange)
         {
-            MoveCharacter(movement);
+            MoveCharacter();
         }
 
         if (IsInAttackRange)
@@ -68,9 +70,9 @@ public class Skeleton : MonoBehaviour
 
     }
 
-    private void MoveCharacter(Vector2 dir)
+    private void MoveCharacter()
     {
-        rb.MovePosition((Vector2)transform.position + (dir * speed * Time.deltaTime));
+        rb.MovePosition(rb.position + movement * speed * Time.deltaTime);
     }
     
 }
