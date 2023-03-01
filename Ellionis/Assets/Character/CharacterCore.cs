@@ -20,7 +20,7 @@ namespace Character
          *  WeaponManagerScript : Script permettant de gérer les armes que possède le joueur.
          */
         
-        public int Health { get; private set; } = 5;
+        public int Health { get; set; } = 5;
         public int Armor { get; private set; } = 0;
         public PlayerController pc;
 
