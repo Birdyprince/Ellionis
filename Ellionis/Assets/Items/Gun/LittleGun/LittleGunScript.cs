@@ -59,6 +59,13 @@ namespace Items.Gun.LittleGun
             }
         }
 
+        private void OnDisable()
+        {
+            _shooting = false;
+        }
+        
+        
+        
 
         [PunRPC]
         public void BulletShoot()

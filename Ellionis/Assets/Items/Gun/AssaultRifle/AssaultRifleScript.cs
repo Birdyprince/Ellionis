@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -19,7 +20,7 @@ namespace Items.Gun.AssaultRifle
         private Transform _shootPoint;  // Spawn point des projectiles
 
         private float _bulletSpeed = 900f; 
-        private float _fireRate = 3f;
+        private float _fireRate = 5f;
         private float _shotReady = 0;
         private bool _shooting = false;
 
@@ -51,12 +52,19 @@ namespace Items.Gun.AssaultRifle
                         _shotReady = Time.time + 1 / _fireRate;                     // Set _shotReady pour calculer le firerate au prochain appel
 
                         _gunView.RPC("BulletShoot", RpcTarget.All);
-                        // animator.SetTrigger("Shoot");                            // Animation de recule
+                        animator.SetTrigger("Shoot");                            // Animation de recule
                     }
                 }
             }
         }
 
+        private void OnDisable()
+        {
+            _shooting = false;
+        }
+
+        
+        
 
         [PunRPC]
         public void BulletShoot()

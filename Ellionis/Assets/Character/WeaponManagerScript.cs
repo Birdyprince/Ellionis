@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Photon.Pun;
 
 
 namespace Character
@@ -25,7 +26,8 @@ namespace Character
         
         //// WEAPONS //// (Toutes les armes doivent être référencées)
 
-        public GameObject LittleGun;
+        public GameObject None;
+        public GameObject SmallGun;
         public GameObject AssaultRifle;
 
         /////////////////////////////////////////////////////////////
@@ -36,60 +38,85 @@ namespace Character
         public int currentWeaponIndex;                              // Index de l'arme portée par le joueur
         public GameObject weaponHolder;                             // Référence au weaponHolder
         public WeaponHolderScript holderScript;                     // Référence au script du weaponHolder
-        
+
+        private PhotonView _view;
+
         void Start()
         {
-            AssaultRifle.SetActive(false);
-            
-            AddWeapon(LittleGun, false);    // Équipe l'arme de base au joueur
-            currentWeapon = LittleGun;
-            currentWeaponIndex = 0;
+            _view = transform.root.GetComponent<PhotonView>();
+
+            if (_view.IsMine)
+            {
+                AddWeapon(None);
+                InitWeapons();
+            }
         }
 
         private void Update()
         {
-            if (Input.GetKeyDown(KeyCode.R))
+            if (_view.IsMine)
             {
-                AddWeapon(AssaultRifle, false);
-                Debug.Log("Add");
-            }
+                // Debug.Log(currentWeaponIndex);
+                
+                if (Input.GetKeyDown(KeyCode.T))
+                {
+                    foreach (GameObject weapon in weapons) Debug.Log(weapon.name);
+                }
+                
+                if (Input.GetKeyDown(KeyCode.R))
+                {
+                    AddWeapon(SmallGun);
+                    AddWeapon(AssaultRifle);
+                }
 
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                ChangeWeapon((currentWeaponIndex + 1) % weapons.Count);
-                Debug.Log("Change");
+                if (Input.GetKeyDown(KeyCode.F))
+                {
+                    NextWeapon();
+                }
             }
         }
 
-
         
         
-        private void AddWeapon(GameObject weapon, bool equip = true) // Ajoute une arme au joueur
+        
+        public void AddWeapon(GameObject weapon)
         {
-            weapons.Add(weapon);
+            if (weapon.name == None.name) _view.RPC("AddNone", RpcTarget.AllBuffered);
+            if (weapon.name == SmallGun.name) _view.RPC("AddSmallGun", RpcTarget.AllBuffered);
+            if (weapon.name == AssaultRifle.name) _view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
+        }
+        
+        [PunRPC] public void AddNone() { weapons.Add(None); }
+        [PunRPC] public void AddSmallGun() { weapons.Add(SmallGun); }
+        [PunRPC] public void AddAssaultRifle() { weapons.Add(AssaultRifle); }
 
-            if (equip)
-                ChangeWeapon(weapons.Count - 1);
+
+
+
+        public void NextWeapon()
+        {
+            currentWeaponIndex = (currentWeaponIndex + 1) % weapons.Count;
+            _view.RPC("SetActiveWeapon", RpcTarget.AllBuffered, currentWeaponIndex);
+        }
+
+        [PunRPC]
+        public void SetActiveWeapon(int index)
+        {
+            foreach (GameObject weapon in weapons) weapon.SetActive(false);
+            currentWeapon = weapons[index];
+            currentWeapon.gameObject.SetActive(true);
         }
         
         
         
         
-        private void ChangeWeapon(int index) // Change d'arme avec celle d'indice i
+        private void InitWeapons() { _view.RPC("SetAllWeaponsInactive", RpcTarget.AllBuffered); }
+        
+        [PunRPC]
+        private void SetAllWeaponsFalse()
         {
-            if (weapons.Count == 1) return;                 // Annule si qu'une seule arme
-            
-            currentWeapon.SetActive(false);                 // Ancienne arme désactvée (se retire)
-
-            GameObject weaponToAdd = weapons[index];        // Récupère la nouvelle arme
-
-            weaponToAdd.transform.SetSiblingIndex(0);       // La nouvelle arme devient le fils i = 0 de weaponHolder
-            weaponToAdd.SetActive(true);                    // La nouvelle arme devient active (apparait)
-
-            currentWeapon = weaponToAdd;
-            currentWeaponIndex = index;
-            
-            holderScript.SetWeaponPosition(currentWeapon);  // Change la position de l'arme en fonction de son type
+            SmallGun.SetActive(false);
+            AssaultRifle.SetActive(false);
         }
     }
 }
