@@ -47,8 +47,8 @@ namespace Character
 
             if (_view.IsMine)
             {
-                AddWeapon(None);
                 InitWeapons();
+                AddWeapon(None);
             }
         }
 

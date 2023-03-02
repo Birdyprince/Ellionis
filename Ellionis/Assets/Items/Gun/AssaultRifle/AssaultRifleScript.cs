@@ -19,6 +19,7 @@ namespace Items.Gun.AssaultRifle
         private Vector2 _direction;
         private Transform _shootPoint;  // Spawn point des projectiles
 
+        public readonly int MaxAmmo = 20;
         public int ammo = 20;
         private bool _reloading = false;
         private float _bulletSpeed = 900f; 
@@ -26,13 +27,21 @@ namespace Items.Gun.AssaultRifle
         private float _shotReady = 0;
         private bool _shooting = false;
 
+        private HudScript HUD;
+        private SpriteRenderer _sr;
+        
         private PhotonView _view;
         private PhotonView _gunView;
         
-        void Start()
+        void Awake()
         {
-            _view = transform.root.GetComponent<PhotonView>();
+            var root = transform.root;
+            
+            _view = root.GetComponent<PhotonView>();
             _gunView = transform.GetComponent<PhotonView>();
+            
+            HUD = root.Find("Camera").Find("HUD").GetComponent<HudScript>();
+            _sr = GetComponent<SpriteRenderer>();
             
             _shootPoint = transform.parent.transform.parent.Find("ShootPoint"); // Récupère l'objet fils ShootPoint
         }
@@ -41,6 +50,7 @@ namespace Items.Gun.AssaultRifle
         {
             if (_view.IsMine)
             {
+                // DIRECTION DE TIR
                 Vector2 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
                 _direction = mousePos - (Vector2)_shootPoint.position;
 
@@ -64,8 +74,11 @@ namespace Items.Gun.AssaultRifle
                 if (Input.GetKeyDown(KeyCode.R) && !_reloading)
                 {
                     _reloading = true;
+                    HUD.Reload(true);
                     StartCoroutine(Reload());
                 }
+                
+                HUD.UpdateAmmo(ammo, MaxAmmo);
             }
         }
 
@@ -73,6 +86,14 @@ namespace Items.Gun.AssaultRifle
         {
             _shooting = false;
             _reloading = false;
+        }
+
+        private void OnEnable()
+        {
+            if (HUD is not null)
+            {
+                HUD.UpdateWeaponSprite(_sr.sprite);
+            }
         }
 
         
@@ -87,11 +108,15 @@ namespace Items.Gun.AssaultRifle
             Destroy(newBullet, 3f);
         }
         
+        
+        
+        
         IEnumerator Reload()
         {
             yield return new WaitForSeconds(1.75f);     // Temps de rechargement
-            ammo = 20;
+            ammo = MaxAmmo;
             _reloading = false;
+            HUD.Reload(false);
         }
     }
 }

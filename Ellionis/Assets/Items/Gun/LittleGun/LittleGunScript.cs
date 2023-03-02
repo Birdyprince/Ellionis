@@ -1,8 +1,10 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using Photon.Pun;
 using Photon.Pun.Demo.Asteroids;
+using TMPro;
 
 
 namespace Items.Gun.LittleGun
@@ -20,21 +22,29 @@ namespace Items.Gun.LittleGun
         private Vector2 _direction;
         private Transform _shootPoint;  // Spawn point des projectiles
 
+        public readonly int MaxAmmo = 9;
         public int ammo = 9;
         private bool _reloading = false;
         private float _bulletSpeed = 600f; 
         private float _fireRate = 1.75f;
         private float _shotReady = 0;
         private bool _shooting = false;
+
+        private HudScript HUD;
+        private SpriteRenderer _sr;
         
         private PhotonView _view;
         private PhotonView _gunView;
-
-
-        void Start()
+        
+        void Awake()
         {
-            _view = transform.root.GetComponent<PhotonView>();
+            var root = transform.root;
+            
+            _view = root.GetComponent<PhotonView>();
             _gunView = transform.GetComponent<PhotonView>();
+
+            HUD = root.Find("Camera").Find("HUD").GetComponent<HudScript>();
+            _sr = GetComponent<SpriteRenderer>();
             
             _shootPoint = transform.parent.transform.parent.Find("ShootPoint"); // Récupère l'objet fils ShootPoint
         }
@@ -68,8 +78,11 @@ namespace Items.Gun.LittleGun
                 if (Input.GetKeyDown(KeyCode.R) && !_reloading)
                 {
                     _reloading = true;
+                    HUD.Reload(true);
                     StartCoroutine(Reload());
                 }
+                
+                HUD.UpdateAmmo(ammo, MaxAmmo);
             }
         }
 
@@ -78,7 +91,15 @@ namespace Items.Gun.LittleGun
             _shooting = false;
             _reloading = false;
         }
-        
+
+        private void OnEnable()
+        {
+            if (HUD is not null)
+            {
+                HUD.UpdateWeaponSprite(_sr.sprite);
+            }
+        }
+
         
         
 
@@ -97,8 +118,9 @@ namespace Items.Gun.LittleGun
         IEnumerator Reload()
         {
             yield return new WaitForSeconds(1);     // Temps de rechargement
-            ammo = 9;
+            ammo = MaxAmmo;
             _reloading = false;
+            HUD.Reload(false);
         }
     }
 }
