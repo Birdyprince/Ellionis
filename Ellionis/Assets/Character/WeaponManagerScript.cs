@@ -56,14 +56,7 @@ namespace Character
         {
             if (_view.IsMine)
             {
-                // Debug.Log(currentWeaponIndex);
-                
-                if (Input.GetKeyDown(KeyCode.T))
-                {
-                    foreach (GameObject weapon in weapons) Debug.Log(weapon.name);
-                }
-                
-                if (Input.GetKeyDown(KeyCode.R))
+                if (Input.GetKeyDown(KeyCode.G))
                 {
                     AddWeapon(SmallGun);
                     AddWeapon(AssaultRifle);
