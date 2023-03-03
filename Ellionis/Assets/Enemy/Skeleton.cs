@@ -22,8 +22,12 @@ public class Skeleton : MonoBehaviour
 
     [FormerlySerializedAs("whatIsPlayer")] public LayerMask isPlayer;
 
+    private float attackSpeed = 1f;
+    private float time_attack;
+    
     private bool IsInAttackRange;
     private bool IsInChaseRange;
+    private int durationoftheattack;
 
     private void Start()
     {
@@ -35,8 +39,8 @@ public class Skeleton : MonoBehaviour
 
     private void Update()
     {
+
         var position = transform.position;
-        
         // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
         // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
 
@@ -50,6 +54,25 @@ public class Skeleton : MonoBehaviour
         dir = target.position - position;
         dir = dir.normalized;
         movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
+        if (IsInChaseRange && IsInAttackRange)
+        {
+            anim.SetBool("IsAttacking", true);
+            if (attackSpeed <= time_attack)
+            {
+                target.GetComponent<CharacterCore>().Health -= 1;
+                time_attack = 0;
+            }
+            else
+            {
+                time_attack += Time.deltaTime;
+            }
+        }
+        else
+        {
+            anim.SetBool("IsAttacking", false);
+            time_attack = 0;
+        }
+            
 
         anim.SetFloat("X", dir.x);
         anim.SetFloat("Speed", movement.magnitude);
@@ -65,6 +88,7 @@ public class Skeleton : MonoBehaviour
 
         if (IsInAttackRange)
         {
+            
             rb.velocity = Vector2.zero;
         }
 
