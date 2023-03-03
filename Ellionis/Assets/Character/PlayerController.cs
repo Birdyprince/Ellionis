@@ -22,7 +22,6 @@ namespace Character
          *  WeaponManagerScript : Script permettant de gérer les armes que possède le joueur.
          */
         private float horizontal;
-        [SerializeField] private Rigidbody2D rb;
         [SerializeField] private Transform groundCheck;
         [SerializeField] private LayerMask groundLayer;
         [SerializeField] private TrailRenderer tr;
@@ -77,7 +76,7 @@ namespace Character
             {
                 return;
             }
-            rb.velocity = new Vector2(horizontal * moveSpeed, rb.velocity.y);
+            rb2d.velocity = new Vector2(horizontal * moveSpeed, rb2d.velocity.y);
             
            
         }
@@ -118,13 +117,13 @@ namespace Character
         {
             canDash = false;
             isDashing = true;
-            float originalGravity = rb.gravityScale;
-            rb.gravityScale = 0f;
-            rb.velocity = new Vector2(transform.localScale.x * dashingPower, 0f);
+            float originalGravity = rb2d.gravityScale;
+            rb2d.gravityScale = 0f;
+            rb2d.velocity = new Vector2(transform.localScale.x * dashingPower, 0f);
             tr.emitting = true;
             yield return new WaitForSeconds(dashingTime);
             tr.emitting = false;
-            rb.gravityScale = originalGravity;
+            rb2d.gravityScale = originalGravity;
             isDashing = false;
             yield return new WaitForSeconds(dashingCooldown);
             canDash = true;

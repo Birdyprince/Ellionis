@@ -471,6 +471,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97d24cce6bce2dd48a664c94e7fa9946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  groundCheck: {fileID: 0}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  tr: {fileID: 0}
   moveSpeed: 5
   rb2d: {fileID: 1954010102295653983}
   animator: {fileID: 658858359}
@@ -504,6 +509,8 @@ MonoBehaviour:
   None: {fileID: 4812632139042487117}
   SmallGun: {fileID: 149892233}
   AssaultRifle: {fileID: 1967906269330522252}
+  Bow: {fileID: 0}
+  Axe: {fileID: 0}
   weapons: []
   currentWeapon: {fileID: 0}
   currentWeaponIndex: 0
