@@ -23,7 +23,7 @@ namespace Items.Gun.LittleGun
         private Transform _shootPoint;  // Spawn point des projectiles
 
         public readonly int MaxAmmo = 9;
-        public int ammo = 9;
+        [NonSerialized] public int ammo = 9;
         private bool _reloading = false;
         private float _bulletSpeed = 600f; 
         private float _fireRate = 1.75f;

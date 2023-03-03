@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -21,7 +22,7 @@ namespace Items.Gun.Bow
         private Transform _shootPoint; // Spawn point des projectiles
 
         public readonly int MaxAmmo = -1;
-        public int ammo = -1;
+        [NonSerialized] public int ammo = -1;
         private float _bulletSpeed = 1000;
         private float _fireRate = 1f;
         private float _shotReady = 0;

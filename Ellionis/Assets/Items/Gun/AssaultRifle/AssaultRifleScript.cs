@@ -20,7 +20,7 @@ namespace Items.Gun.AssaultRifle
         private Transform _shootPoint;  // Spawn point des projectiles
 
         public readonly int MaxAmmo = 20;
-        public int ammo = 20;
+        [NonSerialized] public int ammo = 20;
         private bool _reloading = false;
         private float _bulletSpeed = 900f; 
         private float _fireRate = 5f;
