@@ -29,6 +29,8 @@ namespace Character
         public GameObject None;
         public GameObject SmallGun;
         public GameObject AssaultRifle;
+        public GameObject Bow;
+        public GameObject Axe; 
 
         /////////////////////////////////////////////////////////////
         
@@ -66,7 +68,8 @@ namespace Character
                 if (Input.GetKeyDown(KeyCode.R))
                 {
                     AddWeapon(SmallGun);
-                    AddWeapon(AssaultRifle);
+                    //AddWeapon(AssaultRifle);
+                    AddWeapon(Bow);
                 }
 
                 if (Input.GetKeyDown(KeyCode.F))
@@ -84,11 +87,15 @@ namespace Character
             if (weapon.name == None.name) _view.RPC("AddNone", RpcTarget.AllBuffered);
             if (weapon.name == SmallGun.name) _view.RPC("AddSmallGun", RpcTarget.AllBuffered);
             if (weapon.name == AssaultRifle.name) _view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
+            if (weapon.name == AssaultRifle.name) _view.RPC("Bow", RpcTarget.AllBuffered);
+            if (weapon.name == AssaultRifle.name) _view.RPC("Axe", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
         [PunRPC] public void AddSmallGun() { weapons.Add(SmallGun); }
         [PunRPC] public void AddAssaultRifle() { weapons.Add(AssaultRifle); }
+        [PunRPC] public void AddBow() { weapons.Add(Bow); }
+        [PunRPC] public void AddAxe() { weapons.Add(Axe); }
 
 
 
@@ -117,6 +124,8 @@ namespace Character
         {
             SmallGun.SetActive(false);
             AssaultRifle.SetActive(false);
+            Bow.SetActive(false);
+            Axe.SetActive(false);
         }
     }
 }

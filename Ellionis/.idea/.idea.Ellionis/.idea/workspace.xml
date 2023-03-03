@@ -6,17 +6,13 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/icon565.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/icon565.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/icon565.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/icon565.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGun.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGun.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -62,7 +58,7 @@
     ]
   }
 }</component>
-  <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+  <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor &amp; Play">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="$PROJECT_DIR$/../../testbuilds/first\Ellionis.exe" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -141,6 +137,14 @@
       <workItem from="1677594397979" duration="6107000" />
       <workItem from="1677605301701" duration="5964000" />
       <workItem from="1677682847571" duration="4173000" />
+      <workItem from="1677692408702" duration="573000" />
+      <workItem from="1677693200205" duration="12000" />
+      <workItem from="1677693287222" duration="2984000" />
+      <workItem from="1677749773158" duration="8152000" />
+      <workItem from="1677758759995" duration="7000" />
+      <workItem from="1677764592161" duration="12321000" />
+      <workItem from="1677799011769" duration="302000" />
+      <workItem from="1677839616313" duration="4656000" />
     </task>
     <servers />
   </component>

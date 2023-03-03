@@ -21,7 +21,16 @@ namespace Character
          *
          *  WeaponManagerScript : Script permettant de gérer les armes que possède le joueur.
          */
-
+        private float horizontal;
+        [SerializeField] private Rigidbody2D rb;
+        [SerializeField] private Transform groundCheck;
+        [SerializeField] private LayerMask groundLayer;
+        [SerializeField] private TrailRenderer tr;
+        private bool canDash = true;
+        private bool isDashing = false;
+        private float dashingPower = 24f;
+        private float dashingTime = 0.2f;
+        private float dashingCooldown = 1f;
         public float moveSpeed = 5f;
         public Rigidbody2D rb2d;
         public Animator animator;
@@ -45,15 +54,32 @@ namespace Character
 
         void Update()
         {
+            horizontal = Input.GetAxisRaw("Horizontal");
             if (_view.IsMine)
             {
                 MovementInput(); // Récupère les input pour update la position du personnage
             }
+            if (isDashing)
+            {
+                return;
+            }
+            if (Input.GetKeyDown(KeyCode.LeftShift) && canDash)
+            {
+                StartCoroutine(Dash());
+            }
         }
+        
         
         void FixedUpdate()
         {
             UpdateMovement();   // Bouge le personnage
+            if (isDashing)
+            {
+                return;
+            }
+            rb.velocity = new Vector2(horizontal * moveSpeed, rb.velocity.y);
+            
+           
         }
 
         
@@ -88,5 +114,21 @@ namespace Character
             mp.y -= Screen.height / 2;
             mp = mp.normalized;
         }
+        private IEnumerator Dash()
+        {
+            canDash = false;
+            isDashing = true;
+            float originalGravity = rb.gravityScale;
+            rb.gravityScale = 0f;
+            rb.velocity = new Vector2(transform.localScale.x * dashingPower, 0f);
+            tr.emitting = true;
+            yield return new WaitForSeconds(dashingTime);
+            tr.emitting = false;
+            rb.gravityScale = originalGravity;
+            isDashing = false;
+            yield return new WaitForSeconds(dashingCooldown);
+            canDash = true;
+        }
     }
+    
 }
