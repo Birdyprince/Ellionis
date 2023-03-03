@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 149892236}
   - component: {fileID: 370807808}
   - component: {fileID: 2069072463708363428}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SmallGun
   m_TagString: Gun
   m_Icon: {fileID: 0}
@@ -178,7 +178,7 @@ GameObject:
   - component: {fileID: 467092670}
   - component: {fileID: 467092672}
   - component: {fileID: 467092671}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: D5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -254,7 +254,7 @@ GameObject:
   - component: {fileID: 478071200}
   - component: {fileID: 478071202}
   - component: {fileID: 478071201}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: H3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -330,7 +330,7 @@ GameObject:
   - component: {fileID: 555536936}
   - component: {fileID: 555536938}
   - component: {fileID: 555536937}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: D3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -406,7 +406,7 @@ GameObject:
   - component: {fileID: 601975139}
   - component: {fileID: 601975141}
   - component: {fileID: 601975140}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: H2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -482,7 +482,7 @@ GameObject:
   - component: {fileID: 651630562}
   - component: {fileID: 651630564}
   - component: {fileID: 651630563}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: H5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -558,7 +558,7 @@ GameObject:
   - component: {fileID: 746107951}
   - component: {fileID: 746107953}
   - component: {fileID: 746107952}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: H4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -634,7 +634,7 @@ GameObject:
   - component: {fileID: 864818397}
   - component: {fileID: 864818399}
   - component: {fileID: 864818398}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: D4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -710,7 +710,7 @@ GameObject:
   - component: {fileID: 962042113}
   - component: {fileID: 962042115}
   - component: {fileID: 962042114}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: H1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -786,7 +786,7 @@ GameObject:
   - component: {fileID: 1068172855}
   - component: {fileID: 1068172854}
   - component: {fileID: 1068172852}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -878,7 +878,7 @@ GameObject:
   - component: {fileID: 1152983244}
   - component: {fileID: 1152983246}
   - component: {fileID: 1152983245}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: D2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -954,7 +954,7 @@ GameObject:
   - component: {fileID: 1194772850}
   - component: {fileID: 1194772852}
   - component: {fileID: 1194772851}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Ammo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1091,7 +1091,7 @@ GameObject:
   - component: {fileID: 1391584000}
   - component: {fileID: 1391583999}
   - component: {fileID: 1391584002}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HUD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1203,7 +1203,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1632321639}
   - component: {fileID: 6897309353692797657}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WeaponHolder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1257,7 +1257,7 @@ GameObject:
   - component: {fileID: 1709864526}
   - component: {fileID: 1709864528}
   - component: {fileID: 1709864527}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: D1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1334,7 +1334,7 @@ GameObject:
   - component: {fileID: 1819089979}
   - component: {fileID: 1819089978}
   - component: {fileID: 1819089977}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1443,7 +1443,7 @@ GameObject:
   - component: {fileID: 1883793417}
   - component: {fileID: 1883793419}
   - component: {fileID: 1883793418}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Box
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1521,7 +1521,7 @@ GameObject:
   - component: {fileID: 1937464132}
   - component: {fileID: 1937464131}
   - component: {fileID: 1937464130}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Weapon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1623,7 +1623,7 @@ GameObject:
   - component: {fileID: 1972017483}
   - component: {fileID: 1972017485}
   - component: {fileID: 1972017484}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CurrentWeapon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1699,7 +1699,7 @@ GameObject:
   - component: {fileID: 7232843856805961962}
   - component: {fileID: 273030749719733234}
   - component: {fileID: 6089259807005917570}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Reloading
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1783,7 +1783,8 @@ GameObject:
   - component: {fileID: 6594929295371229905}
   - component: {fileID: 1778048678}
   - component: {fileID: 2080604761506967679}
-  m_Layer: 0
+  - component: {fileID: 9190885104516967987}
+  m_Layer: 6
   m_Name: CharacterObject
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -2044,6 +2045,22 @@ MonoBehaviour:
   m_SynchronizeRotation: 1
   m_SynchronizeScale: 1
   m_UseLocal: 1
+--- !u!70 &9190885104516967987
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1954010102295653981}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 0.9, y: 1.125}
+  m_Direction: 0
 --- !u!1 &1967906269330522252
 GameObject:
   m_ObjectHideFlags: 0
@@ -2058,7 +2075,7 @@ GameObject:
   - component: {fileID: 7958623181709576138}
   - component: {fileID: 509981386589303632}
   - component: {fileID: 4160152492597886805}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: AssaultRifle
   m_TagString: Gun
   m_Icon: {fileID: 0}
@@ -2221,7 +2238,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1804925535409775039}
   - component: {fileID: 3169948154495347361}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: None
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2268,7 +2285,7 @@ GameObject:
   - component: {fileID: 4279065588221837149}
   - component: {fileID: 633745237503619529}
   - component: {fileID: 7272148623623651013}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MagicWand
   m_TagString: Weapon
   m_Icon: {fileID: 0}
@@ -2392,7 +2409,7 @@ GameObject:
   - component: {fileID: 1176913971024489550}
   - component: {fileID: 8278963184739929711}
   - component: {fileID: 4033829762339642977}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bow
   m_TagString: Gun
   m_Icon: {fileID: 0}
@@ -2554,7 +2571,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6824670883654313516}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ShootPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2586,7 +2603,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5699589673805162064}
   - component: {fileID: 2181912424474826698}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: AimRotation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2637,7 +2654,7 @@ GameObject:
   - component: {fileID: 7741361542264166709}
   - component: {fileID: 1255479561}
   - component: {fileID: 1255479560}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Crosshair
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -15,7 +15,7 @@ public class Skeleton : MonoBehaviour
     private Rigidbody2D rb;
     private bool shouldRotate;
 
-    private float angle = 0;
+    // private float angle = 0;
     private Animator anim;
     private Vector2 movement;
     public Vector3 dir;

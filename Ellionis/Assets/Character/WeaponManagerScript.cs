@@ -81,8 +81,8 @@ namespace Character
             if (weapon.name == None.name) _view.RPC("AddNone", RpcTarget.AllBuffered);
             if (weapon.name == SmallGun.name) _view.RPC("AddSmallGun", RpcTarget.AllBuffered);
             if (weapon.name == AssaultRifle.name) _view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
-            if (weapon.name == AssaultRifle.name) _view.RPC("AddBow", RpcTarget.AllBuffered);
-            if (weapon.name == AssaultRifle.name) _view.RPC("AddMagicWand", RpcTarget.AllBuffered);
+            if (weapon.name == Bow.name) _view.RPC("AddBow", RpcTarget.AllBuffered);
+            if (weapon.name == MagicWand.name) _view.RPC("AddMagicWand", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
@@ -121,5 +121,26 @@ namespace Character
             Bow.SetActive(false);
             MagicWand.SetActive(false);
         }
+
+
+
+        ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+        // FOR OTHER SCRIPTS ///////////////////////////////////////////////////////////////////////////////////////////
+
+
+        private GameObject GetWeaponByName(string n = "") { return n switch
+        {
+            "SmallGun" => SmallGun,
+            "AssaultRifle" => AssaultRifle,
+            "Bow" => Bow,
+            "MagicWand" => MagicWand,
+            _ => None,
+        }; }
+        
+        public void AddWeaponByName(string n = "") { AddWeapon(GetWeaponByName(n)); }
+        
+        public bool IsEquipped(string n = "") { return weapons.Contains(GetWeaponByName(n)); }
     }
 }
