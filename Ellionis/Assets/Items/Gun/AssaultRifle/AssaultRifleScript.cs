@@ -8,7 +8,7 @@ namespace Items.Gun.AssaultRifle
 {
     public class AssaultRifleScript : GunScript
     {
-        public override int Damage { get; protected set; } = 10;
+        public override int Damage { get; protected set; } = 15;
         public override string Name { get; protected set; } = "Assault Rifle";
 
         public Transform Gun;           // Référence à l'arme

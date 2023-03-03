@@ -11,7 +11,7 @@ namespace Items.Gun.LittleGun
 {
     public class LittleGunScript : GunScript
     {
-        public override int Damage { get; protected set; } = 10;
+        public override int Damage { get; protected set; } = 5;
         public override string Name { get; protected set; } = "Little Gun";
 
         public Transform Gun;           // Référence à l'arme
