@@ -21,9 +21,8 @@ namespace Character
          *
          *  WeaponManagerScript : Script permettant de gérer les armes que possède le joueur.
          */
+        private float dashEndTime;
         private float horizontal;
-        [SerializeField] private Transform groundCheck;
-        [SerializeField] private LayerMask groundLayer;
         [SerializeField] private TrailRenderer tr;
         private bool canDash = true;
         private bool isDashing = false;
@@ -71,12 +70,26 @@ namespace Character
         
         void FixedUpdate()
         {
-            UpdateMovement();   // Bouge le personnage
+            
             if (isDashing)
             {
-                return;
+                if (Time.time >= dashEndTime)
+                {
+                    isDashing = false;
+                   // tr.emitting = false;
+                    //rb2d.velocity = Vector2.zero;
+                }
+                else
+                {
+                    rb2d.velocity = rb2d.velocity.normalized * dashingPower;
+                }
             }
-            rb2d.velocity = new Vector2(horizontal * moveSpeed, rb2d.velocity.y);
+            else
+            {
+                
+                UpdateMovement();
+            } 
+            
             
            
         }
@@ -117,16 +130,16 @@ namespace Character
         {
             canDash = false;
             isDashing = true;
-            float originalGravity = rb2d.gravityScale;
-            rb2d.gravityScale = 0f;
-            rb2d.velocity = new Vector2(transform.localScale.x * dashingPower, 0f);
+            Vector2 dashDirection = (_mousePosition - transform.position).normalized;
+            rb2d.velocity = dashDirection * dashingPower;
+            dashEndTime = Time.time + dashingTime;
             tr.emitting = true;
             yield return new WaitForSeconds(dashingTime);
             tr.emitting = false;
-            rb2d.gravityScale = originalGravity;
             isDashing = false;
             yield return new WaitForSeconds(dashingCooldown);
             canDash = true;
+        
         }
     }
     
