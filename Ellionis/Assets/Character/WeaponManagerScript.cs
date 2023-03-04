@@ -84,8 +84,8 @@ namespace Character
             if (weapon.name == SmallGun.name) view.RPC("AddSmallGun", RpcTarget.AllBuffered);
             if (weapon.name == AssaultRifle.name) view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
             if (weapon.name == Bow.name) view.RPC("AddBow", RpcTarget.AllBuffered);
-            if (weapon.name == Axe.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
-            if (weapon.name == MagicWand.name) view.RPC("AddAxe", RpcTarget.AllBuffered);
+            if (weapon.name == MagicWand.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
+            if (weapon.name == Axe.name) view.RPC("AddAxe", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
