@@ -26,9 +26,9 @@ namespace Character
         [SerializeField] private TrailRenderer tr;
         private bool canDash = true;
         private bool isDashing = false;
-        private float dashingPower = 24f;
+        private float dashingPower = 30f; 
         private float dashingTime = 0.2f;
-        private float dashingCooldown = 1f;
+        private float dashingCooldown = 0.5f;
         public float moveSpeed = 5f;
         public Rigidbody2D rb2d;
         public Animator animator;
@@ -88,15 +88,8 @@ namespace Character
             {
                 
                 UpdateMovement();
-            } 
-            
-            
-           
+            }
         }
-
-        
-        
-
         void MovementInput()
         {
             // Input -> Movement
@@ -130,7 +123,7 @@ namespace Character
         {
             canDash = false;
             isDashing = true;
-            Vector2 dashDirection = (_mousePosition - transform.position).normalized;
+            Vector2 dashDirection = (_mousePosition ).normalized; //- transform.position si besoin 
             rb2d.velocity = dashDirection * dashingPower;
             dashEndTime = Time.time + dashingTime;
             tr.emitting = true;

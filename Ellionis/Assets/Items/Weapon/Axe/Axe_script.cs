@@ -11,7 +11,7 @@ namespace Items.Weapon.Axe
         public override int Damage { get; protected set; } = 10;
         public override string Name { get; protected set; } = "Axe";
         
-        public Transform Weapon; // Référence à l'arme
+        public Transform meelee; // Référence à l'arme
 
         public Animator animator;
 
@@ -47,7 +47,7 @@ namespace Items.Weapon.Axe
                             Time.time + 1 / _hittingspeed; // Set _shotReady pour calculer le firerate au prochain appel
 
                         _gunView.RPC("slice", RpcTarget.All);
-                        animator.SetTrigger("sclicing"); // Animation de recule
+                        animator.SetTrigger("slicing"); // Animation de recule
                     }
                 }
             }

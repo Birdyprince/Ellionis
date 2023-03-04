@@ -15,8 +15,7 @@ public class Ai_shoot_back : MonoBehaviour
     {
         if (Time.time > nextshottime)
         {
-            
-             GameObject bullet =  Instantiate(projectile, transform.position, Quaternion.identity);
+            GameObject bullet =  Instantiate(projectile, transform.position, Quaternion.identity);
             nextshottime = Time.time + timebetweenshots;
             Destroy(bullet,3);
         }

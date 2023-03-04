@@ -6,9 +6,21 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/try.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/try.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/Ai_shoot_back.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/Ai_shoot_back.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/dashmove.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/dashmove.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/patrol.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/patrol.cs.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,6 +30,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Enemy/Ai_random_1hit.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/HUD/HudScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/NoneScript.cs" root0="FORCE_HIGHLIGHTING" />
@@ -140,7 +153,8 @@
       <workItem from="1677693939919" duration="2295000" />
       <workItem from="1677760358700" duration="16056000" />
       <workItem from="1677847904829" duration="1710000" />
-      <workItem from="1677855305532" duration="2930000" />
+      <workItem from="1677855305532" duration="17810000" />
+      <workItem from="1677923624482" duration="13945000" />
     </task>
     <servers />
   </component>
