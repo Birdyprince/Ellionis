@@ -424,6 +424,10 @@ PrefabInstance:
       propertyPath: sceneViewId
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 4232543517188769533, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -799.99994
+      objectReference: {fileID: 0}
     - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: sceneViewId
       value: 5
@@ -431,6 +435,10 @@ PrefabInstance:
     - target: {fileID: 7272148623623651013, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: sceneViewId
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9152537472037593253, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -799.99994
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}

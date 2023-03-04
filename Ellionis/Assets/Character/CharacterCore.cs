@@ -30,12 +30,13 @@ namespace Character
         private void Awake()
         {
             HUD = transform.Find("Camera").Find("HUD").GetComponent<HudScript>();
-            HUD.UpdateHealth(Health);
-            HUD.UpdateArmor(Armor);
         }
 
         void Update()
         {
+            HUD.UpdateHealth(Health);
+            HUD.UpdateArmor(Armor);
+            
             if (Input.GetKeyDown(KeyCode.DownArrow)) TakeDamage();
             if (Input.GetKeyDown(KeyCode.LeftArrow)) Heal();
             if (Input.GetKeyDown(KeyCode.RightArrow)) AddArmor();
