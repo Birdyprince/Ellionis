@@ -6,10 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -144,6 +145,7 @@
       <workItem from="1677847904829" duration="1710000" />
       <workItem from="1677940388321" duration="5597000" />
       <workItem from="1677947724846" duration="371000" />
+      <workItem from="1677948795181" duration="963000" />
     </task>
     <servers />
   </component>

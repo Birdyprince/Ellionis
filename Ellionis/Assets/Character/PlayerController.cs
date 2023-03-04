@@ -26,8 +26,8 @@ namespace Character
         [SerializeField] private TrailRenderer tr;
         private bool canDash = true;
         private bool isDashing = false;
-        private float dashingPower = 30f; 
-        private float dashingTime = 0.2f;
+        private float dashingPower = 20f; 
+        private float dashingTime = 0.1f;
         private float dashingCooldown = 0.5f;
         public float moveSpeed = 5f;
         public Rigidbody2D rb2d;
@@ -53,40 +53,32 @@ namespace Character
         void Update()
         {
             horizontal = Input.GetAxisRaw("Horizontal");
+            
             if (_view.IsMine)
             {
                 MovementInput(); // Récupère les input pour update la position du personnage
-            }
-            if (isDashing)
-            {
-                return;
-            }
-            if (Input.GetKeyDown(KeyCode.LeftShift) && canDash)
-            {
-                StartCoroutine(Dash());
+
+                if (isDashing) return;
+
+                if (Input.GetKeyDown(KeyCode.LeftShift) && canDash)
+                {
+                    StartCoroutine(Dash());
+                }
             }
         }
         
         
         void FixedUpdate()
         {
-            
             if (isDashing)
             {
                 if (Time.time >= dashEndTime)
-                {
                     isDashing = false;
-                   // tr.emitting = false;
-                    //rb2d.velocity = Vector2.zero;
-                }
                 else
-                {
                     rb2d.velocity = rb2d.velocity.normalized * dashingPower;
-                }
             }
             else
             {
-                
                 UpdateMovement();
             }
         }
@@ -108,7 +100,6 @@ namespace Character
         
         void UpdateMovement()
         {
-            // Applique un mouvement sur le rigidbody
             rb2d.MovePosition(rb2d.position + _movement * moveSpeed * Time.fixedDeltaTime);
         }
         
@@ -119,20 +110,24 @@ namespace Character
             mp.y -= Screen.height / 2;
             mp = mp.normalized;
         }
+        
         private IEnumerator Dash()
         {
             canDash = false;
             isDashing = true;
-            Vector2 dashDirection = (_mousePosition ).normalized; //- transform.position si besoin 
+            
+            //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
+            Vector2 dashDirection = _movement.normalized;
             rb2d.velocity = dashDirection * dashingPower;
             dashEndTime = Time.time + dashingTime;
             tr.emitting = true;
+            
             yield return new WaitForSeconds(dashingTime);
             tr.emitting = false;
             isDashing = false;
+            
             yield return new WaitForSeconds(dashingCooldown);
             canDash = true;
-        
         }
     }
     
