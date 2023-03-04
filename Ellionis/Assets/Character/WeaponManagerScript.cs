@@ -31,6 +31,7 @@ namespace Character
         public GameObject AssaultRifle;
         public GameObject Bow;
         public GameObject MagicWand;
+        public GameObject Axe;
 
         /////////////////////////////////////////////////////////////
         
@@ -64,6 +65,7 @@ namespace Character
                     AddWeapon(AssaultRifle);
                     AddWeapon(Bow);
                     AddWeapon(MagicWand);
+                    AddWeapon(Axe);
                 }
 
                 if (Input.GetKeyDown(KeyCode.F))
@@ -82,7 +84,8 @@ namespace Character
             if (weapon.name == SmallGun.name) view.RPC("AddSmallGun", RpcTarget.AllBuffered);
             if (weapon.name == AssaultRifle.name) view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
             if (weapon.name == Bow.name) view.RPC("AddBow", RpcTarget.AllBuffered);
-            if (weapon.name == MagicWand.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
+            if (weapon.name == Axe.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
+            if (weapon.name == MagicWand.name) view.RPC("AddAxe", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
@@ -90,6 +93,7 @@ namespace Character
         [PunRPC] public void AddAssaultRifle() { weapons.Add(AssaultRifle); }
         [PunRPC] public void AddBow() { weapons.Add(Bow); }
         [PunRPC] public void AddMagicWand() { weapons.Add(MagicWand); }
+        [PunRPC] public void AddAxe() { weapons.Add(Axe); }
 
 
 
@@ -120,6 +124,7 @@ namespace Character
             AssaultRifle.SetActive(false);
             Bow.SetActive(false);
             MagicWand.SetActive(false);
+            Axe.SetActive(false);
         }
 
 
