@@ -185,7 +185,7 @@ GameObject:
   - component: {fileID: 1157520562}
   m_Layer: 0
   m_Name: Chest
-  m_TagString: Untagged
+  m_TagString: CommonChest
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -226,7 +226,7 @@ MonoBehaviour:
   ShowParameterInspector: 1
   m_SynchronizeParameters:
   - Type: 9
-    SynchronizeType: 0
+    SynchronizeType: 1
     Name: Open
   m_SynchronizeLayers:
   - SynchronizeType: 0

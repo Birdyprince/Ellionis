@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Character;
+using Photon.Pun;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -12,6 +13,13 @@ public class ChestScript : MonoBehaviour
     private const float Radius = 1.5f;
     private bool _opened = false;
     private Collider2D[] _results = new Collider2D[10];
+
+    private PhotonView _view;
+
+    private void Awake()
+    {
+        _view = GetComponent<PhotonView>();
+    }
 
     private void Update()
     {
@@ -29,7 +37,8 @@ public class ChestScript : MonoBehaviour
                 _opened = true;
                 _animator.SetTrigger("Open");
                 
-                OpenChest(hit.GetComponent<WeaponManagerScript>());
+                if (hit.GetComponent<WeaponManagerScript>().view.IsMine) 
+                    OpenChest(hit.GetComponent<WeaponManagerScript>());
             }
         }
     }

@@ -20,6 +20,13 @@ public class HudScript : MonoBehaviour
     private GameObject _h2;
     private GameObject _h1;
     
+    // ARMOR
+    private GameObject _a5;
+    private GameObject _a4;
+    private GameObject _a3;
+    private GameObject _a2;
+    private GameObject _a1;
+    
     // WEAPON
     private TextMeshProUGUI _ammo;
     private Image _reload;
@@ -33,13 +40,21 @@ public class HudScript : MonoBehaviour
         core = root.GetComponent<CharacterCore>();
         wh = root.GetComponent<WeaponManagerScript>();
         
-        // HEARS
-        var icons = transform.Find("Health");
-        _h5 = icons.Find("H5").gameObject;
-        _h4 = icons.Find("H4").gameObject;
-        _h3 = icons.Find("H3").gameObject;
-        _h2 = icons.Find("H2").gameObject;
-        _h1 = icons.Find("H1").gameObject;
+        // HEARTS
+        var hIcons = transform.Find("Health");
+        _h5 = hIcons.Find("H5").gameObject;
+        _h4 = hIcons.Find("H4").gameObject;
+        _h3 = hIcons.Find("H3").gameObject;
+        _h2 = hIcons.Find("H2").gameObject;
+        _h1 = hIcons.Find("H1").gameObject;
+        
+        // ARMOR
+        var aIcons = transform.Find("Armor");
+        _a5 = aIcons.Find("A5").gameObject;
+        _a4 = aIcons.Find("A4").gameObject;
+        _a3 = aIcons.Find("A3").gameObject;
+        _a2 = aIcons.Find("A2").gameObject;
+        _a1 = aIcons.Find("A1").gameObject;
 
         // WEAPON
         _weapon = transform.Find("Weapon").Find("Box").Find("CurrentWeapon").GetComponent<Image>();
@@ -130,6 +145,62 @@ public class HudScript : MonoBehaviour
                 _h3.SetActive(false);
                 _h2.SetActive(false);
                 _h1.SetActive(false);
+                return;
+        }
+    }
+    
+    public void UpdateArmor(int armor)
+    {
+        if (_a1 is null) return;
+        
+        switch (armor)
+        {
+            default:
+                _a5.SetActive(true);
+                _a4.SetActive(true);
+                _a3.SetActive(true);
+                _a2.SetActive(true);
+                _a1.SetActive(true);
+                return;
+            
+            case 4:
+                _a5.SetActive(false);
+                _a4.SetActive(true);
+                _a3.SetActive(true);
+                _a2.SetActive(true);
+                _a1.SetActive(true);
+                return;
+            
+            case 3:
+                _a5.SetActive(false);
+                _a4.SetActive(false);
+                _a3.SetActive(true);
+                _a2.SetActive(true);
+                _a1.SetActive(true);
+                return;
+            
+            case 2:
+                _a5.SetActive(false);
+                _a4.SetActive(false);
+                _a3.SetActive(false);
+                _a2.SetActive(true);
+                _a1.SetActive(true);
+                return;
+            
+            case 1:
+                _a5.SetActive(false);
+                _a4.SetActive(false);
+                _a3.SetActive(false);
+                _a2.SetActive(false);
+                _a1.SetActive(true);
+                return;
+            
+            case 0:
+                _a5.SetActive(false);
+                _a4.SetActive(false);
+                _a3.SetActive(false);
+                _a2.SetActive(false);
+                _a1.SetActive(false);
                 return;
         }
     }

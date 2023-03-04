@@ -41,13 +41,13 @@ namespace Character
         public GameObject weaponHolder;                             // Référence au weaponHolder
         public WeaponHolderScript holderScript;                     // Référence au script du weaponHolder
 
-        private PhotonView _view;
+        public PhotonView view;
 
         void Start()
         {
-            _view = transform.root.GetComponent<PhotonView>();
+            view = transform.root.GetComponent<PhotonView>();
 
-            if (_view.IsMine)
+            if (view.IsMine)
             {
                 InitWeapons();
                 AddWeapon(None);
@@ -56,7 +56,7 @@ namespace Character
 
         private void Update()
         {
-            if (_view.IsMine)
+            if (view.IsMine)
             {
                 if (Input.GetKeyDown(KeyCode.G))
                 {
@@ -78,11 +78,11 @@ namespace Character
         
         public void AddWeapon(GameObject weapon)
         {
-            if (weapon.name == None.name) _view.RPC("AddNone", RpcTarget.AllBuffered);
-            if (weapon.name == SmallGun.name) _view.RPC("AddSmallGun", RpcTarget.AllBuffered);
-            if (weapon.name == AssaultRifle.name) _view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
-            if (weapon.name == Bow.name) _view.RPC("AddBow", RpcTarget.AllBuffered);
-            if (weapon.name == MagicWand.name) _view.RPC("AddMagicWand", RpcTarget.AllBuffered);
+            if (weapon.name == None.name) view.RPC("AddNone", RpcTarget.AllBuffered);
+            if (weapon.name == SmallGun.name) view.RPC("AddSmallGun", RpcTarget.AllBuffered);
+            if (weapon.name == AssaultRifle.name) view.RPC("AddAssaultRifle", RpcTarget.AllBuffered);
+            if (weapon.name == Bow.name) view.RPC("AddBow", RpcTarget.AllBuffered);
+            if (weapon.name == MagicWand.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
@@ -97,7 +97,7 @@ namespace Character
         public void NextWeapon()
         {
             currentWeaponIndex = (currentWeaponIndex + 1) % weapons.Count;
-            _view.RPC("SetActiveWeapon", RpcTarget.AllBuffered, currentWeaponIndex);
+            view.RPC("SetActiveWeapon", RpcTarget.AllBuffered, currentWeaponIndex);
         }
 
         [PunRPC]
@@ -111,7 +111,7 @@ namespace Character
         
         
         
-        private void InitWeapons() { _view.RPC("SetAllWeaponsFalse", RpcTarget.AllBuffered); }
+        private void InitWeapons() { view.RPC("SetAllWeaponsFalse", RpcTarget.AllBuffered); }
         
         [PunRPC]
         private void SetAllWeaponsFalse()
