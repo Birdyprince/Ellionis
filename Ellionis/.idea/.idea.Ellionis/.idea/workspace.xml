@@ -6,15 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Example1/Example1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Example1/Example1.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Boss.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Couloir.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Start.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
