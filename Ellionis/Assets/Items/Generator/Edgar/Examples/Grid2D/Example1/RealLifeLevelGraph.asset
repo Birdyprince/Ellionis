@@ -73,7 +73,7 @@ MonoBehaviour:
   - {fileID: 114071673970787052}
   - {fileID: 4698793640383739538}
   EditorData:
-    PanOffset: {x: 222.45415, y: -55.810665}
+    PanOffset: {x: 186.09636, y: -172.67522}
     Zoom: 0.7701224
   RoomType: Assets.ProceduralLevelGenerator.Scripts.Generators.Common.LevelGraph.Room
   ConnectionType: Assets.ProceduralLevelGenerator.Scripts.Generators.Common.LevelGraph.Connection
