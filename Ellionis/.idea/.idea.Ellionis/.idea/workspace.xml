@@ -6,11 +6,20 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_randommove_attack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Ai_randommove_attack.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_left.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_left.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_right.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_right.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_left.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_left.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Skeleton.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TimelineSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TimelineSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,14 +29,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/HUD/HudScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Items/NoneScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Objects/Chest/ChestScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Online/CreateAndJoinRooms.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scenes/MainMenu/MenuScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scenes/MainMenu/SliderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -146,6 +148,9 @@
       <workItem from="1677940388321" duration="5597000" />
       <workItem from="1677947724846" duration="371000" />
       <workItem from="1677948795181" duration="963000" />
+      <workItem from="1677956573569" duration="771000" />
+      <workItem from="1677962882566" duration="5713000" />
+      <workItem from="1677968844134" duration="775000" />
     </task>
     <servers />
   </component>

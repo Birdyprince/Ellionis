@@ -52,6 +52,11 @@ namespace Character
             else Health = Health - damage < 0 ? 0 : Health - damage;
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
+            if (Health <= 0)
+            {
+                GetComponent<PlayerController>().animator.SetBool("IsAlive",false); //demandé à Yonix
+                GetComponent<PlayerController>().rb2d.bodyType = RigidbodyType2D.Static;
+            }
         }
         
         public void DamageHealth(int damage = 1)

@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Character;
 using Photon.Realtime;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Serialization;
 
@@ -23,23 +24,39 @@ public class Skeleton : MonoBehaviour
     [FormerlySerializedAs("whatIsPlayer")] public LayerMask isPlayer;
 
     private float attackSpeed = 1f;
-    private float time_attack;
+    private float time_attack = 0f;
     
     private bool IsInAttackRange;
     private bool IsInChaseRange;
     private int durationoftheattack;
+    private bool IsAlive;
+    private int Health;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
+        IsAlive = true;
+        Health = 5;
+        anim.SetBool("IsVisible", true);
+        anim.SetBool("IsAlive",true);
     }
 
-
+    void TakeDamage()
+    {
+        Health -= 1;
+        if (Health <= 0)
+        {
+            IsAlive = false;
+            anim.SetBool("IsAlive", false);
+            rb.bodyType = RigidbodyType2D.Static;
+        }
+    }
+    
+    
     private void Update()
     {
-
         var position = transform.position;
         // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
         // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
@@ -59,13 +76,15 @@ public class Skeleton : MonoBehaviour
             anim.SetBool("IsAttacking", true);
             if (attackSpeed <= time_attack)
             {
-                target.GetComponent<CharacterCore>().Health -= 1;
+                target.GetComponent<CharacterCore>().TakeDamage();
                 time_attack = 0;
             }
             else
             {
                 time_attack += Time.deltaTime;
             }
+            
+
         }
         else
         {
@@ -78,6 +97,15 @@ public class Skeleton : MonoBehaviour
         anim.SetFloat("Speed", movement.magnitude);
     }
 
+    
+
+    private void Destroy()
+    {
+        Destroy(gameObject);
+    }
+    
+    
+    
 
     private void FixedUpdate()
     {

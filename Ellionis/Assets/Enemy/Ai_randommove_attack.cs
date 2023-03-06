@@ -31,7 +31,6 @@ public class Ai_randommove_attack : MonoBehaviour
         target = GameObject.FindWithTag("Player").transform;
         targetPosition = GetRandomPosition();
     }
-
     void Update() {
         distanceToPlayer = Vector2.Distance(transform.position, target.position);
 
