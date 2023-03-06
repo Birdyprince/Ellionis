@@ -350,7 +350,7 @@ MonoBehaviour:
   - {fileID: -6262981767505833802}
   - {fileID: 745176822741918427}
   EditorData:
-    PanOffset: {x: -71.05583, y: 1938.7207}
+    PanOffset: {x: 18.28365, y: 1494.3138}
     Zoom: 0.43653715
   RoomType: Edgar.Unity.Room
   ConnectionType: Edgar.Unity.Connection
