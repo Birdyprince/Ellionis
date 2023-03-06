@@ -2191,8 +2191,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pc: {fileID: 1143737897}
-  blinkDuration: 0.1
-  blinkInterval: 0.2
+  ennemyBulletLayer:
+    serializedVersion: 2
+    m_Bits: 128
 --- !u!114 &1143737897
 MonoBehaviour:
   m_ObjectHideFlags: 0

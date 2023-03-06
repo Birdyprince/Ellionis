@@ -30,8 +30,11 @@ namespace Character
         private Color originalColor;
         private bool isBlinking = false;
         private bool isArmorBlinking = false;
-        public float blinkDuration = 0.9f;
-        public float blinkInterval = 5f;
+        private float blinkDuration = 0.9f;
+        private float blinkInterval = 5f;
+        
+        private Collider2D[] _collisions = new Collider2D[10];
+        [SerializeField] private LayerMask ennemyBulletLayer;
 
         private void Awake()
         {
@@ -47,7 +50,24 @@ namespace Character
             if (Input.GetKeyDown(KeyCode.DownArrow)) TakeDamage();
             if (Input.GetKeyDown(KeyCode.LeftArrow)) Heal();
             if (Input.GetKeyDown(KeyCode.RightArrow)) AddArmor();
+            
+            
+            
+            Physics2D.OverlapCircleNonAlloc(transform.position, .3f, _collisions, ennemyBulletLayer);
+            
+            foreach (Collider2D hit in _collisions)
+            {
+                if (hit != null && hit.CompareTag("EnemyBullet"))
+                {
+                    TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                    Destroy(hit.gameObject);
+                }
+            }
         }
+        
+        
+        
+        
         public void TakeDamage(int damage = 1)
         {
             if (isBlinking) return;
@@ -103,19 +123,9 @@ namespace Character
             HUD.UpdateArmor(Armor);
         }
 
-        private void OnTriggerEnter2D(Collider2D other)
-        {
-            if (other.gameObject.CompareTag("Bullet"))
-            {
-                Bullet bullet = other.gameObject.GetComponent<Bullet>();
-                
-                if (bullet != null)
-                {
-                    TakeDamage(bullet.damage);
-                }
-            }
-        }
-
+        
+        
+        
         IEnumerator Blink()
         {
             isBlinking = true;

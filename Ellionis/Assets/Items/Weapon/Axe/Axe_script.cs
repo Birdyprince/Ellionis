@@ -38,6 +38,8 @@ namespace Items.Weapon.Axe
             
             HUD = root.Find("Camera").Find("HUD").GetComponent<HudScript>();
             _sr = GetComponent<SpriteRenderer>();
+            
+            _shootPoint = transform.parent.transform.parent.Find("ShootPoint"); // Récupère l'objet fils ShootPoint
         }
 
         void Update()
