@@ -21,23 +21,40 @@ public class Ai_shoot_attack : MonoBehaviour
     private Animator anim;
     private Vector2 movement;
     public Vector3 dir;
+    public int maxhealth =100;
+    public int currenthealth; 
 
     [FormerlySerializedAs("whatIsPlayer")] public LayerMask isPlayer;
 
     private float attackSpeed = 1f;
     private float time_attack;
-    
     private bool IsInAttackRange;
     private bool IsInChaseRange;
     private int durationoftheattack;
+    
+    // test :
+    public Health_bar_script HealthBar;
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
+        currenthealth = maxhealth;
+        // bare de vie tjr :
+        HealthBar.SetMaxHealth(maxhealth);
     }
     private void Update()
     {
+        // test pour voir la barre de vie , a suprimer après :
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            currenthealth -= 20;
+        }
+        HealthBar.SetHealth(currenthealth);
+        // fin du test
+        
+        
+        
         if (Time.time > nextshottime)
         {
             GameObject bullet =  Instantiate(projectile, transform.position, Quaternion.identity);

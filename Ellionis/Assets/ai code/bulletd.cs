@@ -20,17 +20,9 @@ public class bulletd : MonoBehaviour
         transform.position = Vector2.MoveTowards(transform.position, targetposition, speed * Time.deltaTime);
         if (transform.position == targetposition)
         {
-           
-           
-           /*
-           
-           
-            et devra enlever de la vie , a faire sur le personnage*/
+            /*
+             et devra enlever de la vie , a faire sur le personnage*/
                 
         }
-            
-            
-            
     }
-
 }

@@ -20,47 +20,63 @@ namespace Character
          *
          *  WeaponManagerScript : Script permettant de gérer les armes que possède le joueur.
          */
-        
+
         public int Health { get; set; } = 5;
-        public int Armor { get; set; } = 0;
+        public int Armor { get; set; } = 5;
         public PlayerController pc;
-        
+
         private HudScript HUD;
+        private SpriteRenderer spriteRenderer;
+        private Color originalColor;
+        private bool isBlinking = false;
+        private bool isArmorBlinking = false;
+        public float blinkDuration = 0.9f;
+        public float blinkInterval = 5f;
 
         private void Awake()
         {
             HUD = transform.Find("Camera").Find("HUD").GetComponent<HudScript>();
+            spriteRenderer = GetComponent<SpriteRenderer>();
+            originalColor = spriteRenderer.color; // sinon il devient invisble lors des blinks
         }
 
         void Update()
         {
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
-            
             if (Input.GetKeyDown(KeyCode.DownArrow)) TakeDamage();
             if (Input.GetKeyDown(KeyCode.LeftArrow)) Heal();
             if (Input.GetKeyDown(KeyCode.RightArrow)) AddArmor();
         }
-
-
-
-
         public void TakeDamage(int damage = 1)
         {
+            if (isBlinking) return;
             if (damage < 1) return;
-            if (Armor > 0) Armor = Armor - damage < 0 ? 0 : Armor - damage;
-            else Health = Health - damage < 0 ? 0 : Health - damage;
+            if (Armor > 0)
+            {
+                Armor = Armor - damage < 0 ? 0 : Armor - damage;
+                if (Armor <= 0)
+                {
+                    isArmorBlinking = true;
+                }
+            }
+            else 
+            {
+                Health = Health - damage < 0 ? 0 : Health - damage;
+                if (Health == 1) StartCoroutine(Blink());
+                else if (Armor == 0) StartCoroutine(BlinkArmor(3f)); //effet de cassage d'armure pendant x temps 
+            }
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
         }
-        
+
         public void DamageHealth(int damage = 1)
         {
             if (damage < 1) return;
             Health = Health - damage < 0 ? 0 : Health - damage;
             HUD.UpdateHealth(Health);
         }
-        
+
         public void DamageArmor(int damage = 1)
         {
             if (damage < 1) return;
@@ -80,6 +96,46 @@ namespace Character
             if (armor < 1) return;
             Armor = Armor + armor > 5 ? 5 : Armor + armor;
             HUD.UpdateArmor(Armor);
+        }
+
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            if (other.gameObject.CompareTag("Bullet"))
+            {
+                Bullet bullet = other.gameObject.GetComponent<Bullet>();
+                if (bullet != null)
+                {
+                    TakeDamage(bullet.damage);
+                }
+            }
+        }
+
+        IEnumerator Blink()
+        {
+            isBlinking = true;
+            while (Health == 1)
+            {
+                spriteRenderer.color = Color.red;
+                yield return new WaitForSeconds(blinkDuration);
+                yield return new WaitForSeconds(blinkInterval);
+                spriteRenderer.color = originalColor;
+                yield return new WaitForSeconds(blinkDuration);
+            }
+
+            isBlinking = false;
+        }
+
+        IEnumerator BlinkArmor(float duration )
+        {
+            float endTime = Time.time + duration;
+            while (Armor == 0 && Time.time < endTime && isArmorBlinking)
+            {
+                spriteRenderer.color = Color.gray;
+                yield return new WaitForSeconds(blinkDuration);
+                spriteRenderer.color = originalColor;
+                yield return new WaitForSeconds(blinkDuration);
+            }
+            isArmorBlinking = false;
         }
     }
 }
