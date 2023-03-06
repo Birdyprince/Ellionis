@@ -52,22 +52,22 @@ namespace Character
         {
             if (isBlinking) return;
             if (damage < 1) return;
+            
+            StartCoroutine(BlinkArmor(0.5f));
+            
             if (Armor > 0)
             {
                 Armor = Armor - damage < 0 ? 0 : Armor - damage;
-                if (Armor <= 0)
-                {
-                    isArmorBlinking = true;
-                }
             }
             else 
             {
                 Health = Health - damage < 0 ? 0 : Health - damage;
                 if (Health == 1) StartCoroutine(Blink());
-                else if (Armor == 0) StartCoroutine(BlinkArmor(3f)); //effet de cassage d'armure pendant x temps 
             }
+            
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
+            
             if (Health <= 0)
             {
                 GetComponent<PlayerController>().animator.SetBool("IsAlive",false); //demandé à Yonix
@@ -108,6 +108,7 @@ namespace Character
             if (other.gameObject.CompareTag("Bullet"))
             {
                 Bullet bullet = other.gameObject.GetComponent<Bullet>();
+                
                 if (bullet != null)
                 {
                     TakeDamage(bullet.damage);
@@ -132,8 +133,9 @@ namespace Character
 
         IEnumerator BlinkArmor(float duration )
         {
+            isArmorBlinking = true;
             float endTime = Time.time + duration;
-            while (Armor == 0 && Time.time < endTime && isArmorBlinking)
+            while (Time.time < endTime && isArmorBlinking)
             {
                 spriteRenderer.color = Color.gray;
                 yield return new WaitForSeconds(blinkDuration);

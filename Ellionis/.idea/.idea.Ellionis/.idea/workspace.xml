@@ -6,13 +6,20 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Bullet.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Bullet.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/annimation/Axe.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/annimation/Axe.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/annimation/slicing.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/annimation/slicing.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/axev2-removebg-preview.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/axev2-removebg-preview.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/axev2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/axev2.png.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Bar.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Bar.png.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Heart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Heart.png.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/try.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/try.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/TestScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -146,6 +153,7 @@
       <workItem from="1677962882566" duration="5713000" />
       <workItem from="1677968844134" duration="775000" />
       <workItem from="1678109511874" duration="64000" />
+      <workItem from="1678110209075" duration="2698000" />
     </task>
     <servers />
   </component>

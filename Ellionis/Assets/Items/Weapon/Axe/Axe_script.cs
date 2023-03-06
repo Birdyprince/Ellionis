@@ -11,30 +11,42 @@ namespace Items.Weapon.Axe
         public override int Damage { get; protected set; } = 10;
         public override string Name { get; protected set; } = "Axe";
         
-        public Transform meelee; // Référence à l'arme
+        public Transform Axe; // Référence à l'arme
 
         public Animator animator;
 
         private Vector2 _direction;
-        private float _hittingspeed = 0.5f;
+        private Transform _shootPoint;  // Spawn point des projectiles
+        
+        private float _hittingspeed = 1f;
         private float _hitready = 0;
         private bool _hitting = false;
 
+        private HudScript HUD;
+        private SpriteRenderer _sr;
+        
         private PhotonView _view;
         private PhotonView _gunView;
 
 
-        void Start()
+        void Awake()
         {
-            _view = transform.root.GetComponent<PhotonView>();
+            var root = transform.root;
+            
+            _view = root.GetComponent<PhotonView>();
             _gunView = transform.GetComponent<PhotonView>();
             
+            HUD = root.Find("Camera").Find("HUD").GetComponent<HudScript>();
+            _sr = GetComponent<SpriteRenderer>();
         }
 
         void Update()
         {
             if (_view.IsMine)
             {
+                // DIRECTION DE TIR
+                Vector2 mousePos = Camera.main!.ScreenToWorldPoint(Input.mousePosition);
+                _direction = mousePos - (Vector2)_shootPoint.position;
 
                 if (Input.GetMouseButtonDown(0)) _hitting = true;
                 if (Input.GetMouseButtonUp(0)) _hitting = false;
@@ -43,11 +55,10 @@ namespace Items.Weapon.Axe
                 {
                     if (Time.time > _hitready)
                     {
-                        _hitready =
-                            Time.time + 1 / _hittingspeed; // Set _shotReady pour calculer le firerate au prochain appel
+                        _hitready = Time.time + 1 / _hittingspeed; // Set _shotReady pour calculer le firerate au prochain appel
 
-                        _gunView.RPC("slice", RpcTarget.All);
-                        animator.SetTrigger("slicing"); // Animation de recule
+                        // _gunView.RPC("slice", RpcTarget.All);
+                        animator.SetTrigger("Hit"); // Animation de recule
                     }
                 }
             }
@@ -57,7 +68,6 @@ namespace Items.Weapon.Axe
         {
             _hitting = false;
         }
-    
     }
     
     

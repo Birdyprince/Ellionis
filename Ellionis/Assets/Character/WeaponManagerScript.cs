@@ -141,6 +141,7 @@ namespace Character
             "AssaultRifle" => AssaultRifle,
             "Bow" => Bow,
             "MagicWand" => MagicWand,
+            "Axe" => Axe,
             _ => None,
         }; }
         
