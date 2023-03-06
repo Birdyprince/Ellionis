@@ -6,9 +6,26 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_random_1hit.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_random_1hit.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_randommove_attack.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_randommove_attack.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_shoot_attack.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_shoot_attack.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_shoot_back.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Ai_shoot_back.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Skeleton.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Skeleton.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/dodging_attack.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/dodging_attack.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/shoot_dodging.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/shoot_dodging.cs.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/try.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/try.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ai code/bulletd.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ai code/bulletd.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -19,6 +36,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Enemy/type ennemy/dodging_attack.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/HUD/HudScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/NoneScript.cs" root0="FORCE_HIGHLIGHTING" />
@@ -27,6 +45,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scenes/MainMenu/MenuScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scenes/MainMenu/SliderScript.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/take_dommage.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -144,6 +163,7 @@
       <workItem from="1677847904829" duration="1710000" />
       <workItem from="1677940388321" duration="5597000" />
       <workItem from="1677947724846" duration="371000" />
+      <workItem from="1678100948308" duration="2117000" />
     </task>
     <servers />
   </component>
@@ -166,5 +186,24 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/Enemy/type ennemy/Ai_shoot_attack.cs</url>
+          <line>39</line>
+          <properties documentPath="C:\src\epita-projet-s2\Ellionis\Assets\Enemy\type ennemy\Ai_shoot_attack.cs" initialLine="39" containingFunctionPresentation="method 'Start'">
+            <startOffsets>
+              <option value="1052" />
+            </startOffsets>
+            <endOffsets>
+              <option value="1084" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

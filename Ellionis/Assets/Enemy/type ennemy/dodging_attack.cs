@@ -91,4 +91,5 @@ public class dodging_attack : MonoBehaviour
         float distance = Random.Range(1f, 5f);
         return position + randomDirection * distance;
     }
+    
 }
