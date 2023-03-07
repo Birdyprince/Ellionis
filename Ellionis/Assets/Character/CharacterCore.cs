@@ -70,7 +70,7 @@ namespace Character
         
         public void TakeDamage(int damage = 1)
         {
-            if (isBlinking) return;
+            //if (isBlinking) return;
             if (damage < 1) return;
             
             StartCoroutine(BlinkArmor(0.5f));
@@ -90,7 +90,8 @@ namespace Character
             
             if (Health <= 0)
             {
-                GetComponent<PlayerController>().animator.SetBool("IsAlive",false); //demandé à Yonix
+ //demandé à Yonix
+                GetComponent<PlayerController>().animator.SetTrigger("Death");
                 GetComponent<PlayerController>().rb2d.bodyType = RigidbodyType2D.Static;
             }
         }
@@ -154,5 +155,12 @@ namespace Character
             }
             isArmorBlinking = false;
         }
+
+        private void Destroy()
+        {
+            Destroy(gameObject);
+        }
     }
+    
+    
 }

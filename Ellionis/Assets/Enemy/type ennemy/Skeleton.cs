@@ -12,7 +12,7 @@ public class Skeleton : MonoBehaviour
     private float speed = 1;
     private Transform target;
     private float checkRadius = 4;
-    private float attackRadius = 1; 
+    private float attackRadius = 2; 
     private Rigidbody2D rb;
     private bool shouldRotate;
 
@@ -31,6 +31,11 @@ public class Skeleton : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
+    private int MaxHealth = 5;
+
+    public Health_barBehavior Healthbar;
+    
+
 
     private void Start()
     {
@@ -38,14 +43,17 @@ public class Skeleton : MonoBehaviour
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
         IsAlive = true;
-        Health = 5;
+        Health = MaxHealth;
         anim.SetBool("IsVisible", true);
         anim.SetBool("IsAlive",true);
+        Healthbar.SetHealth(Health, MaxHealth);
+
     }
 
     void TakeDamage()
     {
         Health -= 1;
+        Healthbar.SetHealth(Health, MaxHealth);
         if (Health <= 0)
         {
             IsAlive = false;
@@ -57,6 +65,7 @@ public class Skeleton : MonoBehaviour
     
     private void Update()
     {
+
         var position = transform.position;
         // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
         // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
@@ -68,15 +77,17 @@ public class Skeleton : MonoBehaviour
 
         // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         
+        
         dir = target.position - position;
         dir = dir.normalized;
         movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
         if (IsInChaseRange && IsInAttackRange)
         {
             anim.SetBool("IsAttacking", true);
-            if (attackSpeed <= time_attack)
+            if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
             {
-                target.GetComponent<CharacterCore>().TakeDamage();
+                //target.GetComponent<CharacterCore>().TakeDamage();
+                TakeDamage();
                 time_attack = 0;
             }
             else
@@ -97,7 +108,8 @@ public class Skeleton : MonoBehaviour
         anim.SetFloat("Speed", movement.magnitude);
     }
 
-    
+
+
 
     private void Destroy()
     {
