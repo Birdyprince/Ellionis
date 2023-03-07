@@ -123,27 +123,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &202126354 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 202126354, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
-  m_PrefabInstance: {fileID: 1255479558}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &202126357
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 202126354}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 627855c7f81362d41938ffe0b1475957, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_SynchronizePosition: 0
-  m_SynchronizeRotation: 1
-  m_SynchronizeScale: 0
-  m_UseLocal: 1
 --- !u!114 &370807808 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 370807808, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
@@ -246,6 +225,18 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 221402393, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 104250949941838317, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 830773123008143982, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: m_RootOrder
       value: 1
@@ -294,6 +285,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CharacterObject
       objectReference: {fileID: 0}
+    - target: {fileID: 2069072463708363428, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2181912424474826698, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: m_SynchronizeScale
       value: 0
@@ -317,11 +312,15 @@ PrefabInstance:
     - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: ObservedComponents.Array.data[2]
       value: 
-      objectReference: {fileID: 202126357}
+      objectReference: {fileID: 0}
     - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: ObservedComponents.Array.data[3]
       value: 
       objectReference: {fileID: 370807808}
+    - target: {fileID: 7272148623623651013, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 2181912424474826698, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}

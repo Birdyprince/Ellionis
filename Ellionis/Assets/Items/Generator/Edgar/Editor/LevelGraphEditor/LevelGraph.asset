@@ -16,6 +16,50 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
+--- !u!114 &-8975260406949266281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 1761633727332375046}
+  To: {fileID: 5845565412441007792}
+--- !u!114 &-8448113289857897433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 8173804016388974496}
+  To: {fileID: 7380332471123665391}
+--- !u!114 &-8270858343851350315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1200, y: -1424}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
 --- !u!114 &-8186348058605618429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30,7 +74,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -5308759498573107978}
   To: {fileID: -1107770947450232643}
---- !u!114 &-7819488699118089837
+--- !u!114 &-7608524525545190305
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -39,25 +83,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 8014121286401484932}
-  To: {fileID: 1468885542974996717}
---- !u!114 &-7746986642065950878
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: -4132478523537446886}
-  To: {fileID: 3369913724942719977}
+  Position: {x: 1520, y: -1152}
+  Name: Hub
+  IndividualRoomTemplates:
+  - {fileID: 3653412722226441349, guid: 3ef2a5d092d267f4396ceb563365ed0c, type: 3}
+  RoomTemplateSets: []
 --- !u!114 &-7585678562409627154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72,6 +105,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -6262981767505833802}
   To: {fileID: 5639904705673640416}
+--- !u!114 &-7473375705889757414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1344, y: -1248}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
 --- !u!114 &-7262989616801211664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86,6 +135,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -5308759498573107978}
   To: {fileID: -9056515985261590455}
+--- !u!114 &-6317008047156829320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 8178152991509418769}
+  To: {fileID: 8173804016388974496}
 --- !u!114 &-6262981767505833802
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98,11 +161,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 608, y: -1136}
+  Position: {x: 608, y: -1040}
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &-5645317340491138642
+--- !u!114 &-5857846844751855602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1520, y: -1712}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &-5694232772171448476
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -114,8 +193,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 3467442966381931627}
-  To: {fileID: -4132478523537446886}
+  From: {fileID: -5857846844751855602}
+  To: {fileID: -4952316634128263245}
 --- !u!114 &-5308759498573107978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -131,7 +210,7 @@ MonoBehaviour:
   Position: {x: 1008, y: -896}
   Name: Hub
   IndividualRoomTemplates:
-  - {fileID: 2281218455489705791, guid: 1d6515448335bd743ac14bef7ed0c4b7, type: 3}
+  - {fileID: 3653412722226441349, guid: 3ef2a5d092d267f4396ceb563365ed0c, type: 3}
   RoomTemplateSets: []
 --- !u!114 &-5159613610318142646
 MonoBehaviour:
@@ -147,6 +226,50 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -9056515985261590455}
   To: {fileID: 4727650550384822314}
+--- !u!114 &-4952316634128263245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1520, y: -1440}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &-4936493004584813829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -7473375705889757414}
+  To: {fileID: 5766896106187562606}
+--- !u!114 &-4743653318059450973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -7608524525545190305}
+  To: {fileID: 1761633727332375046}
 --- !u!114 &-4565273321940069286
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -159,11 +282,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 1008, y: -1632}
+  Position: {x: 1008, y: -1568}
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &-4132478523537446886
+--- !u!114 &-4113260863311598489
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -175,12 +298,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 1008, y: -1712}
-  Name: Hub
-  IndividualRoomTemplates:
-  - {fileID: 2281218455489705791, guid: 1d6515448335bd743ac14bef7ed0c4b7, type: 3}
+  Position: {x: 784, y: -1296}
+  Name: Room
+  IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &-2556323923845496589
+--- !u!114 &-3476764094625011481
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -192,8 +314,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 697422955202734029}
-  To: {fileID: -4565273321940069286}
+  From: {fileID: -8270858343851350315}
+  To: {fileID: 8794129782072692412}
+--- !u!114 &-3342154928673965217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 8178152991509418769}
+  To: {fileID: -4113260863311598489}
 --- !u!114 &-2364073445743307485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -210,23 +346,6 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &-2172557825025114898
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 1344, y: -1248}
-  Name: Hub
-  IndividualRoomTemplates:
-  - {fileID: 2281218455489705791, guid: 1d6515448335bd743ac14bef7ed0c4b7, type: 3}
-  RoomTemplateSets: []
 --- !u!114 &-2141461398937953192
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -241,6 +360,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -5308759498573107978}
   To: {fileID: 5639904705673640416}
+--- !u!114 &-2043330211657918654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1008, y: -1408}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &-1589149354488460323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -714563922836688493}
+  To: {fileID: -2364073445743307485}
 --- !u!114 &-1107770947450232643
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -257,6 +406,20 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
+--- !u!114 &-720609488945315181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -7608524525545190305}
+  To: {fileID: -1107770947450232643}
 --- !u!114 &-714563922836688493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -269,10 +432,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 608, y: -1408}
+  Position: {x: 608, y: -1568}
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
+--- !u!114 &-638502006528632562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 4727650550384822314}
+  To: {fileID: -7473375705889757414}
+--- !u!114 &-284717961401857818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: 8014121286401484932}
+  To: {fileID: 3369913724942719977}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -291,40 +482,37 @@ MonoBehaviour:
   - {fileID: -8186348058605618429}
   - {fileID: -2141461398937953192}
   - {fileID: -5159613610318142646}
-  - {fileID: 9042387412970290316}
-  - {fileID: 5823902567309401014}
-  - {fileID: 5892091760514358261}
-  - {fileID: 6688425782390538949}
-  - {fileID: 2268817599232996585}
-  - {fileID: 2359638962363716187}
-  - {fileID: -7819488699118089837}
-  - {fileID: 7302620019289438838}
   - {fileID: 1713851362595624596}
-  - {fileID: 7799102167677253265}
-  - {fileID: -2556323923845496589}
-  - {fileID: 5801364076367496155}
-  - {fileID: 3065542600067071919}
-  - {fileID: 4622222500647331303}
-  - {fileID: -5645317340491138642}
-  - {fileID: 1880950366782189323}
-  - {fileID: -7746986642065950878}
   - {fileID: -7585678562409627154}
-  - {fileID: 4025661372565350764}
-  - {fileID: 1578269732810518485}
-  - {fileID: 3833307133831158670}
+  - {fileID: -1589149354488460323}
+  - {fileID: -5694232772171448476}
+  - {fileID: 3593739173153349489}
+  - {fileID: -638502006528632562}
+  - {fileID: -4936493004584813829}
+  - {fileID: -284717961401857818}
+  - {fileID: 2939741383839782257}
+  - {fileID: 4814598968929975717}
+  - {fileID: 2293044572788329893}
+  - {fileID: 6883838070969449568}
+  - {fileID: -3342154928673965217}
+  - {fileID: -6317008047156829320}
+  - {fileID: -8448113289857897433}
+  - {fileID: 1555744725809880350}
+  - {fileID: 8579940629335330333}
+  - {fileID: -3476764094625011481}
+  - {fileID: 6315291568375726679}
+  - {fileID: -720609488945315181}
+  - {fileID: -4743653318059450973}
+  - {fileID: -8975260406949266281}
   CorridorIndividualRoomTemplates:
-  - {fileID: 5500804484552567673, guid: 0d769f97491243d458ff84c68e95e18a, type: 3}
-  - {fileID: 7817514739819129694, guid: d4d5f92bcb80b6c409976a15f99b84cf, type: 3}
-  - {fileID: 6098828258686836484, guid: 560de8b693baa0441bb3317adb4a5678, type: 3}
-  - {fileID: 173939410780236799, guid: 868a15f54bf79a14282de6dfcb018774, type: 3}
-  - {fileID: 7773943033280534278, guid: 13d9c0dc2b4158943b6b99cefb62bac5, type: 3}
-  - {fileID: 4709386091522785193, guid: d08f339b6a9853b43aad3b0d98587617, type: 3}
+  - {fileID: 2198460527562655881, guid: 804d566acec8b9d4fb309945d6b72b74, type: 3}
+  - {fileID: 7127052402818886164, guid: c4e911d639be6f74a9cc81ab6653e8d8, type: 3}
   CorridorRoomTemplateSets: []
   DefaultIndividualRoomTemplates:
-  - {fileID: 3688037598171928180, guid: 8ed56142ccbaf07469d1028173c2d16a, type: 3}
-  - {fileID: 1786698666902819423, guid: 5397ec580abe4fd41b812c6fc46060f7, type: 3}
-  - {fileID: 2855207479146722309, guid: 4c67b987c26f4cc489ca7e17d2520494, type: 3}
-  - {fileID: 6280647535755863128, guid: 6f5c05a9dd86efa4fabc8263ee13cf53, type: 3}
+  - {fileID: 5036053242618936685, guid: a38e0692870f14e49bc183faca428e30, type: 3}
+  - {fileID: 75297291246466433, guid: 62eb9f74fbc35b445b9bc8c7d6ce28db, type: 3}
+  - {fileID: 2077241080147048736, guid: 5250ed5cd9970424cad12eee8f93aa03, type: 3}
+  - {fileID: 2179359791514746071, guid: 60050fa26fd6eb142a70fba52411a67f, type: 3}
   DefaultRoomTemplateSets: []
   Rooms:
   - {fileID: 8263066547455916666}
@@ -333,76 +521,34 @@ MonoBehaviour:
   - {fileID: -9056515985261590455}
   - {fileID: 5639904705673640416}
   - {fileID: 4727650550384822314}
-  - {fileID: 2499262761137238789}
-  - {fileID: -2172557825025114898}
   - {fileID: -714563922836688493}
-  - {fileID: 4280342731186271917}
   - {fileID: 8014121286401484932}
   - {fileID: 5766896106187562606}
   - {fileID: 3369913724942719977}
   - {fileID: -2364073445743307485}
   - {fileID: 3467442966381931627}
   - {fileID: -4565273321940069286}
-  - {fileID: 1587099362487108008}
-  - {fileID: 697422955202734029}
-  - {fileID: 1468885542974996717}
-  - {fileID: -4132478523537446886}
   - {fileID: -6262981767505833802}
-  - {fileID: 745176822741918427}
+  - {fileID: -4952316634128263245}
+  - {fileID: -5857846844751855602}
+  - {fileID: -7473375705889757414}
+  - {fileID: -2043330211657918654}
+  - {fileID: 8178152991509418769}
+  - {fileID: -4113260863311598489}
+  - {fileID: 8173804016388974496}
+  - {fileID: 7380332471123665391}
+  - {fileID: 8317562421504356934}
+  - {fileID: 8794129782072692412}
+  - {fileID: -8270858343851350315}
+  - {fileID: -7608524525545190305}
+  - {fileID: 1761633727332375046}
+  - {fileID: 5845565412441007792}
   EditorData:
-    PanOffset: {x: 18.28365, y: 1494.3138}
-    Zoom: 0.43653715
+    PanOffset: {x: 76.88025, y: 1831.6724}
+    Zoom: 0.38095844
   RoomType: Edgar.Unity.Room
   ConnectionType: Edgar.Unity.Connection
---- !u!114 &697422955202734029
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 1008, y: -1408}
-  Name: Room
-  IndividualRoomTemplates: []
-  RoomTemplateSets: []
---- !u!114 &745176822741918427
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 800, y: -1136}
-  Name: Room
-  IndividualRoomTemplates: []
-  RoomTemplateSets: []
---- !u!114 &1468885542974996717
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 1344, y: -1712}
-  Name: Room
-  IndividualRoomTemplates: []
-  RoomTemplateSets: []
---- !u!114 &1578269732810518485
+--- !u!114 &1555744725809880350
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -414,24 +560,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 745176822741918427}
-  To: {fileID: 4280342731186271917}
---- !u!114 &1587099362487108008
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 1168, y: -1712}
-  Name: Room
-  IndividualRoomTemplates: []
-  RoomTemplateSets: []
+  From: {fileID: 8317562421504356934}
+  To: {fileID: 3467442966381931627}
 --- !u!114 &1713851362595624596
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -446,49 +576,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: -2364073445743307485}
   To: {fileID: 3467442966381931627}
---- !u!114 &1880950366782189323
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: 1587099362487108008}
-  To: {fileID: -4132478523537446886}
---- !u!114 &2268817599232996585
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: -2172557825025114898}
-  To: {fileID: 5766896106187562606}
---- !u!114 &2359638962363716187
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: 5766896106187562606}
-  To: {fileID: 697422955202734029}
---- !u!114 &2499262761137238789
+--- !u!114 &1761633727332375046
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -500,11 +588,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 1520, y: -1248}
+  Position: {x: 1712, y: -1152}
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &3065542600067071919
+--- !u!114 &2293044572788329893
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -516,8 +604,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: -714563922836688493}
-  To: {fileID: 4280342731186271917}
+  From: {fileID: 8178152991509418769}
+  To: {fileID: -6262981767505833802}
+--- !u!114 &2939741383839782257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -4565273321940069286}
+  To: {fileID: -2043330211657918654}
 --- !u!114 &3369913724942719977
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -530,10 +632,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 1008, y: -1808}
+  Position: {x: 1008, y: -1712}
   Name: Boss
   IndividualRoomTemplates:
-  - {fileID: 8128909855904102838, guid: 035f806e28817434189178651912d9c2, type: 3}
+  - {fileID: 6557473942233316349, guid: 84d189cc802e8324682b588ac8e59ea9, type: 3}
   RoomTemplateSets: []
 --- !u!114 &3467442966381931627
 MonoBehaviour:
@@ -551,7 +653,7 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &3833307133831158670
+--- !u!114 &3593739173153349489
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -563,53 +665,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: -6262981767505833802}
-  To: {fileID: 745176822741918427}
---- !u!114 &4025661372565350764
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: -6262981767505833802}
-  To: {fileID: -714563922836688493}
---- !u!114 &4280342731186271917
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Position: {x: 800, y: -1408}
-  Name: Hub
-  IndividualRoomTemplates:
-  - {fileID: 2281218455489705791, guid: 1d6515448335bd743ac14bef7ed0c4b7, type: 3}
-  RoomTemplateSets: []
---- !u!114 &4622222500647331303
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: -4565273321940069286}
-  To: {fileID: -4132478523537446886}
+  From: {fileID: -5857846844751855602}
+  To: {fileID: 8014121286401484932}
 --- !u!114 &4727650550384822314
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -626,6 +683,20 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
+--- !u!114 &4814598968929975717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  From: {fileID: -2043330211657918654}
+  To: {fileID: 5766896106187562606}
 --- !u!114 &5639904705673640416
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -658,7 +729,23 @@ MonoBehaviour:
   Name: Room
   IndividualRoomTemplates: []
   RoomTemplateSets: []
---- !u!114 &5801364076367496155
+--- !u!114 &5845565412441007792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1712, y: -1296}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &6315291568375726679
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -670,9 +757,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 4280342731186271917}
-  To: {fileID: -2364073445743307485}
---- !u!114 &5823902567309401014
+  From: {fileID: -7608524525545190305}
+  To: {fileID: -4952316634128263245}
+--- !u!114 &6883838070969449568
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -684,9 +771,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 2499262761137238789}
-  To: {fileID: -2172557825025114898}
---- !u!114 &5892091760514358261
+  From: {fileID: 8178152991509418769}
+  To: {fileID: -714563922836688493}
+--- !u!114 &7380332471123665391
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -695,53 +782,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: 4727650550384822314}
-  To: {fileID: -2172557825025114898}
---- !u!114 &6688425782390538949
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: -2172557825025114898}
-  To: {fileID: 8014121286401484932}
---- !u!114 &7302620019289438838
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: 1468885542974996717}
-  To: {fileID: 1587099362487108008}
---- !u!114 &7799102167677253265
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  From: {fileID: 4280342731186271917}
-  To: {fileID: 697422955202734029}
+  Position: {x: 480, y: -1440}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
 --- !u!114 &8014121286401484932
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -754,9 +801,42 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Position: {x: 1344, y: -1520}
+  Position: {x: 1344, y: -1712}
   Name: Room
   IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &8173804016388974496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 480, y: -1296}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
+--- !u!114 &8178152991509418769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 608, y: -1296}
+  Name: Hub
+  IndividualRoomTemplates:
+  - {fileID: 3653412722226441349, guid: 3ef2a5d092d267f4396ceb563365ed0c, type: 3}
   RoomTemplateSets: []
 --- !u!114 &8263066547455916666
 MonoBehaviour:
@@ -773,7 +853,23 @@ MonoBehaviour:
   Position: {x: 1008, y: -816}
   Name: Spawn
   IndividualRoomTemplates:
-  - {fileID: 6674280303954623255, guid: adaf6a014ebdba44699b618dfe5bb8db, type: 3}
+  - {fileID: 2736934356067135096, guid: 8c6c6183801c9f9459d3105a5ca9ed0c, type: 3}
+  RoomTemplateSets: []
+--- !u!114 &8317562421504356934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 592, y: -1712}
+  Name: Room
+  IndividualRoomTemplates: []
   RoomTemplateSets: []
 --- !u!114 &8504340613734774616
 MonoBehaviour:
@@ -789,7 +885,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   From: {fileID: 8263066547455916666}
   To: {fileID: -5308759498573107978}
---- !u!114 &9042387412970290316
+--- !u!114 &8579940629335330333
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -801,5 +897,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f692f83df7c1b5468af64edd22287dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  From: {fileID: -1107770947450232643}
-  To: {fileID: 2499262761137238789}
+  From: {fileID: -4565273321940069286}
+  To: {fileID: 8794129782072692412}
+--- !u!114 &8794129782072692412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8074dc491ddc34f4e83332d9eae76980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Position: {x: 1200, y: -1568}
+  Name: Room
+  IndividualRoomTemplates: []
+  RoomTemplateSets: []
