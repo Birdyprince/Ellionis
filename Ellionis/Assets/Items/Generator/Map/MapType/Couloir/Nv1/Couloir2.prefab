@@ -165,6 +165,7 @@ GameObject:
   - component: {fileID: 8768346750650589032}
   - component: {fileID: 3556648411141304535}
   - component: {fileID: 5999364505093329636}
+  - component: {fileID: 4068913966712413180}
   m_Layer: 0
   m_Name: Floor
   m_TagString: Untagged
@@ -650,6 +651,18 @@ TilemapRenderer:
   m_Mode: 0
   m_DetectChunkCullingBounds: 0
   m_MaskInteraction: 0
+--- !u!114 &4068913966712413180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3798737452351315355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c6993fce3887145ac139d37a5f0b27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &3809750282440817997
 GameObject:
   m_ObjectHideFlags: 0
@@ -1589,6 +1602,7 @@ GameObject:
   - component: {fileID: 8965003245939553115}
   - component: {fileID: 4447810285403671498}
   - component: {fileID: 3864637904090281974}
+  - component: {fileID: 5816480446809630247}
   m_Layer: 0
   m_Name: Couloir2
   m_TagString: Untagged
@@ -1667,3 +1681,26 @@ MonoBehaviour:
       Margin1: 1
       Margin2: 1
       Enabled: 1
+--- !u!114 &5816480446809630247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7127052402818886164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd57dea37e0e194d8aff04bf3e76916, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RoomInstance:
+    room: {fileID: 0}
+    isCorridor: 0
+    connection: {fileID: 0}
+    roomTemplatePrefab: {fileID: 0}
+    roomTemplateInstance: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    doors: []
+    doorLines: []
+    outlinePolygon:
+      points: []

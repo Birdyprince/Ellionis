@@ -406,6 +406,7 @@ GameObject:
   - component: {fileID: 1995206213150546458}
   - component: {fileID: 6877241785536938821}
   - component: {fileID: 1317920614823259673}
+  - component: {fileID: 4766833700888552852}
   m_Layer: 0
   m_Name: SpawnNv1
   m_TagString: Untagged
@@ -494,6 +495,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 1954010102295653981, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+--- !u!114 &4766833700888552852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2736934356067135096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd57dea37e0e194d8aff04bf3e76916, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RoomInstance:
+    room: {fileID: 0}
+    isCorridor: 0
+    connection: {fileID: 0}
+    roomTemplatePrefab: {fileID: 0}
+    roomTemplateInstance: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    doors: []
+    doorLines: []
+    outlinePolygon:
+      points: []
 --- !u!1 &3136648670288683683
 GameObject:
   m_ObjectHideFlags: 0
@@ -505,6 +529,7 @@ GameObject:
   - component: {fileID: 6919099445509349874}
   - component: {fileID: 8130647772484480657}
   - component: {fileID: 8946773516151229722}
+  - component: {fileID: 8998079488930680823}
   m_Layer: 0
   m_Name: Floor
   m_TagString: Untagged
@@ -2674,6 +2699,18 @@ TilemapRenderer:
   m_Mode: 0
   m_DetectChunkCullingBounds: 0
   m_MaskInteraction: 0
+--- !u!114 &8998079488930680823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3136648670288683683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c6993fce3887145ac139d37a5f0b27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &4211553701525284542
 GameObject:
   m_ObjectHideFlags: 0

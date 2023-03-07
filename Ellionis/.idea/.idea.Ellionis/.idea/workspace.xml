@@ -6,6 +6,18 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Boss/BossNv1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Boss/BossNv1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Couloir/Nv1/Couloir.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Couloir/Nv1/Couloir.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Couloir/Nv1/Couloir2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Couloir/Nv1/Couloir2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Hub/Hub.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Hub/Hub.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map 4.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map 4.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map3.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/OtherMap/Nv1/Map3.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Start/SpawnNv1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Start/SpawnNv1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,9 +27,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/death.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -141,6 +151,7 @@
       <workItem from="1677968844134" duration="775000" />
       <workItem from="1678109511874" duration="64000" />
       <workItem from="1678110209075" duration="16322000" />
+      <workItem from="1678211664831" duration="1267000" />
     </task>
     <servers />
   </component>
