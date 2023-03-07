@@ -31,7 +31,7 @@ public class Skeleton : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
-    private int MaxHealth;
+    private int MaxHealth = 5;
 
     public Health_barBehavior Healthbar;
     
@@ -43,8 +43,6 @@ public class Skeleton : MonoBehaviour
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
         IsAlive = true;
-
-        MaxHealth = 5;
         Health = MaxHealth;
         anim.SetBool("IsVisible", true);
         anim.SetBool("IsAlive",true);
@@ -55,6 +53,7 @@ public class Skeleton : MonoBehaviour
     void TakeDamage()
     {
         Health -= 1;
+        Healthbar.SetHealth(Health, MaxHealth);
         if (Health <= 0)
         {
             IsAlive = false;
@@ -87,8 +86,8 @@ public class Skeleton : MonoBehaviour
             anim.SetBool("IsAttacking", true);
             if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
             {
-                target.GetComponent<CharacterCore>().TakeDamage();
-                Health -= 1;
+                //target.GetComponent<CharacterCore>().TakeDamage();
+                TakeDamage();
                 time_attack = 0;
             }
             else

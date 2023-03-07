@@ -65,7 +65,6 @@ public class Ice_golem : MonoBehaviour
         // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
 
         float distance = Vector3.Distance(position, target.position);
-        Debug.Log(distance);
         IsInChaseRange = distance <= checkRadius;
         IsInAttackRange = distance <= attackRadius;
 

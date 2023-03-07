@@ -14,7 +14,6 @@ public class Health_barBehavior : MonoBehaviour
         Slider.gameObject.SetActive(health < maxhealth);
         Slider.value = health;
         Slider.maxValue = maxhealth;
-
         Slider.fillRect.GetComponentInChildren<Image>().color = Color.Lerp(low, high, Slider.normalizedValue);
 
     }

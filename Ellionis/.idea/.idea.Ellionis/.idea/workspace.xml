@@ -6,10 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Health_barBehavior.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Health_barBehavior.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/ice_Golem.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/ice_Golem.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Ice_golem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Ice_golem.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -145,6 +145,7 @@
       <workItem from="1678110364047" duration="6189000" />
       <workItem from="1678188321436" duration="3841000" />
       <workItem from="1678205388196" duration="1757000" />
+      <workItem from="1678208259696" duration="1953000" />
     </task>
     <servers />
   </component>
