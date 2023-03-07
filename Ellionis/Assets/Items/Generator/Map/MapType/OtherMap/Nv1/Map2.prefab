@@ -67,6 +67,12 @@ MonoBehaviour:
   HybridDoorModeData:
     DefaultLength: 2
     DoorLines:
+    - From: {x: 2, y: 12, z: 0}
+      To: {x: 2, y: 11, z: 0}
+      Length: 2
+    - From: {x: -9, y: 12, z: 0}
+      To: {x: -9, y: 11, z: 0}
+      Length: 2
     - From: {x: -4, y: 23, z: 0}
       To: {x: -3, y: 23, z: 0}
       Length: 2

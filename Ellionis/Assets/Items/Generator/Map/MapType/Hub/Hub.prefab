@@ -675,10 +675,22 @@ MonoBehaviour:
   DistanceFromCorners: 1
   DoorLength: 1
   DoorsList: []
-  SelectedMode: 0
+  SelectedMode: 2
   HybridDoorModeData:
-    DefaultLength: 1
-    DoorLines: []
+    DefaultLength: 2
+    DoorLines:
+    - From: {x: 3, y: -1, z: 0}
+      To: {x: 3, y: -2, z: 0}
+      Length: 2
+    - From: {x: -12, y: -1, z: 0}
+      To: {x: -12, y: -2, z: 0}
+      Length: 2
+    - From: {x: -5, y: 4, z: 0}
+      To: {x: -4, y: 4, z: 0}
+      Length: 2
+    - From: {x: -5, y: -7, z: 0}
+      To: {x: -4, y: -7, z: 0}
+      Length: 2
   ManualDoorModeData:
     DoorsList: []
   SimpleDoorModeData:
@@ -771,8 +783,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7646372508984661924}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.3932, y: -0.0123, z: 0}
+  m_LocalScale: {x: 0.9972521, y: 0.984, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 676716476324452216}
