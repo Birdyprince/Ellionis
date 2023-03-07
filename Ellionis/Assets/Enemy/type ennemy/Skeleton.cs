@@ -31,6 +31,9 @@ public class Skeleton : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
+    private int MaxHealth;
+
+    public Health_barBehavior Healthbar;
     
 
 
@@ -40,9 +43,12 @@ public class Skeleton : MonoBehaviour
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
         IsAlive = true;
-        Health = 5;
+
+        MaxHealth = 5;
+        Health = MaxHealth;
         anim.SetBool("IsVisible", true);
         anim.SetBool("IsAlive",true);
+        Healthbar.SetHealth(Health, MaxHealth);
 
     }
 
@@ -60,6 +66,7 @@ public class Skeleton : MonoBehaviour
     
     private void Update()
     {
+
         var position = transform.position;
         // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
         // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
@@ -71,6 +78,7 @@ public class Skeleton : MonoBehaviour
 
         // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         
+        
         dir = target.position - position;
         dir = dir.normalized;
         movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
@@ -80,6 +88,7 @@ public class Skeleton : MonoBehaviour
             if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
             {
                 target.GetComponent<CharacterCore>().TakeDamage();
+                Health -= 1;
                 time_attack = 0;
             }
             else

@@ -6,36 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton.controller" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton.controller.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_attack_left.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_attack_left.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_attack_right.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_attack_right.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_left.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_left.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_right.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_death_right.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_left_move.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_left_move.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_right_move.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_right_move.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_left.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_left.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_right.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_static_right.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_take_damage_left.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_take_damage_left.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_take_damage_right.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton_take_damage_right.anim.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,7 +17,6 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1d3dacd00ce441dc8c61d528a2193088158400/13/9452066a/UnitySynchronizationContext.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
@@ -172,6 +144,7 @@
       <workItem from="1678109511874" duration="64000" />
       <workItem from="1678110364047" duration="6189000" />
       <workItem from="1678188321436" duration="3841000" />
+      <workItem from="1678205388196" duration="1757000" />
     </task>
     <servers />
   </component>
@@ -194,24 +167,5 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Character/CharacterCore.cs</url>
-          <line>51</line>
-          <properties documentPath="C:\Users\Wizen\epita-projet-s2\Ellionis\Assets\Character\CharacterCore.cs" initialLine="52" containingFunctionPresentation="method 'TakeDamage'">
-            <startOffsets>
-              <option value="1917" />
-            </startOffsets>
-            <endOffsets>
-              <option value="1918" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
