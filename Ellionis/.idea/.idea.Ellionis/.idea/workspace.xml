@@ -6,6 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Runtime/Common/LevelGraphs/EditorControls/GraphTest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Runtime/Common/LevelGraphs/EditorControls/GraphTest.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,6 +15,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5e26277f966d4f80afa5d51573eba699815000/87/89bfea11/MenuItem.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" root0="FORCE_HIGHLIGHTING" />
@@ -141,6 +144,7 @@
       <workItem from="1677968844134" duration="775000" />
       <workItem from="1678109511874" duration="64000" />
       <workItem from="1678110209075" duration="16322000" />
+      <workItem from="1678211412720" duration="870000" />
     </task>
     <servers />
   </component>
