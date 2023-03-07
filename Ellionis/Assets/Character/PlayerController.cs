@@ -37,6 +37,8 @@ namespace Character
         
         private Vector2 _movement;
         private Vector3 _mousePosition;
+
+        
         
         private PhotonView _view;
 
@@ -129,6 +131,7 @@ namespace Character
             yield return new WaitForSeconds(dashingCooldown);
             canDash = true;
         }
+
     }
     
 }

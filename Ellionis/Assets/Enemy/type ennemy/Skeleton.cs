@@ -12,7 +12,7 @@ public class Skeleton : MonoBehaviour
     private float speed = 1;
     private Transform target;
     private float checkRadius = 4;
-    private float attackRadius = 1; 
+    private float attackRadius = 2; 
     private Rigidbody2D rb;
     private bool shouldRotate;
 
@@ -31,6 +31,8 @@ public class Skeleton : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
+    
+
 
     private void Start()
     {
@@ -41,6 +43,7 @@ public class Skeleton : MonoBehaviour
         Health = 5;
         anim.SetBool("IsVisible", true);
         anim.SetBool("IsAlive",true);
+
     }
 
     void TakeDamage()
@@ -74,7 +77,7 @@ public class Skeleton : MonoBehaviour
         if (IsInChaseRange && IsInAttackRange)
         {
             anim.SetBool("IsAttacking", true);
-            if (attackSpeed <= time_attack)
+            if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
             {
                 target.GetComponent<CharacterCore>().TakeDamage();
                 time_attack = 0;
@@ -97,7 +100,8 @@ public class Skeleton : MonoBehaviour
         anim.SetFloat("Speed", movement.magnitude);
     }
 
-    
+
+
 
     private void Destroy()
     {
