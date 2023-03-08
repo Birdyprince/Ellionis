@@ -6,19 +6,13 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton_attack_left.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton_attack_left.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/Skeleton enemy.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Skeleton enemy.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Online/CreateAndJoinRooms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Online/CreateAndJoinRooms.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Online/SpawnPlayers.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/BulletScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/BulletScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -157,6 +151,7 @@
       <workItem from="1678110209075" duration="16322000" />
       <workItem from="1678211412720" duration="870000" />
       <workItem from="1678264321280" duration="1853000" />
+      <workItem from="1678266568748" duration="1982000" />
     </task>
     <servers />
   </component>

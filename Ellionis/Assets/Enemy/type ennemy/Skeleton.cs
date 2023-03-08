@@ -27,7 +27,7 @@ public class Skeleton : MonoBehaviour
     private const float DetectionRadius = 8f;
     [SerializeField] private LayerMask playerLayer;
 
-    private float attackSpeed = 1f;
+    private float attackSpeed = 1.1f;
     private float time_attack = 0f;
     
     private bool IsInAttackRange;
@@ -75,18 +75,6 @@ public class Skeleton : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.P))
                 active = true;
-            anim.SetBool("IsAttacking", true);
-            if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
-            {
-                target.GetComponent<CharacterCore>().TakeDamage();
-                time_attack = 0;
-            }
-            else
-            {
-                time_attack += Time.deltaTime;
-            }
-            
-
         }
         else if (active)
             if (Input.GetKeyDown(KeyCode.P))
@@ -118,9 +106,9 @@ public class Skeleton : MonoBehaviour
                 if (IsInChaseRange && IsInAttackRange)
                 {
                     anim.SetBool("IsAttacking", true);
-                    if (attackSpeed <= time_attack && hit.gameObject.GetComponent<CharacterCore>().Health > 0 ) 
+                    if (attackSpeed <= time_attack && hit.transform.GetComponent<CharacterCore>().Health > 0 ) 
                     {
-                        //target.GetComponent<CharacterCore>().TakeDamage();
+                        hit.transform.GetComponent<CharacterCore>().TakeDamage();
                         TakeDamage();
                         time_attack = 0;
                     }
@@ -167,7 +155,7 @@ public class Skeleton : MonoBehaviour
 
                 else if (IsInAttackRange)
                 {
-                    rb.velocity = Vector2.zero;
+                    if (rb.bodyType != RigidbodyType2D.Static) rb.velocity = Vector2.zero;
                 }
             }
 

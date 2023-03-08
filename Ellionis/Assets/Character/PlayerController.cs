@@ -81,7 +81,8 @@ namespace Character
             }
             else
             {
-                UpdateMovement();
+                if (rb2d.bodyType != RigidbodyType2D.Static)
+                    UpdateMovement();
             }
         }
         void MovementInput()
@@ -102,7 +103,8 @@ namespace Character
         
         void UpdateMovement()
         {
-            rb2d.MovePosition(rb2d.position + _movement * moveSpeed * Time.fixedDeltaTime);
+            if (rb2d.bodyType != RigidbodyType2D.Static)
+                rb2d.MovePosition(rb2d.position + _movement * moveSpeed * Time.fixedDeltaTime);
         }
         
         void CenterMouse(ref Vector3 mp)

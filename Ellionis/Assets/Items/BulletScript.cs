@@ -8,6 +8,7 @@ public class BulletScript : MonoBehaviour
     public int Damage { get; set; }
     private Rigidbody2D _rb;
     private bool _isMoving;
+    private float _oldVelocity;
 
     private void Start()
     {
@@ -16,7 +17,18 @@ public class BulletScript : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!_isMoving && _rb.velocity.magnitude > 0) _isMoving = true;
-        if (_isMoving && _rb.velocity.magnitude < 2) Destroy(gameObject);
+        if (!_isMoving && _rb.velocity.magnitude > 0)
+        {
+            _isMoving = true;
+            _oldVelocity = _rb.velocity.magnitude;
+        }
+        if (_isMoving)
+        {
+            var currentVelocity = _rb.velocity.magnitude;
+            if (currentVelocity - _oldVelocity < -1)
+                Destroy(gameObject);
+            _oldVelocity = _rb.velocity.magnitude;
+        }
+        // if (_isMoving && _rb.velocity.magnitude < 7) Destroy(gameObject);
     }
 }
