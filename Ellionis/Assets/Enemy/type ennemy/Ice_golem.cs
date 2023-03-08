@@ -8,9 +8,9 @@ using UnityEngine;
 using UnityEngine.Serialization;
 public class Ice_golem : MonoBehaviour
 {
-    private float speed = 1f;
+    private float speed = 1;
     private Transform target;
-    private float checkRadius = 18f;
+    private float checkRadius = 16f;
     private float attackRadius = 9f; 
     private Rigidbody2D rb;
     private bool shouldRotate;
@@ -30,6 +30,9 @@ public class Ice_golem : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
+    private int MaxHealth = 9;
+    
+    public Health_barBehavior Healthbar;
     
 
 
@@ -39,15 +42,17 @@ public class Ice_golem : MonoBehaviour
         anim = GetComponent<Animator>();
         target = GameObject.FindWithTag("Player").transform;
         IsAlive = true;
-        Health = 10;
+        Health = MaxHealth;
         anim.SetBool("IsVisible", true);
         anim.SetBool("IsAlive",true);
+        Healthbar.SetHealth(Health, MaxHealth);
 
     }
 
     void TakeDamage()
     {
         Health -= 1;
+        Healthbar.SetHealth(Health, MaxHealth);
         if (Health <= 0)
         {
             IsAlive = false;
@@ -81,6 +86,7 @@ public class Ice_golem : MonoBehaviour
             if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
             {
                 target.GetComponent<CharacterCore>().TakeDamage();
+                TakeDamage();
                 time_attack = 0;
             }
             else

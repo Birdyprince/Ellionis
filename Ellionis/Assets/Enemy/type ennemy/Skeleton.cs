@@ -75,6 +75,18 @@ public class Skeleton : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.P))
                 active = true;
+            anim.SetBool("IsAttacking", true);
+            if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
+            {
+                target.GetComponent<CharacterCore>().TakeDamage();
+                time_attack = 0;
+            }
+            else
+            {
+                time_attack += Time.deltaTime;
+            }
+            
+
         }
         else if (active)
             if (Input.GetKeyDown(KeyCode.P))
