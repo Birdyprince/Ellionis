@@ -407,6 +407,7 @@ GameObject:
   - component: {fileID: 6877241785536938821}
   - component: {fileID: 1317920614823259673}
   - component: {fileID: 4766833700888552852}
+  - component: {fileID: 4716174047277236820}
   m_Layer: 0
   m_Name: SpawnNv1
   m_TagString: Untagged
@@ -427,6 +428,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 301499238470608158}
+  - {fileID: 3687603139118521108}
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -505,6 +507,29 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cbd57dea37e0e194d8aff04bf3e76916, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RoomInstance:
+    room: {fileID: 114978949932144444, guid: 639134a5fbbda6545b6bd44629323554, type: 2}
+    isCorridor: 0
+    connection: {fileID: 0}
+    roomTemplatePrefab: {fileID: 2736934356067135096}
+    roomTemplateInstance: {fileID: 2736934356067135096}
+    position: {x: 0, y: 0, z: 0}
+    doors: []
+    doorLines: []
+    outlinePolygon:
+      points: []
+--- !u!114 &4716174047277236820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2736934356067135096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5df7bc95180faff49aa1c40dfe21b56c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   RoomInstance:
@@ -4135,3 +4160,34 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
+--- !u!1 &9048132112518186727
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3687603139118521108}
+  m_Layer: 0
+  m_Name: SpawnPosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3687603139118521108
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9048132112518186727}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.1, y: -1.14, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1423991503795526591}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
