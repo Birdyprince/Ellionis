@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef996ba52a9c7ae41a51268f35670d1d, type: 3}
   m_Name: Example1PostProcess
   m_EditorClassIdentifier: 
-  EnemySpawnChance: 0.5
+  EnemySpawnChance: 1

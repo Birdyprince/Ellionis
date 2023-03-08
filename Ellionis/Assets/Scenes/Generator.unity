@@ -263065,6 +263065,87 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &1812838977
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 221402393, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 104250949941838317, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 830773123008143982, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 20.746231
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -28.32646
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653977, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1954010102295653981, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_Name
+      value: CharacterObject
+      objectReference: {fileID: 0}
+    - target: {fileID: 2069072463708363428, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272148623623651013, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 2
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
 --- !u!114 &1823337071
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -303966,8 +304047,32 @@ PrefabInstance:
       value: 3000
       objectReference: {fileID: 0}
     - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: CustomPostProcessTasks.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
       propertyPath: GeneratorConfig.MinimumRoomDistance
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: CustomPostProcessTasks.Array.data[0]
+      value: 
+      objectReference: {fileID: 11400000, guid: 7f55404d70a5023419dac6625fd37d39, type: 2}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: CustomPostProcessTasks.Array.data[1]
+      value: 
+      objectReference: {fileID: 11400000, guid: d8706d911bb3aab42ae5b63f4fa8dbaf, type: 2}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: CustomPostProcessTasks.Array.data[2]
+      value: 
+      objectReference: {fileID: 11400000, guid: b410a4e161ac8194eb1e7750849e2b97, type: 2}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: PostProcessConfig.TilemapLayersExample
+      value: 
+      objectReference: {fileID: 151774, guid: 18a79aea49b60d342b7a672b7a34edbe, type: 3}
+    - target: {fileID: 8599767981371235125, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
+      propertyPath: PostProcessConfig.TilemapLayersStructure
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8599767981371235127, guid: 857568629c515034c94af3f68c7a8b9e, type: 3}
       propertyPath: m_Name
