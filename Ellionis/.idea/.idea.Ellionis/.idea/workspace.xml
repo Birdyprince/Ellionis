@@ -6,16 +6,12 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Example1/Example1PostProcess.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Example1/Example1PostProcess.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/Spawn.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/Spawn.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/Spawn.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/Spawn.cs.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Start/SpawnNv1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Start/SpawnNv1.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoAsteroids/Models/Materials/FlyerAsteroid1.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoAsteroids/Models/Materials/FlyerAsteroid1.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/13 - Default.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/13 - Default.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/20 - Default.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/20 - Default.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/24 - Default.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/24 - Default.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/roof.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/roof.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Generator.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +23,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/Spawn.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/SpawnNv1.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/death.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
@@ -154,6 +151,8 @@
       <workItem from="1678110209075" duration="16322000" />
       <workItem from="1678211412720" duration="870000" />
       <workItem from="1678231991298" duration="3290000" />
+      <workItem from="1678263706136" duration="3380000" />
+      <workItem from="1678267454308" duration="2000" />
     </task>
     <servers />
   </component>

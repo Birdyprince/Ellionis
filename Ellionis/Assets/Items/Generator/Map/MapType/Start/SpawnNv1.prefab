@@ -510,7 +510,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   RoomInstance:
-    room: {fileID: 0}
+    room: {fileID: 114978949932144444, guid: 639134a5fbbda6545b6bd44629323554, type: 2}
     isCorridor: 0
     connection: {fileID: 0}
     roomTemplatePrefab: {fileID: 0}
@@ -4170,7 +4170,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3687603139118521108}
   m_Layer: 0
-  m_Name: PositionMark
+  m_Name: SpawnPosition
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
