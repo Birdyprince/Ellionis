@@ -22,7 +22,10 @@ public class death : MonoBehaviour
     private bool isAttacking = false;
     private bool isTeleporting = false;
     private bool isDead = false;
-
+    
+    // SOUTENANCE
+    private bool active = false;
+    
     private void Start()
     {
         currentHealth = maxHealth;
@@ -33,6 +36,17 @@ public class death : MonoBehaviour
 
     private void Update()
     {
+        if (!active)
+        {
+            if (Input.GetKeyDown(KeyCode.I))
+                active = true;
+        }
+        else if (active)
+            if (Input.GetKeyDown(KeyCode.I))
+                active = false;
+        
+        if (!active) return;
+        
         if (isDead)
         {
             return;
