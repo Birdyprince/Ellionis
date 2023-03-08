@@ -342,7 +342,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 1688341634}
-  moveSpeed: 10
+  moveSpeed: 4
   attackRange: 2
   stopDistance: 1
   dir: {x: 2, y: 2, z: 2}
@@ -744,7 +744,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 4
-  attackRange: 1
+  attackRange: 4
   stopDistance: 0.2
 --- !u!50 &623408737
 Rigidbody2D:
@@ -1291,7 +1291,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1078089555
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1642,9 +1642,12 @@ GameObject:
   - component: {fileID: 1725930282}
   - component: {fileID: 1725930281}
   - component: {fileID: 1725930280}
+  - component: {fileID: 1725930285}
+  - component: {fileID: 1725930284}
+  - component: {fileID: 1725930286}
   m_Layer: 0
   m_Name: death
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1681,8 +1684,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eda73c95d6283cd4f833507a1611c606, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  detectionRadius: 5
-  animator: {fileID: 0}
+  detectionRadius: 3
+  moveSpeed: 5
+  summonRange: 10
+  attackRange: 2
+  teleportRange: 3
+  capacityTime: 5
+  maxHealth: 100
+  damage: 10
+  animator: {fileID: 1725930280}
+  attackCollider: {fileID: 1725930286}
 --- !u!212 &1725930282
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1724,7 +1735,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 2083409882, guid: 3e2cc444098573f4f8d9dec1c04ae684, type: 3}
+  m_Sprite: {fileID: 1580154835, guid: 1b47d903a67a03a44b39593cad7370e6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1743,13 +1754,66 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1725930279}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.9856818, y: -0.60196894, z: -3.8504279}
+  m_LocalPosition: {x: -8.65, y: -0.36, z: -3.8504279}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &1725930284
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725930279}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.4725541, y: -0.32416916}
+  m_Size: {x: 1.3685529, y: 3.8418865}
+  m_Direction: 0
+--- !u!50 &1725930285
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725930279}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
+--- !u!58 &1725930286
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725930279}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.13256335, y: -0.05523467}
+  serializedVersion: 2
+  m_Radius: 1.3747022
 --- !u!1 &1871850325
 GameObject:
   m_ObjectHideFlags: 0
