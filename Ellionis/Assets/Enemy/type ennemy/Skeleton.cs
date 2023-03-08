@@ -103,7 +103,7 @@ public class Skeleton : MonoBehaviour
                 dir = hit.transform.position - position;
                 dir = dir.normalized;
                 movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
-                if (IsInChaseRange && IsInAttackRange)
+                if (IsInChaseRange && IsInAttackRange && IsAlive)
                 {
                     anim.SetBool("IsAttacking", true);
                     if (attackSpeed <= time_attack && hit.transform.GetComponent<CharacterCore>().Health > 0 ) 
@@ -148,7 +148,7 @@ public class Skeleton : MonoBehaviour
         foreach (Collider2D hit in _detectedPlayers)
             if (hit != null && hit.CompareTag("Player"))    // Set target
             {
-                if (IsInChaseRange && !IsInAttackRange)
+                if (IsInChaseRange && !IsInAttackRange && IsAlive)
                 {
                     MoveCharacter();
                 }

@@ -16,6 +16,7 @@ namespace Items.Gun.LittleGun
 
         public Transform Gun;           // Référence à l'arme
         public GameObject bullet;       // Référence à son projectile
+        private AudioSource _audioSource;
 
         public Animator animator;
 
@@ -38,6 +39,8 @@ namespace Items.Gun.LittleGun
         
         void Awake()
         {
+            _audioSource = GetComponent<AudioSource>();
+            
             var root = transform.root;
             
             _view = root.GetComponent<PhotonView>();
@@ -106,6 +109,7 @@ namespace Items.Gun.LittleGun
         [PunRPC]
         public void BulletShoot()
         {
+            _audioSource.Play();
             GameObject newBullet = Instantiate(bullet, _shootPoint.position, _shootPoint.rotation);
             newBullet.GetComponent<BulletScript>().Damage = this.Damage;
             newBullet.GetComponent<Rigidbody2D>().AddForce(newBullet.transform.right * _bulletSpeed);

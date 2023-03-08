@@ -7,7 +7,7 @@ public class Health_barBehavior : MonoBehaviour
     public Slider Slider;
     public Color low;
     public Color high;
-    public Vector3 Offset;
+    private Vector3 Offset = new Vector3(0, 1.3f, 0);
 
     public void SetHealth(float health, float maxhealth)
     {
@@ -21,6 +21,7 @@ public class Health_barBehavior : MonoBehaviour
     
     private void Update()
     {
-        Slider.transform.position = Camera.main.WorldToScreenPoint(transform.parent.position + Offset);
+        if (Camera.main != null)
+            Slider.transform.position = Camera.main.WorldToScreenPoint(transform.parent.position + Offset);
     }
 }

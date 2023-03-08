@@ -5,11 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Health_barBehavior.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Health_barBehavior.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/FireBullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/FireBullet.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/SmallBullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/SmallBullet.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/arrow_CrossBow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/arrow_CrossBow.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -149,7 +153,7 @@
       <workItem from="1678110209075" duration="16322000" />
       <workItem from="1678211412720" duration="870000" />
       <workItem from="1678264321280" duration="1853000" />
-      <workItem from="1678266568748" duration="2599000" />
+      <workItem from="1678266568748" duration="4344000" />
     </task>
     <servers />
   </component>
