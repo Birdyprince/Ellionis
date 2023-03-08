@@ -513,8 +513,8 @@ MonoBehaviour:
     room: {fileID: 114978949932144444, guid: 639134a5fbbda6545b6bd44629323554, type: 2}
     isCorridor: 0
     connection: {fileID: 0}
-    roomTemplatePrefab: {fileID: 0}
-    roomTemplateInstance: {fileID: 0}
+    roomTemplatePrefab: {fileID: 2736934356067135096}
+    roomTemplateInstance: {fileID: 2736934356067135096}
     position: {x: 0, y: 0, z: 0}
     doors: []
     doorLines: []
