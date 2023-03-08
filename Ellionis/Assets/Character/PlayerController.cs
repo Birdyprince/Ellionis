@@ -49,6 +49,7 @@ namespace Character
             if (!_view.IsMine)
             {
                 cam.enabled = false;
+                cam.transform.Find("HUD").GetComponent<Canvas>().enabled = false;
             }
         }
 
