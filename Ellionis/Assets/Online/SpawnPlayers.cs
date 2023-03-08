@@ -9,6 +9,6 @@ public class SpawnPlayers : MonoBehaviour
     
     void Start()
     {
-        PhotonNetwork.Instantiate(player.name, new Vector3(0, 0, 0), Quaternion.identity);
+        PhotonNetwork.Instantiate(player.name, new Vector3(25, -30, 0), Quaternion.identity);
     }
 }

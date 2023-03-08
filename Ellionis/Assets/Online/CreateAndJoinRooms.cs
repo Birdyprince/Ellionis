@@ -28,7 +28,7 @@ namespace Online
 
         public override void OnJoinedRoom()
         {
-            PhotonNetwork.LoadLevel("TestScene");
+            PhotonNetwork.LoadLevel("Presentation");
         }
     }
 }

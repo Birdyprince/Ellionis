@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu/MainMenu.unity
     guid: acb65acfa9246f64185cc18c08cd9d93
   - enabled: 1
+    path: Assets/Scenes/Presentation.unity
+    guid: 8bb16b7348d2509479a68c5dad1ff98b
+  - enabled: 1
     path: Assets/Scenes/TestScene.unity
     guid: a6660ab3f2dd4f249bd551efd195c243
   m_configObjects: {}

@@ -29,6 +29,9 @@ public class CrowScript : MonoBehaviour
 
     private Vector2 _lastPosition;
     private Vector2 _velocity;
+    
+    // SOUTENANCE
+    private bool active = false;
 
     private void Start()
     {
@@ -36,6 +39,20 @@ public class CrowScript : MonoBehaviour
 
     private void Update()
     {
+        if (!active)
+        {
+            if (Input.GetKeyDown(KeyCode.O))
+                active = true;
+        }
+        else if (active)
+            if (Input.GetKeyDown(KeyCode.O))
+                active = false;
+        
+        if (!active) return;
+
+        
+        
+        
         _animator.SetFloat("Speed", _velocity.normalized.magnitude);
         
         _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
@@ -58,6 +75,8 @@ public class CrowScript : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (!active) return;
+        
         foreach (Collider2D hit in _detectedPlayers)
             if (hit != null && hit.CompareTag("Player"))        // Set target
             {

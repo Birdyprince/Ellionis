@@ -10,7 +10,7 @@ using UnityEngine.Serialization;
 public class Skeleton : MonoBehaviour
 {
     private float speed = 1;
-    private Transform target;
+    // private Transform target;
     private float checkRadius = 4;
     private float attackRadius = 2; 
     private Rigidbody2D rb;
@@ -22,6 +22,10 @@ public class Skeleton : MonoBehaviour
     public Vector3 dir;
 
     [FormerlySerializedAs("whatIsPlayer")] public LayerMask isPlayer;
+    
+    private Collider2D[] _detectedPlayers;
+    private const float DetectionRadius = 8f;
+    [SerializeField] private LayerMask playerLayer;
 
     private float attackSpeed = 1f;
     private float time_attack = 0f;
@@ -35,13 +39,15 @@ public class Skeleton : MonoBehaviour
 
     public Health_barBehavior Healthbar;
     
+    // SOUTENANCE
+    private bool active = false;
 
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
-        target = GameObject.FindWithTag("Player").transform;
+        // target = GameObject.FindWithTag("Player").transform;
         IsAlive = true;
         Health = MaxHealth;
         anim.SetBool("IsVisible", true);
@@ -65,47 +71,61 @@ public class Skeleton : MonoBehaviour
     
     private void Update()
     {
-
-        var position = transform.position;
-        // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
-        // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
-
-        float distance = Vector3.Distance(position, target.position);
-        
-        IsInChaseRange = distance <= checkRadius;
-        IsInAttackRange = distance <= attackRadius;
-
-        // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
-        
-        
-        dir = target.position - position;
-        dir = dir.normalized;
-        movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
-        if (IsInChaseRange && IsInAttackRange)
+        if (!active)
         {
-            anim.SetBool("IsAttacking", true);
-            if (attackSpeed <= time_attack && target.GetComponent<CharacterCore>().Health > 0 ) 
-            {
-                //target.GetComponent<CharacterCore>().TakeDamage();
-                TakeDamage();
-                time_attack = 0;
-            }
-            else
-            {
-                time_attack += Time.deltaTime;
-            }
-            
-
+            if (Input.GetKeyDown(KeyCode.P))
+                active = true;
         }
-        else
-        {
-            anim.SetBool("IsAttacking", false);
-            time_attack = 0;
-        }
-            
+        else if (active)
+            if (Input.GetKeyDown(KeyCode.P))
+                active = false;
+        
+        if (!active) return;
 
-        anim.SetFloat("X", dir.x);
-        anim.SetFloat("Speed", movement.magnitude);
+        
+        _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
+        
+        foreach (Collider2D hit in _detectedPlayers)
+            if (hit != null && hit.CompareTag("Player"))    // Set target
+            {
+                var position = transform.position;
+                // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
+                // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
+
+                float distance = Vector3.Distance(position, hit.transform.position);
+        
+                IsInChaseRange = distance <= checkRadius;
+                IsInAttackRange = distance <= attackRadius;
+
+                // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+        
+        
+                dir = hit.transform.position - position;
+                dir = dir.normalized;
+                movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
+                if (IsInChaseRange && IsInAttackRange)
+                {
+                    anim.SetBool("IsAttacking", true);
+                    if (attackSpeed <= time_attack && hit.gameObject.GetComponent<CharacterCore>().Health > 0 ) 
+                    {
+                        //target.GetComponent<CharacterCore>().TakeDamage();
+                        TakeDamage();
+                        time_attack = 0;
+                    }
+                    else
+                    {
+                        time_attack += Time.deltaTime;
+                    }
+                }
+                else
+                {
+                    anim.SetBool("IsAttacking", false);
+                    time_attack = 0;
+                }
+
+                anim.SetFloat("X", dir.x);
+                anim.SetFloat("Speed", movement.magnitude);
+            }
     }
 
 
@@ -121,16 +141,23 @@ public class Skeleton : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (IsInChaseRange && !IsInAttackRange)
-        {
-            MoveCharacter();
-        }
+        if (!active) return;
+        
+        _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
+        
+        foreach (Collider2D hit in _detectedPlayers)
+            if (hit != null && hit.CompareTag("Player"))    // Set target
+            {
+                if (IsInChaseRange && !IsInAttackRange)
+                {
+                    MoveCharacter();
+                }
 
-        if (IsInAttackRange)
-        {
-            
-            rb.velocity = Vector2.zero;
-        }
+                else if (IsInAttackRange)
+                {
+                    rb.velocity = Vector2.zero;
+                }
+            }
 
     }
 
