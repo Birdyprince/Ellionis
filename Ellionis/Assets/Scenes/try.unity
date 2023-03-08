@@ -1543,6 +1543,10 @@ PrefabInstance:
       propertyPath: sceneViewId
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 1391583998, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0.05
+      objectReference: {fileID: 0}
     - target: {fileID: 1698757885, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 152
@@ -1687,9 +1691,9 @@ MonoBehaviour:
   detectionRadius: 3
   moveSpeed: 5
   summonRange: 10
-  attackRange: 2
-  teleportRange: 3
-  capacityTime: 5
+  attackRange: 2.6
+  teleportRange: 2.5
+  capacityTime: 2
   maxHealth: 100
   damage: 10
   animator: {fileID: 1725930280}
