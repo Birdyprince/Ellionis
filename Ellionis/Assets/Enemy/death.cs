@@ -30,12 +30,17 @@ public class death : MonoBehaviour
     {
         currentHealth = maxHealth;
         rb = GetComponent<Rigidbody2D>();
-        player = GameObject.FindGameObjectWithTag("Player").transform;
         attackCollider.enabled = false;
     }
 
     private void Update()
     {
+        if (player == null)
+        {
+            player = GameObject.FindGameObjectWithTag("Player").transform;
+            return;
+        }
+        
         if (!active)
         {
             if (Input.GetKeyDown(KeyCode.I))
