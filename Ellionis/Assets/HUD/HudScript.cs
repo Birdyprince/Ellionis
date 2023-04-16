@@ -31,6 +31,10 @@ public class HudScript : MonoBehaviour
     private TextMeshProUGUI _ammo;
     private Image _reload;
     private Image _weapon;
+    
+    // DASH
+    private TextMeshProUGUI _dash;
+    private Image _dashImage;
 
 
     private void Awake()
@@ -61,9 +65,21 @@ public class HudScript : MonoBehaviour
         _reload = transform.Find("Weapon").Find("Reloading").GetComponent<Image>();
         _reload.gameObject.SetActive(false);
         _ammo = transform.Find("Weapon").Find("Ammo").GetComponent<TextMeshProUGUI>();
+        
+        // DASH
+        _dash = transform.Find("Skill1").Find("CD").GetComponent<TextMeshProUGUI>();
+        _dashImage = transform.Find("Skill1").Find("Box").Find("Icon").GetComponent<Image>();
     }
 
 
+    
+    public void UpdateDashText(bool isReady)
+    {
+        if (_dash is null) return;
+        _dash.text = isReady ? "READY" : "...";
+        _dashImage.color = isReady ? Color.white : new Color(1f, 1f, 1f, .25f);
+    }
+    
 
 
     public void Reload(bool reloading)

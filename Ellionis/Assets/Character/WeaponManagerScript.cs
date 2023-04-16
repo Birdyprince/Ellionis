@@ -32,6 +32,7 @@ namespace Character
         public GameObject Bow;
         public GameObject MagicWand;
         public GameObject Axe;
+        public GameObject Banana;
 
         /////////////////////////////////////////////////////////////
         
@@ -66,6 +67,7 @@ namespace Character
                     AddWeapon(Bow);
                     AddWeapon(MagicWand);
                     AddWeapon(Axe);
+                    AddWeapon(Banana);
                 }
 
                 if (Input.GetKeyDown(KeyCode.F))
@@ -86,6 +88,7 @@ namespace Character
             if (weapon.name == Bow.name) view.RPC("AddBow", RpcTarget.AllBuffered);
             if (weapon.name == MagicWand.name) view.RPC("AddMagicWand", RpcTarget.AllBuffered);
             if (weapon.name == Axe.name) view.RPC("AddAxe", RpcTarget.AllBuffered);
+            if (weapon.name == Banana.name) view.RPC("AddBanana", RpcTarget.AllBuffered);
         }
         
         [PunRPC] public void AddNone() { weapons.Add(None); }
@@ -94,6 +97,7 @@ namespace Character
         [PunRPC] public void AddBow() { weapons.Add(Bow); }
         [PunRPC] public void AddMagicWand() { weapons.Add(MagicWand); }
         [PunRPC] public void AddAxe() { weapons.Add(Axe); }
+        [PunRPC] public void AddBanana() { weapons.Add(Banana); }
 
 
 
@@ -125,6 +129,7 @@ namespace Character
             Bow.SetActive(false);
             MagicWand.SetActive(false);
             Axe.SetActive(false);
+            Banana.SetActive(false);
         }
 
 
@@ -142,6 +147,7 @@ namespace Character
             "Bow" => Bow,
             "MagicWand" => MagicWand,
             "Axe" => Axe,
+            "Banana" => Banana,
             _ => None,
         }; }
         

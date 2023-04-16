@@ -23,25 +23,33 @@ namespace Character
          */
         private float dashEndTime;
         private float horizontal;
-        [SerializeField] private TrailRenderer tr;
         private bool canDash = true;
         private bool isDashing = false;
         private float dashingPower = 20f; 
         private float dashingTime = 0.1f;
-        private float dashingCooldown = 0.5f;
+        private float dashingCooldown = 1f;
         public float moveSpeed = 5f;
         public Rigidbody2D rb2d;
         public Animator animator;
         
         [SerializeField] public Camera cam;
         
-        private Vector2 _movement;
+        [NonSerialized] public Vector2 movement;
         private Vector3 _mousePosition;
 
-        
-        
         private PhotonView _view;
-
+        private HudScript HUD;
+        
+        private ParticleSystem _dashParticles;
+        private AudioSource _dashSFX;
+        
+        private void Awake()
+        {
+            HUD = transform.root.Find("Camera").Find("HUD").GetComponent<HudScript>();
+            _dashParticles = transform.Find("DashEffect").GetComponent<ParticleSystem>();
+            _dashSFX = transform.Find("DashEffect").GetComponent<AudioSource>();
+        }
+        
         private void Start()
         {
             _view = GetComponent<PhotonView>();
@@ -59,6 +67,8 @@ namespace Character
             
             if (_view.IsMine)
             {
+                HUD.UpdateDashText(canDash);
+                
                 MovementInput(); // Récupère les input pour update la position du personnage
 
                 if (isDashing) return;
@@ -86,26 +96,28 @@ namespace Character
                     UpdateMovement();
             }
         }
+        
+        
         void MovementInput()
         {
             // Input -> Movement
-            _movement.x = Input.GetAxisRaw("Horizontal"); // gère les inputs droite et gauche
-            _movement.y = Input.GetAxisRaw("Vertical"); // gère les inputs haut et bas
-            _movement = _movement.normalized; // gère la vitesse en diagonale
+            movement.x = Input.GetAxisRaw("Horizontal"); // gère les inputs droite et gauche
+            movement.y = Input.GetAxisRaw("Vertical"); // gère les inputs haut et bas
+            movement = movement.normalized; // gère la vitesse en diagonale
 
             // Mouse Position -> Animation
             _mousePosition = Input.mousePosition; // récupère la position de la souris
             CenterMouse(ref _mousePosition); // fonction aux qui centre les coordonnées
             animator.SetFloat("Horizontal", _mousePosition.x); // envoie les coordonnées à l'animator
             animator.SetFloat("Vertical", _mousePosition.y);
-            animator.SetFloat("Speed", _movement.magnitude);
+            animator.SetFloat("Speed", movement.magnitude);
             // L'animator tourne automatiquement le personnage selon les coordonées
         }
         
         void UpdateMovement()
         {
             if (rb2d.bodyType != RigidbodyType2D.Static)
-                rb2d.MovePosition(rb2d.position + _movement * moveSpeed * Time.fixedDeltaTime);
+                rb2d.MovePosition(rb2d.position + movement * moveSpeed * Time.fixedDeltaTime);
         }
         
         void CenterMouse(ref Vector3 mp)
@@ -121,14 +133,15 @@ namespace Character
             canDash = false;
             isDashing = true;
             
+            if (_dashParticles is not null) _dashParticles.Play();
+            if (_dashSFX is not null) _dashSFX.Play();
+            
             //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
-            Vector2 dashDirection = _movement.normalized;
+            Vector2 dashDirection = movement.normalized;
             rb2d.velocity = dashDirection * dashingPower;
             dashEndTime = Time.time + dashingTime;
-            tr.emitting = true;
-            
+
             yield return new WaitForSeconds(dashingTime);
-            tr.emitting = false;
             isDashing = false;
             
             yield return new WaitForSeconds(dashingCooldown);
