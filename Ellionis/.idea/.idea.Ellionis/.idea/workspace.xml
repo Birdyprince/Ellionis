@@ -5,9 +5,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/death.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/death.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Editor/LevelGraphEditor/LevelGraph.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Editor/LevelGraphEditor/LevelGraph.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/GeneratorNv1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/GeneratorNv1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/LevelGraphforest.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/Generator/LevelGraphforest.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/Couloir2.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/Couloir2.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/couloir1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/couloir1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Boss.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Boss.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Hub.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Hub.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room2.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room2.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room4.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room4.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Spawn.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Spawn.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Didactiel.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Didactiel.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Niveau 1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Niveau 1.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -148,6 +174,7 @@
       <workItem from="1678283983956" duration="416000" />
       <workItem from="1678286144299" duration="498000" />
       <workItem from="1678287435651" duration="335000" />
+      <workItem from="1681722729879" duration="5287000" />
     </task>
     <servers />
   </component>
