@@ -17,4 +17,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/TestScene.unity
     guid: a6660ab3f2dd4f249bd551efd195c243
+  - enabled: 1
+    path: Assets/Scenes/Niveau 1.unity
+    guid: 6ba392fe2976e3642acc580611675599
+  - enabled: 1
+    path: Assets/Scenes/Didactiel.unity
+    guid: 249724c7c81501747962d8cd2341d119
   m_configObjects: {}
