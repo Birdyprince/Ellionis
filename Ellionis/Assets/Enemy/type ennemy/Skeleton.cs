@@ -89,13 +89,13 @@ public class Skeleton : MonoBehaviour
             if (hit != null && hit.CompareTag("Player"))    // Set target
             {
                 var position = transform.position;
-                // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
-                // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
+                IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
+                IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
 
-                float distance = Vector3.Distance(position, hit.transform.position);
+                //float distance = Vector3.Distance(position, hit.transform.position);
         
-                IsInChaseRange = distance <= checkRadius;
-                IsInAttackRange = distance <= attackRadius;
+               // IsInChaseRange = distance <= checkRadius;
+                //IsInAttackRange = distance <= attackRadius;
 
                 // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         
@@ -122,8 +122,8 @@ public class Skeleton : MonoBehaviour
                     anim.SetBool("IsAttacking", false);
                     time_attack = 0;
                 }
-
-                anim.SetFloat("X", dir.x);
+                if (Health > 0 )
+                    anim.SetFloat("X", dir.x);
                 anim.SetFloat("Speed", movement.magnitude);
             }
     }

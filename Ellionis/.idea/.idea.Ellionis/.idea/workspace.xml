@@ -5,9 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/death.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/death.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Champignon/Champignon.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Champignon/Champignon.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Test enemy.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Skeleton.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,6 +22,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1d3dacd00ce441dc8c61d528a2193088158400/09/87f2eeee/Debug.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" root0="FORCE_HIGHLIGHTING" />
@@ -53,7 +61,7 @@
 }</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../testbuilds/first\Ellionis.exe" />
+      <option name="EXE_PATH" value="$USER_HOME$/testbuilds/first\Ellionis.exe" />
       <option name="PROGRAM_PARAMETERS" value="" />
       <option name="WORKING_DIRECTORY" value="C:\Users\andri\EPITA\projet-s2\test3" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -148,6 +156,8 @@
       <workItem from="1678283983956" duration="416000" />
       <workItem from="1678286144299" duration="498000" />
       <workItem from="1678287435651" duration="335000" />
+      <workItem from="1681732048411" duration="3051000" />
+      <workItem from="1681743321946" duration="6204000" />
     </task>
     <servers />
   </component>
