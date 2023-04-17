@@ -218,7 +218,7 @@ namespace Character
             }
             isArmorBlinking = false;
         }
-// pour que les mobs donne de l'xp :
+        // pour que les mobs donne de l'xp :
         public void AddExperience(float amount)
         {
             currentXp += amount;

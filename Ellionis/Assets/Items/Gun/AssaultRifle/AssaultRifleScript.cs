@@ -73,7 +73,7 @@ namespace Items.Gun.AssaultRifle
                         _shotReady = Time.time + 1 / _fireRate;         // Set _shotReady pour calculer le firerate au prochain appel
 
                         ammo--;
-                       //_gunView.RPC("BulletShoot", RpcTarget.All);  
+                       _gunView.RPC("BulletShoot", RpcTarget.All);  
                         animator.SetTrigger("Shoot");                   // Animation de recule
                     }
                 }

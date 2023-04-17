@@ -9,10 +9,12 @@ public class xpEnnemy : MonoBehaviour
 
     private void OnDestroy()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        if (player != null)
+        GameObject[] players = GameObject.FindGameObjectsWithTag("Player");
+        
+        foreach (GameObject player in players)
         {
-            player.GetComponent<CharacterCore>().AddExperience(xpAmount);
+            if (player != null)
+                player.GetComponent<CharacterCore>().AddExperience(xpAmount);
         }
     }
 }
