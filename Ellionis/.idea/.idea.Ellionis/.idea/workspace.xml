@@ -4,7 +4,117 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="" />
+    <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/Animation/CharacterObject.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/Skeleton/Skeleton.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Animations/death.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Animations/death.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Canvas.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Canvas.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Door Horizontal.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Door Horizontal.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Door Vertical.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Door Vertical.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/Knight.controller" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/Knight.controller.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/KnightIdle.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/KnightIdle.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/KnightRun.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Animations/KnightRun.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Knight.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Knight.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_hit_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_hit_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_idle_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/knight_m_run_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/weapons.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/weapons/weapon_anime_sword.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Knight/Sprites/weapons/weapon_anime_sword.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrc.controller" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrc.controller.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrcIdle.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrcIdle.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrcRun.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Animations/MaskedOrcRun.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/MaskedOrc.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/MaskedOrc.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_idle_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/MaskedOrc/Sprites/masked_orc_run_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/Ogre.controller" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/Ogre.controller.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/OgreIdle.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/OgreIdle.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/OgreRun.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Animations/OgreRun.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Ogre.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Ogre.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_idle_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f0.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Edgar/Examples/Grid2D/Prefabs/Ogre/Sprites/ogre_run_anim_f3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoProcedural/Materials/Black.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoProcedural/Materials/Black.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/try.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/try.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Search.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Search.settings" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,6 +124,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Enemy/Sprites/tree/lasertreeg.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Enemy/testing.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Items/ItemScript.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/death.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
@@ -140,6 +252,18 @@
       <workItem from="1678109511874" duration="64000" />
       <workItem from="1678110209075" duration="16322000" />
       <workItem from="1678262945255" duration="8608000" />
+      <workItem from="1681216023797" duration="3985000" />
+      <workItem from="1681220664669" duration="1316000" />
+      <workItem from="1681223582135" duration="2853000" />
+      <workItem from="1681286321659" duration="17416000" />
+      <workItem from="1681364608703" duration="9204000" />
+      <workItem from="1681392764257" duration="2173000" />
+      <workItem from="1681412496499" duration="368000" />
+      <workItem from="1681459311634" duration="282000" />
+      <workItem from="1681568894928" duration="6522000" />
+      <workItem from="1681592833306" duration="2669000" />
+      <workItem from="1681638990562" duration="12529000" />
+      <workItem from="1681722023924" duration="7764000" />
     </task>
     <servers />
   </component>

@@ -1,7 +1,13 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.EventSystems;
+using TMPro;
+
+
 
 namespace Character
 {
@@ -33,6 +39,24 @@ namespace Character
         private float blinkDuration = 0.9f;
         private float blinkInterval = 5f;
         
+        
+        
+        
+        
+        
+        // Pour la barre d'experience => skill point 
+        private Image ExperienceBar;
+         //private Text PlayerLevelTxt;
+        public int playerlvl = 1;
+        public float currentXp = 0;
+        public float MaxXP = 100 ;
+        public float rateXP;
+        private TextMeshProUGUI PlayerLevelTxt; // Changez la déclaration de la variable
+        // Pour le Skill Tree :
+        private PlayerSkills playerSkills;
+        
+
+
         private Collider2D[] _collisions = new Collider2D[10];
         [SerializeField] private LayerMask ennemyBulletLayer;
 
@@ -41,10 +65,50 @@ namespace Character
             HUD = transform.Find("Camera").Find("HUD").GetComponent<HudScript>();
             spriteRenderer = GetComponent<SpriteRenderer>();
             originalColor = spriteRenderer.color; // sinon il devient invisble lors des blinks
+             
+            // niveau d'xp 
+            ExperienceBar = GameObject.Find("backgroundXP").GetComponent<Image>();
+           // PlayerLevelTxt = GameObject.Find("PlayerLevelTxt").GetComponent<Text>();
+            PlayerLevelTxt = GameObject.Find("PlayerLevelTxt").GetComponent<TextMeshProUGUI>(); 
+            //skill tree 
+            playerSkills = new PlayerSkills();
+         //   playerSkills.OnSkillUnlocked += pc.PlayerSkills_OnSkillsUnlocked; // event => playercontroller pour les skills 
+
         }
+
+
+       
 
         void Update()
         {
+            // Test :
+            if (Input.GetKeyDown(KeyCode.F12))
+            {
+                Debug.Log("xxp + 50");
+                currentXp += 50; 
+            }
+            
+            
+            // si on a assez d'xp 
+            if (currentXp >= MaxXP  )
+            {
+                Debug.Log("realy ");
+                float rest = currentXp - MaxXP;
+                playerlvl += 1;
+                PlayerLevelTxt.text = "Player level : " + playerlvl;
+                currentXp = 0 + rest;
+                MaxXP = MaxXP * rateXP;
+            }
+            // pour la barre de lvl : 
+            float percentageXP = ((currentXp * 100) / MaxXP) / 100;
+            
+            ExperienceBar.fillAmount  = percentageXP;
+            
+            
+            
+            
+            
+            
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
             if (Input.GetKeyDown(KeyCode.DownArrow)) TakeDamage();
@@ -123,7 +187,6 @@ namespace Character
             Armor = Armor + armor > 5 ? 5 : Armor + armor;
             HUD.UpdateArmor(Armor);
         }
-
         
         
         
@@ -155,11 +218,56 @@ namespace Character
             }
             isArmorBlinking = false;
         }
+// pour que les mobs donne de l'xp :
+        public void AddExperience(float amount)
+        {
+            currentXp += amount;
+        }
+        // Condition d'utiliser les skills :
+        public bool canuseDash()
+        {
+            if (playerSkills != null)
+            {
+                Debug.Log("dash can be used ");
+                return playerSkills.IsSkillUnlocked(PlayerSkills.SkillType.Dash);
+                
+            }
+            else
+            {
+                return false;
+            }
+        }
+        
+        public bool canusehealthMax1()
+        {
+            
+                return playerSkills.IsSkillUnlocked(PlayerSkills.SkillType.HealthMax_1);
+            
+        }
 
+        public PlayerSkills GetPlayerSkills()
+        {
+            return playerSkills;
+        }
+        
+        
+        
+        
+        
+        
+        
+        
+        
         private void Destroy()
         {
             Destroy(gameObject);
         }
+        
+        
+        
+        
+        
+        
     }
     
     

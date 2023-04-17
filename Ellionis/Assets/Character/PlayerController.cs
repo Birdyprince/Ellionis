@@ -37,13 +37,14 @@ namespace Character
         
         private Vector2 _movement;
         private Vector3 _mousePosition;
-
-        
+// condition de dash skill point 
+        private CharacterCore characterCore;
         
         private PhotonView _view;
 
         private void Start()
         {
+            characterCore = GetComponent<CharacterCore>();
             _view = GetComponent<PhotonView>();
 
             if (!_view.IsMine)
@@ -51,6 +52,28 @@ namespace Character
                 cam.enabled = false;
             }
         }
+        
+        
+        
+        public void PlayerSkills_OnSkillsUnlocked(object sender, PlayerSkills.OnSkillUnlockedEventArgs e)
+        {
+            switch (e.SkillType)
+            {
+                
+                case PlayerSkills.SkillType.MoveSpeed_1:
+                    Debug.Log("movespeed1");
+                    moveSpeed += 2;
+                    break;
+            }
+            switch (e.SkillType)
+            {
+                case PlayerSkills.SkillType.MoveSpeed_2:
+                    moveSpeed += 2;
+                    break;
+            }
+            // etc pour la vie ou pour les autres trucs 
+        }
+        
 
         void Update()
         {
@@ -113,23 +136,32 @@ namespace Character
             mp = mp.normalized;
         }
         
+        
+        
         private IEnumerator Dash()
         {
-            canDash = false;
-            isDashing = true;
-            
-            //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
-            Vector2 dashDirection = _movement.normalized;
-            rb2d.velocity = dashDirection * dashingPower;
-            dashEndTime = Time.time + dashingTime;
-            tr.emitting = true;
-            
-            yield return new WaitForSeconds(dashingTime);
-            tr.emitting = false;
-            isDashing = false;
-            
-            yield return new WaitForSeconds(dashingCooldown);
-            canDash = true;
+            if (characterCore.canuseDash())
+            {
+                canDash = false;
+                isDashing = true;
+
+                //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
+                Vector2 dashDirection = _movement.normalized;
+                rb2d.velocity = dashDirection * dashingPower;
+                dashEndTime = Time.time + dashingTime;
+                tr.emitting = true;
+
+                yield return new WaitForSeconds(dashingTime);
+                tr.emitting = false;
+                isDashing = false;
+
+                yield return new WaitForSeconds(dashingCooldown);
+                canDash = true;
+            }
+            else
+            {
+                Debug.Log("grr");
+            }
         }
 
     }
