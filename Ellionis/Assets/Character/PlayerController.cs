@@ -36,7 +36,9 @@ namespace Character
         
         [NonSerialized] public Vector2 movement;
         private Vector3 _mousePosition;
-
+        // condition de dash skill point 
+        private CharacterCore characterCore;
+        
         private PhotonView _view;
         private HudScript HUD;
         
@@ -48,6 +50,7 @@ namespace Character
             HUD = transform.root.Find("Camera").Find("HUD").GetComponent<HudScript>();
             _dashParticles = transform.Find("DashEffect").GetComponent<ParticleSystem>();
             _dashSFX = transform.Find("DashEffect").GetComponent<AudioSource>();
+            characterCore = GetComponent<CharacterCore>();
         }
         
         private void Start()
@@ -60,6 +63,28 @@ namespace Character
                 cam.transform.Find("HUD").GetComponent<Canvas>().enabled = false;
             }
         }
+        
+        
+        
+        public void PlayerSkills_OnSkillsUnlocked(object sender, PlayerSkills.OnSkillUnlockedEventArgs e)
+        {
+            switch (e.SkillType)
+            {
+                
+                case PlayerSkills.SkillType.MoveSpeed_1:
+                    Debug.Log("movespeed1");
+                    moveSpeed += 2;
+                    break;
+            }
+            switch (e.SkillType)
+            {
+                case PlayerSkills.SkillType.MoveSpeed_2:
+                    moveSpeed += 2;
+                    break;
+            }
+            // etc pour la vie ou pour les autres trucs 
+        }
+        
 
         void Update()
         {
@@ -128,24 +153,33 @@ namespace Character
             mp = mp.normalized;
         }
         
+        
+        
         private IEnumerator Dash()
         {
-            canDash = false;
-            isDashing = true;
-            
-            if (_dashParticles is not null) _dashParticles.Play();
-            if (_dashSFX is not null) _dashSFX.Play();
-            
-            //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
-            Vector2 dashDirection = movement.normalized;
-            rb2d.velocity = dashDirection * dashingPower;
-            dashEndTime = Time.time + dashingTime;
+            if (characterCore.canuseDash())
+            {
+                canDash = false;
+                isDashing = true;
+                
+                if (_dashParticles is not null) _dashParticles.Play();
+                if (_dashSFX is not null) _dashSFX.Play();
+                
+                //Vector2 dashDirection = _mousePosition .normalized;     //- transform.position si besoin 
+                Vector2 dashDirection = movement.normalized;
+                rb2d.velocity = dashDirection * dashingPower;
+                dashEndTime = Time.time + dashingTime;
 
-            yield return new WaitForSeconds(dashingTime);
-            isDashing = false;
-            
-            yield return new WaitForSeconds(dashingCooldown);
-            canDash = true;
+                yield return new WaitForSeconds(dashingTime);
+                isDashing = false;
+                
+                yield return new WaitForSeconds(dashingCooldown);
+                canDash = true;
+            }
+            else
+            {
+                Debug.Log("grr");
+            }
         }
 
     }
