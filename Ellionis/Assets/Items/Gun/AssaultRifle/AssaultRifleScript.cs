@@ -13,7 +13,10 @@ namespace Items.Gun.AssaultRifle
 
         public Transform Gun;           // Référence à l'arme
         public GameObject bullet;       // Référence à son projectile
+        
         private AudioSource _audioSource;
+        private AudioSource _reload1;
+        private AudioSource _reload2;
 
         public Animator animator;
 
@@ -36,10 +39,12 @@ namespace Items.Gun.AssaultRifle
 
         void Awake()
         {
-            _audioSource = GetComponent<AudioSource>();
-            
             var root = transform.root;
             
+            _audioSource = GetComponent<AudioSource>();
+            _reload1 = root.Find("Reload1SFX").GetComponent<AudioSource>();
+            _reload2 = root.Find("Reload2SFX").GetComponent<AudioSource>();
+
             _view = root.GetComponent<PhotonView>();
             _gunView = transform.GetComponent<PhotonView>();
             
@@ -78,6 +83,7 @@ namespace Items.Gun.AssaultRifle
                 {
                     _reloading = true;
                     HUD.Reload(true);
+                    _reload1.Play();
                     StartCoroutine(Reload());
                 }
                 
@@ -117,7 +123,8 @@ namespace Items.Gun.AssaultRifle
         
         IEnumerator Reload()
         {
-            yield return new WaitForSeconds(1.75f);     // Temps de rechargement
+            yield return new WaitForSeconds(1.5f);     // Temps de rechargement
+            _reload2.Play();
             ammo = MaxAmmo;
             _reloading = false;
             HUD.Reload(false);

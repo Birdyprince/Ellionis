@@ -6,17 +6,14 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponHolderScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/WeaponManagerScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/HUD/HudScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/HUD/HudScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/Animation/AssaultRifle.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/Animation/AssaultRifle.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/11 - Default.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Demos/DemoSlotRacer/Kenney Assets/Stylized city/Materials/11 - Default.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/Banana/BananaScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/Banana/BananaScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2021.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -161,6 +158,7 @@
       <workItem from="1681392875910" duration="1713000" />
       <workItem from="1681472027119" duration="4456000" />
       <workItem from="1681657822415" duration="3104000" />
+      <workItem from="1681735190729" duration="1146000" />
     </task>
     <servers />
   </component>

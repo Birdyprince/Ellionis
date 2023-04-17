@@ -44,6 +44,13 @@ namespace Character
         public WeaponHolderScript holderScript;                     // Référence au script du weaponHolder
 
         public PhotonView view;
+        
+        private HudScript HUD;
+
+        private void Awake()
+        {
+            HUD = transform.root.Find("Camera").Find("HUD").GetComponent<HudScript>();
+        }
 
         void Start()
         {
@@ -104,6 +111,7 @@ namespace Character
 
         public void NextWeapon()
         {
+            if (HUD is not null) HUD.Reload(false);
             currentWeaponIndex = (currentWeaponIndex + 1) % weapons.Count;
             view.RPC("SetActiveWeapon", RpcTarget.AllBuffered, currentWeaponIndex);
         }

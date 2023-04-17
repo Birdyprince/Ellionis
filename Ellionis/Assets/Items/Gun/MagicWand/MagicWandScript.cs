@@ -12,6 +12,9 @@ public class MagicWandScript : GunScript
 
     public Transform Gun;           // Référence à l'arme
     public GameObject bullet;       // Référence à son projectile
+    
+    private AudioSource _reload1;
+    private AudioSource _reload2;
 
     private Vector2 _direction;
     private Transform _shootPoint;  // Spawn point des projectiles
@@ -34,6 +37,9 @@ public class MagicWandScript : GunScript
     {
         var root = transform.root;
         
+        _reload1 = root.Find("Reload1SFX").GetComponent<AudioSource>();
+        _reload2 = root.Find("Reload2SFX").GetComponent<AudioSource>();
+
         _view = root.GetComponent<PhotonView>();
         _gunView = transform.GetComponent<PhotonView>();
         
@@ -71,6 +77,7 @@ public class MagicWandScript : GunScript
             {
                 _reloading = true;
                 HUD.Reload(true);
+                _reload1.Play();
                 StartCoroutine(Reload());
             }
             
@@ -109,7 +116,8 @@ public class MagicWandScript : GunScript
     
     IEnumerator Reload()
     {
-        yield return new WaitForSeconds(3f);     // Temps de rechargement
+        yield return new WaitForSeconds(2.5f);     // Temps de rechargement
+        _reload2.Play();
         ammo = MaxAmmo;
         _reloading = false;
         HUD.Reload(false);

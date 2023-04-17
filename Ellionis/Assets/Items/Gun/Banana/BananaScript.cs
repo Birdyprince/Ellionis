@@ -12,7 +12,7 @@ public class BananaScript : GunScript
 
     public Transform Gun;           // Référence à l'arme
     public GameObject bullet;       // Référence à son projectile
-    // private AudioSource _audioSource;
+    private AudioSource _audioSource;
 
     // public Animator animator;
 
@@ -36,7 +36,7 @@ public class BananaScript : GunScript
     
     void Awake()
     {
-        // _audioSource = GetComponent<AudioSource>();
+        _audioSource = GetComponent<AudioSource>();
         
         var root = transform.root;
         
@@ -96,7 +96,7 @@ public class BananaScript : GunScript
     [PunRPC]
     public void BulletShoot()
     {
-        // _audioSource.Play();
+        _audioSource.Play();
         GameObject newBullet = Instantiate(bullet, _shootPoint.position, _shootPoint.rotation);
         newBullet.GetComponent<BulletScript>().Damage = this.Damage;
         newBullet.GetComponent<Rigidbody2D>().AddForce(newBullet.transform.right * _bulletSpeed);
