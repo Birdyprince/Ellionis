@@ -50,15 +50,24 @@ public class Skeleton_shield : MonoBehaviour
         Health = MaxHealth;
         anim.SetBool("IsAlive",true);
         Healthbar.SetHealth(Health, MaxHealth);
-        WhichAttack = Random.Range(0, 1);
+        WhichAttack = Random.Range(0, 2);
 
 
     }
 
     void TakeDamage()
     {
-        Health -= 1;
-        Healthbar.SetHealth(Health, MaxHealth);
+
+        if (Random.Range(0,4) % 2 == 0)
+        {
+            anim.SetTrigger("blocked");
+        }
+        else
+        {
+            Health -= 1;
+            anim.SetTrigger("hit");
+            Healthbar.SetHealth(Health, MaxHealth);
+        }
         if (Health <= 0)
         {
             IsAlive = false;
@@ -66,7 +75,6 @@ public class Skeleton_shield : MonoBehaviour
             anim.SetTrigger("Death");
             
         }
-        anim.SetTrigger("hit");
     }
     
     
@@ -112,7 +120,7 @@ public class Skeleton_shield : MonoBehaviour
                     {
                         
                         hit.transform.GetComponent<CharacterCore>().TakeDamage();
-                        WhichAttack = Random.Range(0, 1);
+                        WhichAttack = Random.Range(0, 2);
                         anim.SetBool("Attack" + 0,false);
                         anim.SetBool("Attack" + 1,false);
                         anim.SetBool("Attack" + 2,false);
