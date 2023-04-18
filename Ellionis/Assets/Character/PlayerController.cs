@@ -157,7 +157,7 @@ namespace Character
         
         private IEnumerator Dash()
         {
-            if (characterCore.canuseDash() || true)
+            if (characterCore.canuseDash())
             {
                 canDash = false;
                 isDashing = true;

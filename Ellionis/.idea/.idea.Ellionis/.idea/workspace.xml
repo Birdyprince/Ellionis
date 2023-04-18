@@ -6,26 +6,16 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/CharacterCore.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Character/PlayerController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Bullet/CrowBullet.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Bullet/CrowBullet.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/Crow.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/Crow.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/HitLeft.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/HitLeft.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/HitRight.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Sprite/HitRight.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/AssaultRifle/AssaultRifleScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/Banana/BananaScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/Banana/BananaScript.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/CrossBow/cross_bow_script.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/LittleGun/LittleGunScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Gun/MagicWand/MagicWandScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/BananaBullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/BananaBullet.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/FireBullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/FireBullet.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/SmallBullet.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/SmallBullet.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Weapon/Axe/Axe_script.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/WeaponHitbox.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/WeaponHitbox.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/arrow_CrossBow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/arrow_CrossBow.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Presentation.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Physics2DSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Physics2DSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -174,6 +164,7 @@
       <workItem from="1681735190729" duration="3613000" />
       <workItem from="1681742387493" duration="581000" />
       <workItem from="1681802236747" duration="7963000" />
+      <workItem from="1681847246858" duration="304000" />
     </task>
     <servers />
   </component>

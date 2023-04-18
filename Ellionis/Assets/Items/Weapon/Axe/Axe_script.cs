@@ -63,7 +63,7 @@ namespace Items.Weapon.Axe
                     {
                         _hitready = Time.time + 1 / _hittingspeed; // Set _shotReady pour calculer le firerate au prochain appel
 
-                       // _gunView.RPC("Slice", RpcTarget.All);
+                        _gunView.RPC("Slice", RpcTarget.All);
                         animator.SetTrigger("Hit"); // Animation de recule
                     }
                 }
@@ -88,7 +88,7 @@ namespace Items.Weapon.Axe
         {
             // _audioSource.Play();
             GameObject newBullet = Instantiate(bullet, _shootPoint.position, _shootPoint.rotation);
-            newBullet.GetComponent<HitScript>().Damage = this.Damage;
+            newBullet.GetComponent<BulletScript>().Damage = this.Damage;
             newBullet.GetComponent<Rigidbody2D>().AddForce(newBullet.transform.right * 10f);
             Destroy(newBullet, .2f);
         }

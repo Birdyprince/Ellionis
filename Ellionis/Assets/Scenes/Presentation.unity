@@ -130,6 +130,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1940896421874952520, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
+      propertyPath: sceneViewId
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 3755802473531083592, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
       propertyPath: m_Name
       value: Crow
@@ -5755,6 +5759,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1940896421874952520, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
+      propertyPath: sceneViewId
+      value: 14
+      objectReference: {fileID: 0}
     - target: {fileID: 3755802473531083592, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
       propertyPath: m_Name
       value: Crow (2)
@@ -5965,6 +5973,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1940896421874952520, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
+      propertyPath: sceneViewId
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 3755802473531083592, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
       propertyPath: m_Name
       value: Crow (1)
@@ -31825,6 +31837,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1940896421874952520, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
+      propertyPath: sceneViewId
+      value: 12
+      objectReference: {fileID: 0}
     - target: {fileID: 3755802473531083592, guid: d08522bf8681ebd4e855a04ac7132421, type: 3}
       propertyPath: m_Name
       value: Crow (3)

@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 8934520686142850957}
   - component: {fileID: -7645885517817377048}
   - component: {fileID: 9198151430593926064}
-  - component: {fileID: -8322683021717467349}
   - component: {fileID: 1320730600907740346}
+  - component: {fileID: -5679248978536965811}
   m_Layer: 8
   m_Name: WeaponHitbox
   m_TagString: Bullet
@@ -78,18 +78,6 @@ MonoBehaviour:
   sceneViewId: 0
   InstantiationId: 0
   isRuntimeInstantiated: 0
---- !u!114 &-8322683021717467349
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8565289047568907873}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 26a6cd6f62787de4fb9afe74145960ed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!61 &1320730600907740346
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -116,3 +104,15 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 2, y: 2}
   m_EdgeRadius: 0
+--- !u!114 &-5679248978536965811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8565289047568907873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e9f39c3f2a6c949bad374691af7fb9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
