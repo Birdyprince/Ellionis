@@ -6,34 +6,34 @@ EditorUserSettings:
   serializedVersion: 4
   m_ConfigSettings:
     RecentlyUsedSceneGuid-0:
-      value: 5409525156560c085e0b0f2047710c44444e4b2f297876627978446bb4b7316b
-      flags: 0
-    RecentlyUsedSceneGuid-1:
       value: 0705015f55515e090b560a764625084440164c787f7c71342c701861b3e4613d
       flags: 0
-    RecentlyUsedSceneGuid-2:
+    RecentlyUsedSceneGuid-1:
       value: 0207025055540b080b5c082644250d444f151c7f7979233629784466e1b2606b
       flags: 0
-    RecentlyUsedSceneGuid-3:
+    RecentlyUsedSceneGuid-2:
       value: 5b53565753575e085956087045730644414e197c742b73342c2d4c35e4b96c3a
       flags: 0
-    RecentlyUsedSceneGuid-4:
+    RecentlyUsedSceneGuid-3:
       value: 570805070357590a0f570e2046740c44454f197e792d20352c7d4a66e7b66739
       flags: 0
-    RecentlyUsedSceneGuid-5:
+    RecentlyUsedSceneGuid-4:
       value: 02555754550c0a5d0b5d0820127b5944444e4f2e2d2b77602b791f66b4b4306c
       flags: 0
-    RecentlyUsedSceneGuid-6:
+    RecentlyUsedSceneGuid-5:
       value: 555355555c070f5e5f575b741570094444161b29797076667c784b64b7b56d61
       flags: 0
-    RecentlyUsedSceneGuid-7:
-      value: 51050d5157010a0c0e565d7740720844414e4e78287025347f7a4962e6b16561
-      flags: 0
-    RecentlyUsedSceneGuid-8:
+    RecentlyUsedSceneGuid-6:
       value: 5502025006500a090b5a5a7616765b441716497f282e20617a2c4b62b7b56d6c
       flags: 0
-    RecentlyUsedSceneGuid-9:
+    RecentlyUsedSceneGuid-7:
+      value: 5409525156560c085e0b0f2047710c44444e4b2f297876627978446bb4b7316b
+      flags: 0
+    RecentlyUsedSceneGuid-8:
       value: 0507005703050f5f0859582745720844104e412e747120667a2f4e62b4b3633c
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 51050d5157010a0c0e565d7740720844414e4e78287025347f7a4962e6b16561
       flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
