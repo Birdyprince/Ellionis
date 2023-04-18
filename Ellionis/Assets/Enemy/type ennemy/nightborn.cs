@@ -9,9 +9,9 @@ using UnityEngine.Serialization;
 
 public class nightborn : MonoBehaviour
 {
-    private float speed = 2;
+    private float speed = 4.5f;
     private float checkRadius = 6;
-    private float attackRadius = 2;
+    private float attackRadius = 3;
     private Rigidbody2D rb;
 
     private Animator anim;
@@ -28,7 +28,7 @@ public class nightborn : MonoBehaviour
     private int durationoftheattack;
     private bool isAlive;
     private int Health;
-    private int MaxHealth = 5;
+    private int MaxHealth = 200;
     private bool isInvincible;
 
     public Health_barBehavior healthbar;
@@ -37,6 +37,12 @@ public class nightborn : MonoBehaviour
     private Color originalColor;
     private float blinkDuration = 0.4f;
     private bool isArmorBlinking = false;
+    
+    private Collider2D[] _collisions = new Collider2D[10];
+    [SerializeField] private LayerMask playerBulletLayer;
+    
+    
+    
 
     private void Start()
     {
@@ -46,7 +52,6 @@ public class nightborn : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         originalColor = spriteRenderer.color;
         isAlive = true;
-        Health = 100;
         anim.SetBool("wait", true);
         anim.SetBool("IsAlive", true);
         anim.SetBool("Invicible", false);
@@ -54,34 +59,29 @@ public class nightborn : MonoBehaviour
 
     }
 
-    IEnumerator invincibleLoop()
+    
+    private void Update()
     {
-        while (true)
-        {
-            yield return new WaitForSeconds(6);
-            isInvincible= true;
-            anim.SetBool("Invicible", true);
-            yield return new WaitForSeconds((float)1.5);
-            anim.SetBool("Invicible", false);
-            isInvincible= false;
-        }
-    }
+        if (!isAlive) return;
+        
+        // DAMAGE 
+        
+        Physics2D.OverlapCircleNonAlloc(transform.position, 1f, _collisions, playerBulletLayer);
 
-    IEnumerator isBeingHit(float duration)
-    {
-        isArmorBlinking = true;
-        float endTime = Time.time + duration;
-        while (Time.time < endTime && isArmorBlinking)
+        foreach (Collider2D hit in _collisions)
         {
-            spriteRenderer.color = Color.black;
-            yield return new WaitForSeconds(blinkDuration);
-            spriteRenderer.color = originalColor;
-            yield return new WaitForSeconds(blinkDuration);
+            if (hit != null && hit.CompareTag("Bullet") && !isInvincible)
+            {
+                TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                Destroy(hit.gameObject);
+                StartCoroutine(BlinkSprite());
+            }
         }
-        isArmorBlinking = false;
-    }
- private void Update()
-    {
+        
+        ///////////////////////
+        
+        
+        
         var position = transform.position;
 
         GameObject player = GameObject.FindWithTag("Player");
@@ -122,7 +122,7 @@ public class nightborn : MonoBehaviour
 
             if (attackSpeed <= time_attack && player.GetComponent<CharacterCore>().Health > 0)
             {
-                TakeDamage();
+                player.GetComponent<CharacterCore>().TakeDamage();
                 time_attack = 0;
             }
             else
@@ -141,19 +141,14 @@ public class nightborn : MonoBehaviour
        anim.SetFloat("Speed", movement.magnitude);
     }
 
-    private void Destroy()
-    {
-        Destroy(gameObject);
-    }
-
-    private IEnumerator DestroyAfterDelay(float delay)
-    {
-        yield return new WaitForSeconds(delay);
-        Destroy();
-    }
-
     private void FixedUpdate()
     {
+        if (!isAlive)
+        {
+            rb.velocity = Vector2.zero;
+            return;
+        };
+        
         if (!isInvincible)
         {
             if (IsInChaseRange && !IsInAttackRange)
@@ -177,17 +172,54 @@ public class nightborn : MonoBehaviour
     {
         rb.MovePosition(rb.position + movement * speed * Time.fixedDeltaTime);
     }
-    void TakeDamage()
+    
+    void TakeDamage(int amount)
     {
-        isBeingHit(blinkDuration);
-        Health -= 1;
+        Health -= amount;
         if (Health <= 0)
-        {
-            isAlive = false;
-            anim.SetTrigger("Death");
-            rb.bodyType = RigidbodyType2D.Static;
-            StartCoroutine(DestroyAfterDelay(1f));
-        }
+            Die();
+    }
+
+    private void Die()
+    {
+        isAlive = false;
+        anim.SetTrigger("death");
+        Destroy(gameObject, 1f);
     }
     
+    private IEnumerator BlinkSprite()
+    {
+        spriteRenderer.color = new Color(1f, 0f, 0f, 1f); // Alpha à 0 (transparent)
+        yield return new WaitForSeconds(.1f);
+        spriteRenderer.color = new Color(1f, 1f, 1f, 1f); // Alpha à 1 (opaque)
+        yield return new WaitForSeconds(.1f);
+    }
+    
+    
+    IEnumerator invincibleLoop()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(6);
+            isInvincible= true;
+            anim.SetBool("Invicible", true);
+            yield return new WaitForSeconds((float)1.5);
+            anim.SetBool("Invicible", false);
+            isInvincible= false;
+        }
+    }
+
+    IEnumerator isBeingHit(float duration)
+    {
+        isArmorBlinking = true;
+        float endTime = Time.time + duration;
+        while (Time.time < endTime && isArmorBlinking)
+        {
+            spriteRenderer.color = Color.black;
+            yield return new WaitForSeconds(blinkDuration);
+            spriteRenderer.color = originalColor;
+            yield return new WaitForSeconds(blinkDuration);
+        }
+        isArmorBlinking = false;
+    }
 }

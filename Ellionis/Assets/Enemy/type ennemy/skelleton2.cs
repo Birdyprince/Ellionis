@@ -52,13 +52,14 @@ public class skelleton2 : MonoBehaviour
         {
             IsAlive = false;
             anim.SetBool("IsAlive", false);
-            rb.bodyType = RigidbodyType2D.Static;
-            StartCoroutine(DestroyAfterDelay(1f));
+            Destroy(gameObject, 1f);
         }
     }
 
     private void Update()
     {
+        if (!IsAlive) return;
+        
         var position = transform.position;
 
         GameObject player = GameObject.FindWithTag("Player");
@@ -119,19 +120,10 @@ public class skelleton2 : MonoBehaviour
        anim.SetFloat("Speed", movement.magnitude);
     }
 
-    private void Destroy()
-    {
-        Destroy(gameObject);
-    }
-
-    private IEnumerator DestroyAfterDelay(float delay)
-    {
-        yield return new WaitForSeconds(delay);
-        Destroy();
-    }
-
     private void FixedUpdate()
     {
+        if (!IsAlive) return;
+        
         if (IsInChaseRange && !IsInAttackRange)
         {
             MoveCharacter();
