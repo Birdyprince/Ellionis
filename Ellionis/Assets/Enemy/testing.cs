@@ -5,33 +5,83 @@ using UnityEngine;
 
 public class testing : MonoBehaviour
 {
-
+    private bool isUISkillTreeVisible = false;
     [SerializeField] private CharacterCore characterCore;
     [SerializeField] private PlayerController playerController;
-    [SerializeField] private UI_SkillTree uISkillTree;
+    private UI_SkillTree uISkillTree;
     // Start is called before the first frame update
-    void Start()
+    private bool isUISkillTreeSet = false;
+    
+    private IEnumerator Start()
     {
-        if (characterCore == null) {
-            Debug.LogError("CharacterCore not set in inspector!");
-        }
+        yield return new WaitForEndOfFrame();
 
-        if (playerController == null) {
-            Debug.LogError("PlayerController not set in inspector!");
-        }
-
-        if (uISkillTree == null) 
+        // Wait until the player object is instantiated in the scene
+        GameObject playerObject = null;
+        while (playerObject == null)
         {
-            Debug.LogError("UI_SkillTree not set in inspector!");
+            playerObject = GameObject.FindGameObjectWithTag("Player");
+            yield return null;
         }
-    
-    
+
+        characterCore = playerObject.GetComponent<CharacterCore>();
+        playerController = playerObject.GetComponent<PlayerController>();
+
+        if (characterCore == null)
+        {
+            Debug.LogError("CharacterCore not found on player object!");
+            yield break;
+        }
+
+        characterCore.PlayerConnected += OnPlayerConnected;
+        uISkillTree = FindObjectOfType<UI_SkillTree>();
+        if (uISkillTree == null)
+        {
+            Debug.LogError("UI_SkillTree not found in the scene!");
+            yield break;
+        }
+
         uISkillTree.SetPlayerSkills(characterCore.GetPlayerSkills());
     }
+    private void OnPlayerConnected() {
+        StartCoroutine(SetUpUI());
+    }
+    private IEnumerator SetUpUI() {
+        if (playerController == null) {
+            Debug.LogError("PlayerController not found on player object!");
+            yield break;
+        }
 
-    // Update is called once per frame
+        while (!isUISkillTreeSet) {
+            if (uISkillTree == null) {
+                Debug.LogError("UI_SkillTree not set in inspector!");
+                yield break;
+            }
+    
+            if (characterCore.GetPlayerSkills() != null) {
+                uISkillTree.SetPlayerSkills(characterCore.GetPlayerSkills());
+                isUISkillTreeSet = true;
+            } else {
+                yield return null;
+            }
+        }
+        uISkillTree.SetPlayerSkills(characterCore.GetPlayerSkills());
+    
+    }
+
     void Update()
     {
-        
+        if (Input.GetKeyDown(KeyCode.Tab))
+        {
+            if (uISkillTree != null)
+            {
+                isUISkillTreeVisible = !isUISkillTreeVisible; // toggle visibility
+                uISkillTree.gameObject.SetActive(isUISkillTreeVisible);
+            }
+            else
+            {
+                Debug.LogWarning("UI_SkillTree not found in the scene!");
+            }
+        }
     }
 }

@@ -4,15 +4,21 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+[DefaultExecutionOrder(0)]
 public class PlayerSkills {
 
     public event EventHandler OnSkillPointsChanged;
     public event EventHandler<OnSkillUnlockedEventArgs> OnSkillUnlocked;
+    public static event Action<PlayerSkills> OnPlayerSkillsInitialized;
     public class OnSkillUnlockedEventArgs : EventArgs {
         public SkillType SkillType;
     }
-
+    private void Awake()
+    {
+       
+        
+        OnPlayerSkillsInitialized?.Invoke(this);
+    }
     public enum SkillType {
         None,
         Dash,
@@ -74,20 +80,26 @@ public class PlayerSkills {
         return SkillType.None;
     }
 
-    public bool TryUnlockSkill(SkillType skillType) {
-        if (CanUnlock(skillType)) {
-            /*
-            if (skillPoints > 0) {
-                skillPoints--;*/
+    public bool TryUnlockSkill(SkillType skillType)
+    {
+        if (CanUnlock(skillType))
+        {
+
+            if (skillPoints > 0)
+            {
+                skillPoints--;
                 OnSkillPointsChanged?.Invoke(this, EventArgs.Empty);
                 UnlockSkill(skillType);
                 return true;
-                {
-                    return false;
             }
-        } else {
-            return false;
+            else
+            {
+                return false;
+            }
         }
+
+        return false;
     }
+
 
 }

@@ -52,6 +52,7 @@ namespace Character
         // Pour le Skill Tree :
         private PlayerSkills playerSkills;
 
+        public event Action PlayerConnected;
 
 
         private Collider2D[] _collisions = new Collider2D[10];
@@ -92,6 +93,7 @@ namespace Character
                 PlayerLevelTxt.text = "Player level : " + playerlvl;
                 currentXp = 0 + rest;
                 MaxXP = MaxXP * rateXP;
+                AddSkillPoint();
             }
             // pour la barre de lvl : 
             float percentageXP = ((currentXp * 100) / MaxXP) / 100;
@@ -131,6 +133,15 @@ namespace Character
         }
         
         
+        
+        public void AddSkillPoint()
+        {
+            playerSkills.AddSkillPoint();
+        }
+        public void NotifyPlayerConnected() 
+        {
+            PlayerConnected?.Invoke();
+        }
         
         [PunRPC]
         public void TakeDamage(int damage = 1)

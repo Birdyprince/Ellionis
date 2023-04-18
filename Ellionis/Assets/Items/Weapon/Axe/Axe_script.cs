@@ -63,7 +63,7 @@ namespace Items.Weapon.Axe
                     {
                         _hitready = Time.time + 1 / _hittingspeed; // Set _shotReady pour calculer le firerate au prochain appel
 
-                        _gunView.RPC("Slice", RpcTarget.All);
+                       // _gunView.RPC("Slice", RpcTarget.All);
                         animator.SetTrigger("Hit"); // Animation de recule
                     }
                 }
