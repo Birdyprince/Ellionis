@@ -3,11 +3,11 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using Photon.Pun;
 
 public class CrowScript : MonoBehaviour
 { 
     public int Damage { get; protected set; } = 2;
-    
     private float speed = 1.5f;
     
     private Transform target;
@@ -29,29 +29,22 @@ public class CrowScript : MonoBehaviour
 
     private Vector2 _lastPosition;
     private Vector2 _velocity;
-    
-    // SOUTENANCE
-    private bool active = false;
 
-    private void Start()
+    public bool active = true;
+    
+    private PhotonView _view;
+
+    public event Action OnShoot;
+
+    private void Awake()
     {
+        _view = transform.GetComponent<PhotonView>();
+        OnShoot += ShootRPC;
     }
 
     private void Update()
     {
-        if (!active)
-        {
-            if (Input.GetKeyDown(KeyCode.O))
-                active = true;
-        }
-        else if (active)
-            if (Input.GetKeyDown(KeyCode.O))
-                active = false;
-        
         if (!active) return;
-
-        
-        
         
         _animator.SetFloat("Speed", _velocity.normalized.magnitude);
         
@@ -67,7 +60,9 @@ public class CrowScript : MonoBehaviour
                     nextShotTime = Time.time + timeBetweenShots;
                     
                     speed = .2f;
-                    target = hit.transform;
+                    if (target is null || target != hit.transform)
+                        target = hit.transform;
+                    
                     _animator.SetTrigger("Attack");
                 }
             }
@@ -77,6 +72,7 @@ public class CrowScript : MonoBehaviour
     {
         if (!active) return;
         
+        if (_detectedPlayers is null) return;
         foreach (Collider2D hit in _detectedPlayers)
             if (hit != null && hit.CompareTag("Player"))        // Set target
             {
@@ -99,8 +95,18 @@ public class CrowScript : MonoBehaviour
         _lastPosition = currentPosition;
     }
 
-
+    
+    
+    
     private void Shoot()
+    {
+        OnShoot?.Invoke();
+        // _view.RPC("ShootRPC", RpcTarget.All);
+    }
+    
+    
+    [PunRPC]
+    private void ShootRPC()
     {
         speed = 1.5f;
         float shootPointX = _animator.GetFloat("Orientation") < 0 ? -1.1f : 1.1f;
@@ -110,5 +116,12 @@ public class CrowScript : MonoBehaviour
         bullet.GetComponent<BulletScript>().Damage = this.Damage;
         bullet.GetComponent<Rigidbody2D>().AddForce(_shootDirection.normalized * _projSpeed);
         Destroy(bullet, 3);
+    }
+    
+    
+    [PunRPC]
+    private void SetTargetRPC(Transform player)
+    {
+        target = player;
     }
 }

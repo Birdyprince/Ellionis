@@ -5,38 +5,38 @@ using UnityEngine;
  
 public class CrowLife : MonoBehaviour
 {
-    public int Health { get; protected set; } = 100;
+    public int Health { get; protected set; } = 200;
     public float hitColorDuration = 0.1f;
     public AudioClip hitSound;
 
     [SerializeField] private Animator _animator;
+    [SerializeField] private SpriteRenderer spriteRenderer;
     
-    private SpriteRenderer spriteRenderer;
     private ParticleSystem deathEffectPS;
-   
+    private CrowScript _crowScript;
+    
+    private Collider2D[] _collisions = new Collider2D[10];
+    [SerializeField] private LayerMask playerBulletLayer;
+
     private void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
         deathEffectPS = GetComponent<ParticleSystem>();
+        _crowScript = GetComponent<CrowScript>();
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void Update()
     {
-        if (collision.gameObject.CompareTag("Player"))
-        {
-            TakeDamage(1);
-        }
-    }
+        if (!_crowScript.active) return;
+        
+        Physics2D.OverlapCircleNonAlloc(transform.position, 1f, _collisions, playerBulletLayer);
 
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.gameObject.CompareTag("Bullet"))
+        foreach (Collider2D hit in _collisions)
         {
-            Bullet bullet = other.gameObject.GetComponent<Bullet>();
-            if (bullet != null)
+            if (hit != null && hit.CompareTag("Bullet"))
             {
-                TakeBulletDamage(bullet.damage);
-                Destroy(other.gameObject);
+                TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                Destroy(hit.gameObject);
+                StartCoroutine(BlinkSprite());
             }
         }
     }
@@ -44,36 +44,24 @@ public class CrowLife : MonoBehaviour
     private void TakeDamage(int amount)
     {
         Health -= amount;
-        //AudioManager.instance.PlaySound(hitSound); => pour rajouter du son 
-        StartCoroutine(FlashRed());
-        if (Health <= 0)
-        {
+        if (Health <= 0) 
             Die();
-        }
-    }
-
-    private void TakeBulletDamage(int amount)
-    {
-        Health -= amount;
-        //AudioManager.instance.PlaySound(hitSound); => same 
-        StartCoroutine(FlashRed());
-        if (Health <= 0)
-        {
-            //Die();
-        }
-    }
-
-    private IEnumerator FlashRed()
-    {
-        spriteRenderer.color = Color.red;
-        yield return new WaitForSeconds(hitColorDuration);
-        spriteRenderer.color = Color.white;
     }
 
     private void Die()
     {
+        _crowScript.active = false;
+        _animator.SetTrigger("Death");
         deathEffectPS.Play();
         Destroy(gameObject, 3f);
+    }
+    
+    private IEnumerator BlinkSprite()
+    {
+        spriteRenderer.color = new Color(1f, 0f, 0f, 1f); // Alpha à 0 (transparent)
+        yield return new WaitForSeconds(.1f);
+        spriteRenderer.color = new Color(1f, 1f, 1f, 1f); // Alpha à 1 (opaque)
+        yield return new WaitForSeconds(.1f);
     }
 }
 

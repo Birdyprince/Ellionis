@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Photon.Pun;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
@@ -34,16 +35,12 @@ namespace Character
         private HudScript HUD;
         private SpriteRenderer spriteRenderer;
         private Color originalColor;
-        private bool isBlinking = false;
         private bool isArmorBlinking = false;
-        private float blinkDuration = 0.9f;
-        private float blinkInterval = 5f;
-        
-        
-        
-        
-        
-        
+        private float blinkDuration = 0.5f;
+
+        private PhotonView _view;
+
+
         // Pour la barre d'experience => skill point 
         private Image ExperienceBar;
          //private Text PlayerLevelTxt;
@@ -54,7 +51,7 @@ namespace Character
         private TextMeshProUGUI PlayerLevelTxt; // Changez la déclaration de la variable
         // Pour le Skill Tree :
         private PlayerSkills playerSkills;
-        
+
 
 
         private Collider2D[] _collisions = new Collider2D[10];
@@ -62,22 +59,21 @@ namespace Character
 
         private void Awake()
         {
+            _view = GetComponent<PhotonView>();
             HUD = transform.Find("Camera").Find("HUD").GetComponent<HudScript>();
             spriteRenderer = GetComponent<SpriteRenderer>();
             originalColor = spriteRenderer.color; // sinon il devient invisble lors des blinks
              
             // niveau d'xp 
             ExperienceBar = GameObject.Find("backgroundXP").GetComponent<Image>();
-           // PlayerLevelTxt = GameObject.Find("PlayerLevelTxt").GetComponent<Text>();
+            // PlayerLevelTxt = GameObject.Find("PlayerLevelTxt").GetComponent<Text>();
             PlayerLevelTxt = GameObject.Find("PlayerLevelTxt").GetComponent<TextMeshProUGUI>(); 
             //skill tree 
             playerSkills = new PlayerSkills();
-         //   playerSkills.OnSkillUnlocked += pc.PlayerSkills_OnSkillsUnlocked; // event => playercontroller pour les skills 
+            //   playerSkills.OnSkillUnlocked += pc.PlayerSkills_OnSkillsUnlocked; // event => playercontroller pour les skills 
 
         }
-
-
-       
+        
 
         void Update()
         {
@@ -88,11 +84,9 @@ namespace Character
                 currentXp += 50; 
             }
             
-            
             // si on a assez d'xp 
-            if (currentXp >= MaxXP  )
+            if (currentXp >= MaxXP)
             {
-                Debug.Log("realy ");
                 float rest = currentXp - MaxXP;
                 playerlvl += 1;
                 PlayerLevelTxt.text = "Player level : " + playerlvl;
@@ -103,9 +97,6 @@ namespace Character
             float percentageXP = ((currentXp * 100) / MaxXP) / 100;
             
             ExperienceBar.fillAmount  = percentageXP;
-            
-            
-            
             
             
             
@@ -123,21 +114,30 @@ namespace Character
             {
                 if (hit != null && hit.CompareTag("EnemyBullet"))
                 {
-                    TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                    // TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                    if (_view.IsMine) _view.RPC("TakeDamage", RpcTarget.All, hit.gameObject.GetComponent<BulletScript>().Damage);
+                    if (_view.IsMine && Health <= 0) _view.RPC("Die", RpcTarget.All);
                     Destroy(hit.gameObject);
                 }
             }
         }
+
+
+        [PunRPC]
+        private void Die()
+        {
+            GetComponent<PlayerController>().animator.SetTrigger("Death");
+            GetComponent<PlayerController>().rb2d.bodyType = RigidbodyType2D.Static;
+        }
         
         
         
-        
+        [PunRPC]
         public void TakeDamage(int damage = 1)
         {
-            //if (isBlinking) return;
             if (damage < 1) return;
             
-            StartCoroutine(BlinkArmor(0.5f));
+            StartCoroutine(Blink());
             
             if (Armor > 0)
             {
@@ -146,20 +146,14 @@ namespace Character
             else 
             {
                 Health = Health - damage < 0 ? 0 : Health - damage;
-                if (Health == 1) StartCoroutine(Blink());
             }
             
             HUD.UpdateHealth(Health);
             HUD.UpdateArmor(Armor);
-            
-            if (Health <= 0)
-            {
- //demandé à Yonix
-                GetComponent<PlayerController>().animator.SetTrigger("Death");
-                GetComponent<PlayerController>().rb2d.bodyType = RigidbodyType2D.Static;
-            }
         }
 
+        
+        
         public void DamageHealth(int damage = 1)
         {
             if (damage < 1) return;
@@ -188,41 +182,22 @@ namespace Character
             HUD.UpdateArmor(Armor);
         }
         
-        
-        
         IEnumerator Blink()
         {
-            isBlinking = true;
-            while (Health == 1)
-            {
-                spriteRenderer.color = Color.red;
-                yield return new WaitForSeconds(blinkDuration);
-                yield return new WaitForSeconds(blinkInterval);
-                spriteRenderer.color = originalColor;
-                yield return new WaitForSeconds(blinkDuration);
-            }
-
-            isBlinking = false;
-        }
-
-        IEnumerator BlinkArmor(float duration )
-        {
             isArmorBlinking = true;
-            float endTime = Time.time + duration;
-            while (Time.time < endTime && isArmorBlinking)
-            {
-                spriteRenderer.color = Color.gray;
-                yield return new WaitForSeconds(blinkDuration);
-                spriteRenderer.color = originalColor;
-                yield return new WaitForSeconds(blinkDuration);
-            }
+            spriteRenderer.color = Color.gray;
+            yield return new WaitForSeconds(blinkDuration);
+            spriteRenderer.color = originalColor;
+            yield return new WaitForSeconds(blinkDuration);
             isArmorBlinking = false;
         }
+        
         // pour que les mobs donne de l'xp :
         public void AddExperience(float amount)
         {
             currentXp += amount;
         }
+        
         // Condition d'utiliser les skills :
         public bool canuseDash()
         {
@@ -232,42 +207,18 @@ namespace Character
                 return playerSkills.IsSkillUnlocked(PlayerSkills.SkillType.Dash);
                 
             }
-            else
-            {
-                return false;
-            }
+            return false;
         }
         
         public bool canusehealthMax1()
         {
-            
-                return playerSkills.IsSkillUnlocked(PlayerSkills.SkillType.HealthMax_1);
-            
+            return playerSkills.IsSkillUnlocked(PlayerSkills.SkillType.HealthMax_1);
         }
 
         public PlayerSkills GetPlayerSkills()
         {
             return playerSkills;
         }
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        private void Destroy()
-        {
-            Destroy(gameObject);
-        }
-        
-        
-        
-        
-        
-        
     }
     
     

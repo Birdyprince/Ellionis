@@ -7,7 +7,7 @@ using Photon.Pun;
 
 public class MagicWandScript : GunScript
 {
-    public override int Damage { get; protected set; } = 1;
+    public override int Damage { get; protected set; } = 2;
     public override string Name { get; protected set; } = "Magic Wand";
 
     public Transform Gun;           // Référence à l'arme
