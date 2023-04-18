@@ -396,7 +396,6 @@ MonoBehaviour:
   Slider: {fileID: 501560348}
   low: {r: 1, g: 0, b: 0, a: 1}
   high: {r: 0.35230207, g: 1, b: 0, a: 1}
-  Offset: {x: 0, y: 0, z: 0}
 --- !u!1 &2874555176519386118
 GameObject:
   m_ObjectHideFlags: 0
@@ -411,6 +410,7 @@ GameObject:
   - component: {fileID: 2874555176519386119}
   - component: {fileID: 1793728536}
   - component: {fileID: 1793728530}
+  - component: {fileID: 1422964467}
   m_Layer: 0
   m_Name: Skeleton enemy
   m_TagString: Untagged
@@ -506,6 +506,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   Healthbar: {fileID: 2073225156}
+  get_hit_sound: {fileID: 1422964467}
 --- !u!95 &2874555176519386119
 Animator:
   serializedVersion: 4
@@ -563,3 +564,99 @@ CapsuleCollider2D:
   m_Offset: {x: 0.04, y: -0.051851034}
   m_Size: {x: 1.3, y: 2.5689096}
   m_Direction: 0
+--- !u!82 &1422964467
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2874555176519386118}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: fb9b24305321a8749b8f3080a14ab7b8, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

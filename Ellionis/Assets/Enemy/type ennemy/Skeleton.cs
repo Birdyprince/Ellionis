@@ -38,9 +38,11 @@ public class Skeleton : MonoBehaviour
     private int MaxHealth = 5;
 
     public Health_barBehavior Healthbar;
-    
+    [SerializeField] private AudioSource get_hit_sound;
+
     // SOUTENANCE
     private bool active = false;
+    
 
 
     private void Start()
@@ -60,6 +62,7 @@ public class Skeleton : MonoBehaviour
     {
         Health -= 1;
         Healthbar.SetHealth(Health, MaxHealth);
+        get_hit_sound.Play();
         if (Health <= 0)
         {
             IsAlive = false;
@@ -89,13 +92,13 @@ public class Skeleton : MonoBehaviour
             if (hit != null && hit.CompareTag("Player"))    // Set target
             {
                 var position = transform.position;
-                // IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
-                // IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
+                IsInChaseRange = Physics2D.OverlapCircle(position, checkRadius, isPlayer);
+                IsInAttackRange = Physics2D.OverlapCircle(position, attackRadius, isPlayer);
 
-                float distance = Vector3.Distance(position, hit.transform.position);
+                //float distance = Vector3.Distance(position, hit.transform.position);
         
-                IsInChaseRange = distance <= checkRadius;
-                IsInAttackRange = distance <= attackRadius;
+               // IsInChaseRange = distance <= checkRadius;
+                //IsInAttackRange = distance <= attackRadius;
 
                 // angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         
@@ -109,7 +112,6 @@ public class Skeleton : MonoBehaviour
                     if (attackSpeed <= time_attack && hit.transform.GetComponent<CharacterCore>().Health > 0 ) 
                     {
                         hit.transform.GetComponent<CharacterCore>().TakeDamage();
-                        TakeDamage();
                         time_attack = 0;
                     }
                     else
@@ -122,8 +124,8 @@ public class Skeleton : MonoBehaviour
                     anim.SetBool("IsAttacking", false);
                     time_attack = 0;
                 }
-
-                anim.SetFloat("X", dir.x);
+                if (Health > 0 )
+                    anim.SetFloat("X", dir.x);
                 anim.SetFloat("Speed", movement.magnitude);
             }
     }
@@ -135,9 +137,14 @@ public class Skeleton : MonoBehaviour
     {
         Destroy(gameObject);
     }
-    
-    
-    
+
+    private void Hit()
+    {
+        
+    }
+
+
+
 
     private void FixedUpdate()
     {
