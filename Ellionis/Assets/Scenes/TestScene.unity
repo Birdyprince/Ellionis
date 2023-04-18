@@ -610,6 +610,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.x
       value: -800.0002
       objectReference: {fileID: 0}
+    - target: {fileID: 5628402877851570518, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
+      propertyPath: sceneViewId
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 6594929295371229905, guid: 9db97760a9f8d6f428eb4d5ebacafec6, type: 3}
       propertyPath: sceneViewId
       value: 7

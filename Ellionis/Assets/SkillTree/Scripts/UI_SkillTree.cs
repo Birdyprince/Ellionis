@@ -4,9 +4,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-using CodeMonkey.Utils;
 
+using CodeMonkey.Utils;
+[DefaultExecutionOrder(1)]
 public class UI_SkillTree : MonoBehaviour {
+    private bool isUISkillTreeActive = false;
 
     [SerializeField] private Material skillLockedMaterial;
     [SerializeField] private Material skillUnlockableMaterial;
@@ -22,7 +24,7 @@ public class UI_SkillTree : MonoBehaviour {
     {
         transform.Find("Dash").GetComponent<Button_UI>().ClickFunc = () =>
         {
-            //Debug.Log("trouvé ");
+            Debug.Log("trouvé ");
             if (!playerSkills.TryUnlockSkill(PlayerSkills.SkillType.Dash))
             {
                 Debug.Log("peux pas ");
@@ -53,9 +55,21 @@ public class UI_SkillTree : MonoBehaviour {
             };
         };
     }
+    private void Start()
+    {
+        PlayerSkills.OnPlayerSkillsInitialized += SetPlayerSkills;
+    }
+    
+    
 //  skillPointsText = transform.Find("skillPointsText").GetComponent<TMPro.TextMeshProUGUI>();
     public void SetPlayerSkills(PlayerSkills playerSkills)
     {
+        
+        
+        if (playerSkills == null) {
+            Debug.LogWarning("Attempted to set null player skills!");
+            return;
+        }
         this.playerSkills = playerSkills;
 
         skillButtonList = new List<SkillButton>();
@@ -71,28 +85,35 @@ public class UI_SkillTree : MonoBehaviour {
             PlayerSkills.SkillType.HealthMax_1, skillLockedMaterial, skillUnlockableMaterial));
         skillButtonList.Add(new SkillButton(transform.Find("healthMax2Btn"), playerSkills,
             PlayerSkills.SkillType.HealthMax_2, skillLockedMaterial, skillUnlockableMaterial));
+        skillPointsText = transform.Find("skillPointsText").GetComponent<TMPro.TextMeshProUGUI>();
+        
+        playerSkills.OnSkillPointsChanged += PlayerSkills_OnSkillPointsChanged;
+        UpdateSkillPoints();
     }
 
-    /*
-  playerSkills.OnSkillUnlocked += PlayerSkills_OnSkillUnlocked;
-  playerSkills.OnSkillPointsChanged += PlayerSkills_OnSkillPointsChanged;
+    
+ // playerSkills.OnSkillUnlocked += PlayerSkills_OnSkillUnlocked;
+  //playerSkills.OnSkillPointsChanged += PlayerSkills_OnSkillPointsChanged;
 
-  UpdateVisuals();
-  UpdateSkillPoints();
-}
+ // UpdateVisuals();
+  //UpdateSkillPoints();
 
 
-private void PlayerSkills_OnSkillPointsChanged(object sender, System.EventArgs e) {
-UpdateSkillPoints();
-}
 
+    private void PlayerSkills_OnSkillPointsChanged(object sender, System.EventArgs e) 
+    {
+    UpdateSkillPoints();
+    }
+    private void UpdateSkillPoints() 
+    {
+        skillPointsText.SetText(playerSkills.GetSkillPoints().ToString());
+    }
+/*
 private void PlayerSkills_OnSkillUnlocked(object sender, PlayerSkills.OnSkillUnlockedEventArgs e) {
 UpdateVisuals();
 }
 
-private void UpdateSkillPoints() {
-// skillPointsText.SetText(playerSkills.GetSkillPoints().ToString());
-}
+
 
 private void UpdateVisuals() {
 foreach (SkillButton skillButton in skillButtonList) {

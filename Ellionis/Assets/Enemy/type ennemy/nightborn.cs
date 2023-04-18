@@ -184,7 +184,7 @@ public class nightborn : MonoBehaviour
         if (Health <= 0)
         {
             isAlive = false;
-            anim.SetBool("IsAlive", false);
+            anim.SetTrigger("Death");
             rb.bodyType = RigidbodyType2D.Static;
             StartCoroutine(DestroyAfterDelay(1f));
         }
