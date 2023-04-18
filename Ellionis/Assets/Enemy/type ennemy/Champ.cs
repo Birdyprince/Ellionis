@@ -36,6 +36,8 @@ public class Champ : MonoBehaviour
     private int WhichAttack;
 
     public Health_barBehavior Healthbar;
+    [SerializeField] private AudioSource Bite_Sound;
+    [SerializeField] private AudioSource Hit_Sound;
     
     // SOUTENANCE
     private bool active = false;
@@ -62,9 +64,11 @@ public class Champ : MonoBehaviour
         if (Health <= 0)
         {
             IsAlive = false;
+            anim.SetBool("IsAlive",false);
             anim.SetTrigger("Death");
             
         }
+        anim.SetTrigger("hit");
     }
     
     
@@ -110,8 +114,10 @@ public class Champ : MonoBehaviour
                     {
                         
                         hit.transform.GetComponent<CharacterCore>().TakeDamage();
-                        TakeDamage();
                         WhichAttack = Random.Range(0, 3);
+                        anim.SetBool("Attack" + 0,false);
+                        anim.SetBool("Attack" + 1,false);
+                        anim.SetBool("Attack" + 2,false);
                         time_attack = 0;
                     }
                     else
@@ -137,8 +143,15 @@ public class Champ : MonoBehaviour
     {
         Destroy(gameObject);
     }
-    
-    
+
+    private void Bite()
+    {
+        Bite_Sound.Play();
+    }
+    private void Hit()
+    {
+        Hit_Sound.Play();
+    }
     
 
     private void FixedUpdate()

@@ -38,9 +38,11 @@ public class Skeleton : MonoBehaviour
     private int MaxHealth = 5;
 
     public Health_barBehavior Healthbar;
-    
+    [SerializeField] private AudioSource get_hit_sound;
+
     // SOUTENANCE
     private bool active = false;
+    
 
 
     private void Start()
@@ -60,6 +62,7 @@ public class Skeleton : MonoBehaviour
     {
         Health -= 1;
         Healthbar.SetHealth(Health, MaxHealth);
+        get_hit_sound.Play();
         if (Health <= 0)
         {
             IsAlive = false;
@@ -109,7 +112,6 @@ public class Skeleton : MonoBehaviour
                     if (attackSpeed <= time_attack && hit.transform.GetComponent<CharacterCore>().Health > 0 ) 
                     {
                         hit.transform.GetComponent<CharacterCore>().TakeDamage();
-                        TakeDamage();
                         time_attack = 0;
                     }
                     else
@@ -135,9 +137,14 @@ public class Skeleton : MonoBehaviour
     {
         Destroy(gameObject);
     }
-    
-    
-    
+
+    private void Hit()
+    {
+        
+    }
+
+
+
 
     private void FixedUpdate()
     {
