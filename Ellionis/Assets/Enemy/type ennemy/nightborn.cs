@@ -10,7 +10,7 @@ using UnityEngine.Serialization;
 public class nightborn : MonoBehaviour
 {
     private float speed = 4.5f;
-    private float checkRadius = 6;
+    private float checkRadius = 8;
     private float attackRadius = 3;
     private Rigidbody2D rb;
 
@@ -154,7 +154,7 @@ public class nightborn : MonoBehaviour
     {
         if (!isAlive)
         {
-            rb.velocity = Vector2.zero;
+            rb.constraints = RigidbodyConstraints2D.FreezeAll;
             return;
         };
         

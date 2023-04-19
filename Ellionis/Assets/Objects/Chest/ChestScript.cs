@@ -45,7 +45,7 @@ public class ChestScript : MonoBehaviour
 
     private void OpenChest(WeaponManagerScript player)
     {
-        string[] weapons = { "AssaultRifle", "Bow", "MagicWand" };      // Armes disponibles dans le coffre
+        string[] weapons = { "AssaultRifle", "Bow", "MagicWand", "SmallGun", "Banana", "Axe" };      // Armes disponibles dans le coffre
         int stop = weapons.Length;                                      // Variable anti boucle infinie
         bool done = false;                                              // Bool messager
         HashSet<int> usedValues = new HashSet<int>();                   // Pour ne pas drop deux fois la même arme

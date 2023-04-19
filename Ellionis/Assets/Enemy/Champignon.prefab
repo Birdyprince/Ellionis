@@ -412,6 +412,7 @@ GameObject:
   - component: {fileID: 1825846581}
   - component: {fileID: 1764917379}
   - component: {fileID: 1764917380}
+  - component: {fileID: 2972824133407592526}
   m_Layer: 9
   m_Name: Champignon
   m_TagString: Enemy
@@ -762,3 +763,16 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2972824133407592526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6631339893272958257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c16facb7f07cf9846ac7cc577be1c6e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  xpAmount: 60

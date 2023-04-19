@@ -6,9 +6,9 @@ using UnityEngine.Serialization;
 
 public class Champ : MonoBehaviour
 {
-    private float speed = 3;
+    private float speed = 4.5f;
     // private Transform target;
-    private float checkRadius = 4;
+    private float checkRadius = 8;
     private float attackRadius = 2; 
     private Rigidbody2D rb;
     private bool shouldRotate;
@@ -161,7 +161,11 @@ public class Champ : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!IsAlive) return;
+        if (!IsAlive)
+        {
+            rb.constraints = RigidbodyConstraints2D.FreezeAll;
+            return;
+        }
         
         _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
         

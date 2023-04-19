@@ -12,7 +12,8 @@ public class CrowLife : MonoBehaviour
 
     [SerializeField] private Animator _animator;
     [SerializeField] private SpriteRenderer spriteRenderer;
-    
+    [SerializeField] private Rigidbody2D rb;
+
     private ParticleSystem deathEffectPS;
     private CrowScript _crowScript;
     
@@ -48,12 +49,13 @@ public class CrowLife : MonoBehaviour
     {
         Health -= amount;
         Healthbar.SetHealth(Health, MaxHealth);
-        if (Health <= 0) 
+        if (Health <= 0)
             Die();
     }
 
     private void Die()
     {
+        rb.constraints = RigidbodyConstraints2D.FreezeAll;
         _crowScript.active = false;
         _animator.SetTrigger("Death");
         deathEffectPS.Play();

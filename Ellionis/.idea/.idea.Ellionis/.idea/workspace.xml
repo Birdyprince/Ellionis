@@ -7,9 +7,23 @@
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Champ.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Champ.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/nightborn.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/nightborn.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/Couloir2(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/Couloir2(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/couloir1(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/couloir/couloir1(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Boss(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Boss(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Hub(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Hub(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room1(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room1(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room2(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room2(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room3(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room3(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room4(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room4(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room5(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Room5(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Spawn(forest).prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Items/Generator/Map/MapType/Forest/room/Spawn(forest).prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Objects/Chest/ChestScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Objects/Chest/ChestScript.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Presentation2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Presentation2.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" beforeDir="false" afterPath="$PROJECT_DIR$/Logs/shadercompiler-UnityShaderCompiler.exe0.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
