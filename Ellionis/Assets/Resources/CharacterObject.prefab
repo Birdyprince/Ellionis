@@ -1278,6 +1278,7 @@ GameObject:
   - component: {fileID: 1068172855}
   - component: {fileID: 1068172854}
   - component: {fileID: 1068172852}
+  - component: {fileID: 5252270162238933186}
   m_Layer: 6
   m_Name: Camera
   m_TagString: MainCamera
@@ -1359,6 +1360,14 @@ MonoBehaviour:
   target: {fileID: 1954010102295653977}
   offset: {x: 0, y: 0, z: -10}
   damping: 0.1
+--- !u!81 &5252270162238933186
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1068172851}
+  m_Enabled: 1
 --- !u!1 &1152983243
 GameObject:
   m_ObjectHideFlags: 0
