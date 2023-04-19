@@ -6,13 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="de002ad6-9a80-4872-abf8-50f0bcf4d236" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ellionis/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/Crow.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowLife.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Crow/CrowScript.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Online/CreateAndJoinRooms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Online/CreateAndJoinRooms.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject without HUD.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject without HUD.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/Champignon.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Champ.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Enemy/type ennemy/Champ.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CharacterObject.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Presentation2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Presentation2.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -161,7 +158,7 @@
       <workItem from="1681742387493" duration="581000" />
       <workItem from="1681802236747" duration="7963000" />
       <workItem from="1681847246858" duration="3621000" />
-      <workItem from="1681902701623" duration="692000" />
+      <workItem from="1681902701623" duration="2018000" />
     </task>
     <servers />
   </component>

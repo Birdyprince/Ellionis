@@ -6,7 +6,7 @@ using UnityEngine.Serialization;
 
 public class Champ : MonoBehaviour
 {
-    private float speed = 2;
+    private float speed = 3;
     // private Transform target;
     private float checkRadius = 4;
     private float attackRadius = 2; 
@@ -32,15 +32,19 @@ public class Champ : MonoBehaviour
     private int durationoftheattack;
     private bool IsAlive;
     private int Health;
-    private int MaxHealth = 5;
+    private int MaxHealth = 150;
     private int WhichAttack;
 
     public Health_barBehavior Healthbar;
     [SerializeField] private AudioSource Bite_Sound;
     [SerializeField] private AudioSource Hit_Sound;
     
+    private Collider2D[] _collisions = new Collider2D[10];
+    [SerializeField] private LayerMask playerBulletLayer;
+    [SerializeField] private SpriteRenderer spriteRenderer;
+    
     // SOUTENANCE
-    private bool active = false;
+    private bool active = true;
 
 
     private void Start()
@@ -53,20 +57,17 @@ public class Champ : MonoBehaviour
         anim.SetBool("IsAlive",true);
         Healthbar.SetHealth(Health, MaxHealth);
         WhichAttack = Random.Range(0, 3);
-
-
     }
 
-    void TakeDamage()
+    void TakeDamage(int amount)
     {
-        Health -= 1;
+        Health -= amount;
         Healthbar.SetHealth(Health, MaxHealth);
         if (Health <= 0)
         {
             IsAlive = false;
             anim.SetBool("IsAlive",false);
             anim.SetTrigger("Death");
-            
         }
         anim.SetTrigger("hit");
     }
@@ -74,17 +75,21 @@ public class Champ : MonoBehaviour
     
     private void Update()
     {
-        if (!active)
-        {
-            if (Input.GetKeyDown(KeyCode.P))
-                active = true;
-        }
-        else if (active)
-            if (Input.GetKeyDown(KeyCode.P))
-                active = false;
+        if (!IsAlive) return;
         
-        if (!active) return;
+        // PRENDRE DES DEGATS
+        Physics2D.OverlapCircleNonAlloc(transform.position, 1f, _collisions, playerBulletLayer);
 
+        foreach (Collider2D hit in _collisions)
+        {
+            if (hit != null && hit.CompareTag("Bullet"))
+            {
+                TakeDamage(hit.gameObject.GetComponent<BulletScript>().Damage);
+                Destroy(hit.gameObject);
+                StartCoroutine(BlinkSprite());
+            }
+        }
+        ///////////////////////
         
         _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
         
@@ -156,7 +161,7 @@ public class Champ : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!active) return;
+        if (!IsAlive) return;
         
         _detectedPlayers = Physics2D.OverlapCircleAll(transform.position, DetectionRadius, playerLayer);
         
@@ -181,4 +186,11 @@ public class Champ : MonoBehaviour
         rb.MovePosition(rb.position + movement * speed * Time.deltaTime);
     }
     
+    private IEnumerator BlinkSprite()
+    {
+        spriteRenderer.color = new Color(1f, 0f, 0f, 1f); // Alpha à 0 (transparent)
+        yield return new WaitForSeconds(.1f);
+        spriteRenderer.color = new Color(1f, 1f, 1f, 1f); // Alpha à 1 (opaque)
+        yield return new WaitForSeconds(.1f);
+    }
 }
