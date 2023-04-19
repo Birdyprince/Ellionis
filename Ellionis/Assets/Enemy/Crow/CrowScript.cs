@@ -35,11 +35,14 @@ public class CrowScript : MonoBehaviour
     private PhotonView _view;
 
     public event Action OnShoot;
+    
+    
 
     private void Awake()
     {
         _view = transform.GetComponent<PhotonView>();
         OnShoot += ShootRPC;
+        
     }
 
     private void Update()

@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Presentation.unity
     guid: 8bb16b7348d2509479a68c5dad1ff98b
   - enabled: 1
+    path: Assets/Scenes/Presentation2.unity
+    guid: d78df3acbb204a24681926d08c7f27ac
+  - enabled: 1
     path: Assets/Scenes/TestScene.unity
     guid: a6660ab3f2dd4f249bd551efd195c243
   - enabled: 1

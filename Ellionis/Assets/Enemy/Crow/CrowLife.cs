@@ -6,6 +6,7 @@ using UnityEngine;
 public class CrowLife : MonoBehaviour
 {
     public int Health { get; protected set; } = 200;
+    public int MaxHealth { get; protected set; } = 200;
     public float hitColorDuration = 0.1f;
     public AudioClip hitSound;
 
@@ -17,11 +18,13 @@ public class CrowLife : MonoBehaviour
     
     private Collider2D[] _collisions = new Collider2D[10];
     [SerializeField] private LayerMask playerBulletLayer;
+    public Health_barBehavior Healthbar;
 
     private void Awake()
     {
         deathEffectPS = GetComponent<ParticleSystem>();
         _crowScript = GetComponent<CrowScript>();
+        Healthbar.SetHealth(Health, MaxHealth);
     }
 
     private void Update()
@@ -44,6 +47,7 @@ public class CrowLife : MonoBehaviour
     private void TakeDamage(int amount)
     {
         Health -= amount;
+        Healthbar.SetHealth(Health, MaxHealth);
         if (Health <= 0) 
             Die();
     }

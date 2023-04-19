@@ -153,6 +153,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pc: {fileID: 4037245365370694534}
+  playerlvl: 1
+  currentXp: 0
+  MaxXP: 100
+  rateXP: 0
   ennemyBulletLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -168,7 +172,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97d24cce6bce2dd48a664c94e7fa9946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tr: {fileID: 5351243957344004737}
   moveSpeed: 5
   rb2d: {fileID: 3300521792841713252}
   animator: {fileID: 5810062603614167666}
@@ -205,6 +208,7 @@ MonoBehaviour:
   Bow: {fileID: 0}
   MagicWand: {fileID: 0}
   Axe: {fileID: 0}
+  Banana: {fileID: 0}
   weapons: []
   currentWeapon: {fileID: 0}
   currentWeaponIndex: 0
@@ -502,7 +506,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.2264151, g: 0.06728373, b: 0.16911504, a: 0}
+  m_BackGroundColor: {r: 0.05610537, g: 0.1509434, b: 0.076923475, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
