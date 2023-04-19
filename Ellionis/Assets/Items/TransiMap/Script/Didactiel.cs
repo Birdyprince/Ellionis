@@ -7,7 +7,7 @@ public class Didactiel : InteractifBase
 {
     public override void BeginInteract()
     {
-        ShowText("Press E to start level1");
+        ShowText("Press E to start didactiel");
     }
     public override void Interact()
     {
