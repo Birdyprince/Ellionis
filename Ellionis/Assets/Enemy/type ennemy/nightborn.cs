@@ -42,7 +42,7 @@ public class nightborn : MonoBehaviour
     [SerializeField] private LayerMask playerBulletLayer;
     
     
-    
+    private GameObject closestPlayer;
 
     private void Start()
     {
@@ -84,22 +84,31 @@ public class nightborn : MonoBehaviour
         
         var position = transform.position;
 
-        GameObject player = GameObject.FindWithTag("Player");
-        if (player != null)
+        GameObject[] players = GameObject.FindGameObjectsWithTag("Player");
+        if (players.Length > 0)
         {
-            float distance = Vector3.Distance(position, player.transform.position);
+            closestPlayer = players[0];
+            float minDistance = Vector3.Distance(transform.position, players[0].transform.position);
+            for (int i = 1; i < players.Length; i++)
+            {
+                float distance = Vector3.Distance(transform.position, players[i].transform.position);
+                if (distance < minDistance)
+                {
+                    minDistance = distance;
+                    closestPlayer = players[i];
+                }
+            }
+            IsInChaseRange = minDistance <= checkRadius;
+            IsInAttackRange = minDistance <= attackRadius;
 
-            IsInChaseRange = distance <= checkRadius;
-            IsInAttackRange = distance <= attackRadius;
-
-            dir = player.transform.position - position;
+            dir = closestPlayer.transform.position - position;
             dir = dir.normalized;
             movement = IsInChaseRange && !IsInAttackRange ? dir : Vector2.zero;
 
             // Flip the enemy sprite to face the player
             if (IsInChaseRange)
             {
-                if (player.transform.position.x < transform.position.x)
+                if (closestPlayer.transform.position.x < transform.position.x)
                 {
                     GetComponent<SpriteRenderer>().flipX = true;
                 }
@@ -120,9 +129,9 @@ public class nightborn : MonoBehaviour
         {
             anim.SetBool("IsAttacking", true);
 
-            if (attackSpeed <= time_attack && player.GetComponent<CharacterCore>().Health > 0)
+            if (attackSpeed <= time_attack && closestPlayer.GetComponent<CharacterCore>().Health > 0)
             {
-                player.GetComponent<CharacterCore>().TakeDamage();
+                closestPlayer.GetComponent<CharacterCore>().TakeDamage();
                 time_attack = 0;
             }
             else
